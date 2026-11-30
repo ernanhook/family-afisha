@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-11",
-"cost": 0.5906907999999997,
-"calls": 146
+"cost": 0.5911516999999997,
+"calls": 147
 },
 "last_digest": "2026-11-26",
 "shown_ongoing": {
@@ -62,150 +62,6 @@
 "count": 24
 },
 "portal_queue": [
-{
-"link": "https://www.delfi.lv/193/politics/120142939/foto-patriotiskais-drosibas-iestazu-kinologu-sveiciens-18-novembri",
-"title": "Foto: Patriotiskais drošības iestāžu kinologu sveiciens 18. novembrī",
-"summary": "Dienesta suņi, zirgi un viņu cilvēki – visi vienā ierindā par godu Latvijai! Jau septīto gadu 18. Novembrī, Latvijas Republikas proklamēšanas dienā, kopīgā svētku fotosesijā satiekas Valsts policijas kinologi un hipologi, Valsts robežsardzes un Valsts ieņēmumu dienesta Muitas pārvaldes kinologi ar s",
-"pub": "2026-11-17",
-"source": "delfi.lv",
-"score": 2
-},
-{
-"link": "https://rus.delfi.lv/57860/latvia/120142880/kulbergs-oficialno-nazval-ves-sostav-pravitelstva-sredi-ministrov-neskolko-bespartiynyh",
-"title": "Кулбергс официально назвал весь состав правительства, продолжаются переговоры о замах премьера",
-"summary": "В среду, 17 ноября, действующий глава правительства и кандидат в премьер-министры Андрис Кулбергс (\"Объединенный список\", ОС) официально представил состав Кабинета министров, который сформировали ОС и Национальное объединение. Среди министров - в том числе, среди тех, кто займет ключевые посты — ест",
-"pub": "2026-11-17",
-"source": "rus.delfi.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8584986",
-"title": "Nākamvasar Rīgā uzstāsies britu smagā metāla grupa \"Judas Priest\"",
-"summary": "Rīgas koncertvietā \"Wondersala\" 2027. gada 6. jūlijā uzstāsies britu smagā metāla grupa \"Judas Priest\", informēja pasākuma rīkotāju pārstāve Agnese Rozentāle.",
-"pub": "2026-11-17",
-"source": "apollo.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8584870",
-"title": "Lietuvas armijas komandierim ir priekšlikums drošības pasākumiem gar Kēnigsbergas apgabala robežu",
-"summary": "Karavīru patruļu uzturēšana gar robežu ar Krievijas Kēnigsbergas (Karaļauču) eksklāvu ir dārga, paziņoja Lietuvas bruņoto spēku komandieris ģenerālis Raimunds Vaikšnors, ierosinot izvietot fiziskas barjeras augsta riska zonās.",
-"pub": "2026-11-17",
-"source": "apollo.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8584836",
-"title": "Izsolīs Sandras Kalnietes radītos tērpus Ukrainas cilvēku atbalstam",
-"summary": "Alūksnē 19. novembrī notiks labdarības pasākums, kurā izsludinās jaunu iniciatīvu Ukrainas iedzīvotāju atbalstam - iespēju par ziedojumiem iegādāties Eiropas Parlamenta (EP) deputātes Sandras Kalnietes rokdarbus, informēja politiķes palīdze Elīna Bīviņa.",
-"pub": "2026-11-17",
-"source": "apollo.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/kultura/2026/11/17/piano-vakars-v-rige-sostoitsia-rozdestvenskii-koncert-s-ucastiem-iarcaisix-latviiskix-pianistov?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "PIANO vakars: в Риге состоится рождественский концерт с участием ярчайших латвийских пианистов",
-"summary": "В преддверии Рождества 11 декабря в Рижской церкви Лютера в Торнякалнсе (Rīgas Lutera baznīca Torņakalnā) состоится особенный рождественский концерт, на котором выступит целое созвездие выдающихся латвийских пианистов - Даумантс Лиепиньш, Андрей Осокин, Александр Комка, Александр Калейс и юный вирту",
-"pub": "2026-11-17",
-"source": "bb.lv",
-"score": 12
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/17/posle-prazdnika-pogoda-izmenitsia-sinoptiki-ne-iskliucaiut-skorogo-nastupleniia-zimy?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "После праздника погода изменится: синоптики не исключают скорого наступления зимы",
-"summary": "После праздничного 18 ноября в Латвии начнется постепенное похолодание. Уже в пятницу дождь местами будет переходить в снег, а на выходных в отдельных районах может образоваться снежный покров толщиной в несколько сантиметров. На следующей неделе синоптики допускают ночные морозы ниже −5 градусов и ",
-"pub": "2026-11-17",
-"source": "bb.lv",
-"score": 7
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/17/v-rige-s-1500-zakroiut-nabereznuiu-a-vecerom-proidet-repeticiia-parada-cto-nuzno-znat?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "В Риге с 15:00 закроют набережную, а вечером пройдет репетиция парада: что нужно знать",
-"summary": "Во вторник, 17 ноября, в 18:00 на набережной 11 Ноября в Риге пройдет генеральная репетиция военного парада, посвященного 108-й годовщине провозглашения Латвии. Уже с 15:00 набережную закроют для транспорта. Сам парад состоится в среду, 18 ноября, в 13:30. Зрителей ждут военная техника, авиация союз",
-"pub": "2026-11-17",
-"source": "bb.lv",
-"score": 12
-},
-{
-"link": "https://www.la.lv/nakti-uz-18-novembri-celi-vietam-apledos-bet-svetku-vakara-daudzviet-lis",
-"title": "Naktī uz 18. novembri ceļi vietām apledos, bet svētku vakarā daudzviet līs",
-"summary": "Naktī uz trešdienu, 18. novembri, vietām Latvijā, skaidrojoties debesīm, var veidoties apledojums uz autoceļiem, prognozē sinoptiķi. Dažviet valstī nedaudz uzlīs, vairāk nokrišņu būs Ventspils pusē. Valsts austrumos vietām gaidāma migla. Pūšot lēnam dienvidu vējam, gaisa temperatūra būs -1..+4 grādi",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/ieber-aizdedz-un-papildini-igaunija-raditas-svecu-smiltis-kas-ziemassvetkus-padara-vel-majigakus",
-"title": "Ieber, aizdedz un papildini! Igaunijā radītās sveču smiltis, kas Ziemassvētkus padara vēl mājīgākus",
-"summary": "Sveces ir neatņemama Latvijas ziemas sastāvdaļa – no Adventes vainaga līdz svētku galdam Ziemassvētku vakarā. Taču vai esi kādreiz aizdomājies, ka svecei nav obligāti jābūt gatavai, noteiktas formas lietai, kas pēc izdegšanas jāizmet? Igaunijas zīmols “The Candledust” piedāvā neparastu risinājumu – ",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/video-pacel-acis-un-noker-svetku-sajutu-latvijas-augstakajos-tornos-sak-plivot-sarkanbaltsarkanie-karogi",
-"title": "VIDEO. Pacel acis un noķer svētku sajūtu! Latvijas augstākajos torņos sāk plīvot sarkanbaltsarkanie karogi",
-"summary": "Sagaidot Latvijas Republikas proklamēšanas 108. gadadienu, valsts augstākajos sakaru torņos tiek pacelti sarkanbaltsarkanie karogi. Kā sociālajos tīklos ziņo VAS “Latvijas Valsts radio un televīzijas centrs” (LVRTC), svētku rotāšana sākās jau 12. novembrī Rīgā, Ērgļu ielas tornī, turpinājās Jelgavā,",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/jasaka-ka-rudens-dienas-ir-skaititas-sinoptiki-prognoze-ka-pakapeniski-klus-vesaks",
-"title": "Jāsaka, ka rudens dienas ir skaitītas: sinoptiķi prognozē, ka pakāpeniski kļūs vēsāks",
-"summary": "Sākot ar šīs nedēļas nogali, Latvijā nedaudz pazemināsies gaisa temperatūra un lietu biežāk nomainīs sniegs, prognozē sinoptiķi. 18. novembrī laiks būs pārsvarā apmācies, pūtīs lēns līdz mērens dienvidaustrumu vējš un vietām mazliet līs, svētku vakarā un ceturtdien līs daudzviet, vietām gaidāma arī ",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/tas-cenas-kas-ir-plauktos-mes-nenosakam-lacu-saimnieks-skaidro-kurs-patiesiba-nosaka-cenu-lielveikala",
-"title": "“Tās cenas, kas ir plauktos, mēs nenosakām!” “Lāču” saimnieks skaidro, kurš patiesībā nosaka cenu lielveikalā",
-"summary": "Pircējs lielveikalā redz maizi, kūku vai citu produktu ar konkrētu cenu, taču tas vēl nenozīmē, ka tieši ražotājs šo cenu ir noteicis. Par attiecībām starp ražotājiem, lielveikaliem un pircējiem stāsta SIA “Lāči” īpašnieks un maizniekmeistars Normunds Skauģis. “Tirdziņi ir svētki. Mēs ejam svinēt br",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 7
-},
-{
-"link": "https://www.la.lv/armands-puce-kulturas-protests-merenibas-un-saprata-deficits",
-"title": "Armands Puče: Kultūras protests: mērenības un saprāta deficīts",
-"summary": "Viņnedēļ Rīgā notika kultūras darbinieku protests, kas noslēdzās ar vērienīgu šīs pašas nozares darbinieku koncertu. Ko kultūras ļaudis prasīja? Lielākas algas. Vai vēl precīzāk – taisnīgu atalgojumu. Protestā esot piedalījušies pāris tūkstošu, bet rakstos tā arī neparādās – vai pēc demonstrācijas š",
-"pub": "2026-11-17",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/17.11.2026-liepaja-100-metru-augstuma-pacel-latvijas-karogu.a672325/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Liepājā 100 metru augstumā paceļ Latvijas karogu",
-"summary": "Par godu valsts svētkiem 15 augstākajos sakaru torņos Latvijā arī šogad tiek pacelti valsts karogi. Spītējot krietnām vēja brāzmām, tas izdarīts arī Liepājā, kur Latvijas karogs plīvo 100 metru ugstumā.",
-"pub": "2026-11-17",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/literatura/17.11.2026-kolekcionara-jura-cibula-krajuma-vairak-neka-12-tukstosi-abecu-no-visas-pasaules.a672267/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Kolekcionāra Jura Cibuļa krājumā – vairāk nekā 12 tūkstoši ābeču no visas pasaules",
-"summary": "Izstādē Balvu novada muzejā apskatāmas aptuveni 600 ābeces. Lai gan skaitlis šķiet iespaidīgs, tā ir tikai maza daļa no visas Jura Cibuļa ābeču kolekcijas. Kopumā viņa krājumā ir vairāk nekā 12 tūkstoši grāmatu. Izstāde nav stāsts tikai par ābecēm, bet arī valodu, tautu un kultūru daudzveidību.",
-"pub": "2026-11-17",
-"source": "lsm.lv",
-"score": 6
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/17.11.2026-rigas-centra-slegta-11-novembra-krastmala-notiek-militaras-parades-generalmeginajums.a672375/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Rīgas centrā slēgta 11. novembra krastmala – notiek militārās parādes ģenerālmēģinājums",
-"summary": "Rīgas centrā saistībā ar 18. novembra svētkiem jau otrdienas, 17. novembra, vakarā jārēķinās ar lieliem satiksmes ierobežojumiem. Izmaiņas skars arī sabiedrisko transportu. Jau kopš otrdienas pēcpusdienas slēgta 11. novembra krastmala, kur trešdien notiks tradicionālā militārā parāde. Otrdienas vaka",
-"pub": "2026-11-17",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/obschestvo/17.11.2026-parad-koncerty-i-svetovoe-sou-prazdnicnye-meropriiatiia-18-noiabria.a672344/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Парад, концерты и световое шоу: праздничные мероприятия 18 ноября",
-"summary": "18 ноября, в День независимости, по всей Латвии запланирована обширная праздничная программа: парад, концерты и различные мероприятия. Куда отправиться, что посмотреть и как отметить 108-ю годовщину провозглашения Латвии, рассказали в программе LSM «Обсудим вечером».",
-"pub": "2026-11-17",
-"source": "rus.lsm.lv",
-"score": 8
-},
 {
 "link": "https://rus.lsm.lv/statja/kultura/kultura/17.11.2026-video-kogda-svet-mozno-uslysat-staro-riga-teper-i-dlia-nezriacix.a672376/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "title": "ВИДЕО: Когда свет можно услышать: Staro Rīga теперь и для незрячих",
@@ -4861,6 +4717,150 @@
 "pub": "2026-11-29",
 "source": "tvnet.lv",
 "score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/kilograms-kulturas/30.11.2026-kulturas-gaisma-gada-tumsakaja-laika-ko-redzet-un-piedzivot-sonedel.a673956/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Kultūras gaisma gada tumšākajā laikā – ko redzēt un piedzīvot šonedēļ?",
+"summary": "\"Daudzās mājās ar cerību sirdī Adventes vainagā aizdegta pirmā gaismas liesmiņa, Doma laukumā un Rātslaukumā iedegtas Rīgas lielās Ziemassvētku egles, un sācies brīnumiem piepildītākais Ziemassvētku gaidīšanas laiks, kas vienlaikus nes arī pārdomu vējus par cilvēka garīgo ceļu un šajā gadā piedzīvot",
+"pub": "2026-11-30",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/30.11.2026-liepajas-ziemassvetku-egle-kluvusi-baltaka-atvadas-no-sarkanajam-bumbam.a673948/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Liepājas Ziemassvētku egle kļuvusi baltāka – atvadās no sarkanajām bumbām",
+"summary": "Liepājas Ziemassvētku rota kļūst arvien baltāka. Tūkstošiem lampiņu virtenes jau iedegušās centrālajā eglē – tās vizuālā koncepcija vēsta par gaismu un kultūras vērtībām.",
+"pub": "2026-11-30",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://rus.lsm.lv/statja/kultura/kultura/30.11.2026-v-biblioteke-kuldigi-sozdan-ugolok-so-150-knigami-na-ukrainskom-iazyke.a673976/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "В библиотеке Кулдиги создан уголок со 150 книгами на украинском языке",
+"summary": "Около года вынашиваемая идея наконец воплотилась в жизнь: в Главной библиотеке Кулдиги появился отдельный стеллаж со 150 книгами на украинском языке. С такой инициативой выступили украинцы, нашедшие убежище в Кулдиге после начала развязанной Россией войны в Украине. Это возможность сохранить связь с",
+"pub": "2026-11-30",
+"source": "rus.lsm.lv",
+"score": 2
+},
+{
+"link": "https://rus.lsm.lv/statja/novosti/samoupravlenija/30.11.2026-v-torniakalnse-zasiial-rozdestvenskii-sad.a673955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "В Торнякалнсе засиял Рождественский сад",
+"summary": "Настало долгожданное время тишины и света. Первый адвент — момент, чтобы в суете повседневности стоит остановиться, прислушаться к себе и вспомнить, что действительно важно. Пока на городских улицах загораются праздничные украшения, у церкви Лютера в Торнякалнсе каждого приглашают отправиться немног",
+"pub": "2026-11-30",
+"source": "rus.lsm.lv",
+"score": 3
+},
+{
+"link": "https://jauns.lv/raksts/par-veselibu/740266-obligata-veselibas-apdrosinasana-latvija-ministrs-iezime-kas-turpmak-tiks-sagaidits-no-pasiem-pacientiem",
+"title": "Obligātā veselības apdrošināšana Latvijā: ministrs iezīmē, kas turpmāk tiks sagaidīts no pašiem pacientiem",
+"summary": "Obligātās veselības apdrošināšanas modelī, kuru nākotnē plānots ieviest, liela loma būs jāuzņemas pašam pacientam, sekojot līdzi savai veselībai un ievērojot profilaktiskos pasākumus, intervijā Latvijas Televīzijas raidījumam \"Rīta panorāma\" sacīja \"Apvienotā saraksta\" deleģētais veselības ministrs ",
+"pub": "2026-11-30",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/zinas/740264-tukstosiem-gaisminu-un-jauna-tradicija-jelgava-saposusies-ziemassvetkiem",
+"title": "Tūkstošiem gaismiņu un jauna tradīcija – Jelgava saposusies Ziemassvētkiem",
+"summary": "Hercoga Jēkaba laukumā Pirmajā adventē iedegta pilsētas lielā egle, ievadot Ziemassvētku gaidīšanas laiku. Aptuveni 18 metrus augstajā eglē, kas veidota no vairāk nekā 30 mazām eglītēm, iemirdzējušies vairāk nekā 60 gaismas puzuri un divus kilometrus garas lampiņu virtenes. Līdz ar lielo egli, pirmo",
+"pub": "2026-11-30",
+"source": "jauns.lv",
+"score": 12
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/740235-kto-toropitsia-tot-platit-vtridoroga-rizane-obsuzdaiut-ceny-na-elki-za-mesiac-do-rozdestva",
+"title": "Кто торопится, тот платит втридорога: рижане обсуждают цены на елки за месяц до Рождества",
+"summary": "До Рождества больше месяца, а в латвийских магазинах уже вовсю продают праздничные товары - в том числе живые елки. Правда, цены на некоторые из них пока совсем не праздничные.",
+"pub": "2026-11-30",
+"source": "rus.jauns.lv",
+"score": 4
+},
+{
+"link": "https://pmo.ee/8592400",
+"title": "Izdots literāta Raibuo otrais dzejas krājums \"Vysi vuordi\"",
+"summary": "Latgaliešu kultūras kustība \"Volūda\" izdevusi latgaliešu dzejnieka, rakstnieka un komiksu sērijas \"Daugavpils bebri\" autora – Raibuo otro dzejas krājumu \"Vysi vuordi\". Krājumā publicēti 39 dzejoļi abās latviešu valodas rakstu tradīcijās – latgaliski un latviešu literārajā valodā. Dzejas krājuma prez",
+"pub": "2026-11-30",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://pmo.ee/8592346",
+"title": "Ministrs sīkāk komentē iecerēto obligātās veselības apdrošināšanas modeli",
+"summary": "Obligātās veselības apdrošināšanas modelī, kuru nākotnē plānots ieviest, liela loma būs jāuzņemas pašam pacientam, sekojot līdzi savai veselībai un ievērojot profilaktiskos pasākumus, intervijā Latvijas Televīzijas raidījumam \"Rīta panorāma\" sacīja \"Apvienotā saraksta\" deleģētais veselības ministrs ",
+"pub": "2026-11-30",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8592397",
+"title": "ФОТО: Ропажскую церковь украсили к Рождеству",
+"summary": "Для тех, кто хочет создать праздничное настроение, появился еще один Рождественский маршрут. В Ропажской евангелическо-лютеранской церкви в седьмой раз открылась световая инсталляция \"Сад света\".",
+"pub": "2026-11-30",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.delfi.lv/193/politics/120144494/obligatas-veselibas-apdrosinasanas-modeli-liela-loma-bus-pacienta-atbildibai-saka-veselibas-ministrs",
+"title": "Obligātās veselības apdrošināšanas modelī liela loma būs pacienta atbildībai, saka veselības ministrs",
+"summary": "Obligātās veselības apdrošināšanas modelī, kuru nākotnē plānots ieviest, liela loma būs jāuzņemas pašam pacientam, sekojot līdzi savai veselībai un ievērojot profilaktiskos pasākumus, intervijā Latvijas Televīzijas raidījumam \"Rīta panorāma\" sacīja \"Apvienotā saraksta\" deleģētais veselības ministrs ",
+"pub": "2026-11-30",
+"source": "delfi.lv",
+"score": 2
+},
+{
+"link": "https://rus.delfi.lv/57860/latvia/120144485/evreyskaya-obshchina-latvii-pochtit-pamyat-zhertv-tragedii-v-rumbule",
+"title": "Еврейская община Латвии почтит память жертв трагедии в Румбуле",
+"summary": "Сегодня Еврейская община Латвии призывает почтить память жертв трагедии в Румбуле, сообщила представитель организаторов мероприятий Наталья Полица.",
+"pub": "2026-11-30",
+"source": "rus.delfi.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8592350",
+"title": "Obligātās veselības apdrošināšanas modelī liela loma būs pacienta atbildībai par savu veselību, saka Staņēvičs",
+"summary": "Obligātās veselības apdrošināšanas modelī, kuru nākotnē plānots ieviest, liela loma būs jāuzņemas pašam pacientam, sekojot līdzi savai veselībai un ievērojot profilaktiskos pasākumus, intervijā Latvijas Televīzijas raidījumam \"Rīta panorāma\" sacīja \"Apvienotā saraksta\" deleģētais veselības ministrs ",
+"pub": "2026-11-30",
+"source": "apollo.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8592309",
+"title": "Pirmdien pie EK pārstāvniecības Rīgā protestēs pret dzīvnieku turēšanu sprostos",
+"summary": "Šodien plkst. 12 pie Eiropas Komisijas (EK) pārstāvniecības Rīgā notiks pikets un sapulce, lai mudinātu EK virzīt Eiropas Savienības (ES) pilsoņiem apsolīto lauksaimniecības dzīvnieku sprostu aizliegumu ar saprātīgu pārejas termiņu, informēja biedrības \"Dzīvnieku brīvība\" valdes priekšsēdētāja Katrī",
+"pub": "2026-11-30",
+"source": "apollo.lv",
+"score": 4
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/11/30/poslednii-den-noiabria-v-latvii-morozy-soxraniatsia-a-na-dorogax-budet-skolzko?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Последний день ноября в Латвии: морозы сохранятся, а на дорогах будет скользко",
+"summary": "Последний день календарной осени в Латвии пройдет преимущественно под облачным небом, но без осадков. Во второй половине понедельника местами появится солнце, а температура воздуха составит от −3 до +2 градусов. При этом на отдельных участках дорог сохранится гололедица, предупреждают синоптики.",
+"pub": "2026-11-30",
+"source": "bb.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/obligata-veselibas-apdrosinasana-ministrs-skaidro-kada-atbildiba-bus-jauznemas-pasiem-pacientiem",
+"title": "Obligātā veselības apdrošināšana: ministrs skaidro, kāda atbildība būs jāuzņemas pašiem pacientiem",
+"summary": "Obligātās veselības apdrošināšanas modelī, kuru nākotnē plānots ieviest, liela loma būs jāuzņemas pašam pacientam, sekojot līdzi savai veselībai un ievērojot profilaktiskos pasākumus, intervijā Latvijas Televīzijas raidījumam “Rīta panorāma” sacīja “Apvienotā saraksta” deleģētais veselības ministrs ",
+"pub": "2026-11-30",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/video-noklausies-tev-patiks-aktieru-duets-grabulis-izdod-ziemassvetku-graveju-masin-bralit-ej-tu-nost",
+"title": "VIDEO. Noklausies, tev patiks! Aktieru duets “GraBulis” izdod Ziemassvētku grāvēju “Māsiņ, brālīt, ej tu nost!”",
+"summary": "Apvienība “GraBulis”, kurā radošās enerģijas savienojuši aktieri Gints Grāvelis un Andris Bulis, izdod jaunu grāvēju “Māsiņ, brālīt, ej tu nost!”. Tas šoreiz veltīts strauji tuvojošamies Ziemassvētkiem, attiecīgi grāvēja lietošanas termiņš ir viens mēnesis un katra nākamā gada decembris. Šis jāuztve",
+"pub": "2026-11-30",
+"source": "la.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/20-spozas-un-viegli-realizejamas-idejas-ziemassvetku-elfa-darbiem-un-nedarbiem-kas-liks-berniem-spiegt-no-sajusmas",
+"title": "20 spožas un viegli realizējamas idejas Ziemassvētku elfa darbiem un nedarbiem, kas liks bērniem spiegt no sajūsmas",
+"summary": "Ziemassvētki jau klauvē pie durvīm, un līdz ar to mājās ierodas arī Ziemassvētku vecīša uzticamais palīgs – mazais elfiņš. Tā ir viena no sirsnīgākajām mūsdienu svētku tradīcijām: dienā elfiņš nekustīgi sēž un vēro, kā bērniem sokas ar labajiem darbiem, bet naktī viņš atdzīvojas. Pirms aizlidošanas ",
+"pub": "2026-11-30",
+"source": "la.lv",
+"score": 12
 }
 ],
 "portal_errors": {},
@@ -8928,22 +8928,10 @@
 },
 "ics_intro_sent": true,
 "urgent_week": {
-"week": "2026-48",
+"week": "2026-49",
 "n": 0
 },
 "urgent_checked": [
-"https://pmo.ee/8569305",
-"https://www.la.lv/foto-video-ielukojies-krasnaja-danger-fest-2026-atklasana-kinopilsetu-cinevilla-parnem-gaismas-lazeri-un-sausmu-teli",
-"https://rus.jauns.lv/article/lifestyle/734881-kinogorodok-cinevilla-prevratilsia-v-mir-prikliucenii-i-straxov-tam-otkrylsia-danger-fest-2026",
-"https://pmo.ee/8570751",
-"https://pmo.ee/8570757",
-"https://www.lsm.lv/raksts/zinas/latvija/24.10.2026-fotoorientesanas-spele-drosa-riga-aicina-domat-par-ricibu-krizes-bridi.a668931/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://pmo.ee/8570786",
-"https://pmo.ee/8570778",
-"https://www.delfi.lv/193/politics/120138644/10-idejas-videi-draudzigiem-helovina-rotajumiem",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/24.10.2026-riga-iff-galveno-balvu-iegust-filma-nipsteri-godalgoti-ari-latvijas-kino-darbi.a668943/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/izklaide/734921-foto-verieniga-ceremonija-pazinoti-rigas-starptautiska-kino-festivala-13-sezonas-uzvaretaji",
-"https://rus.jauns.lv/article/lifestyle/734937-na-13-m-rizskom-kinofestivale-pobedil-film-ob-opasnosti-ekofasizma",
 "https://pmo.ee/8541600",
 "https://pmo.ee/8570964",
 "https://www.lsm.lv/raksts/kultura/maksla/25.10.2026-makslinieks-roberts-kolcovs-par-slinkuma-briziem-puikiem-vajag-disciplinu-un-disciplina-ir-glabins.a667942/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -9731,7 +9719,19 @@
 "https://bb.lv/statja/nasha-latvija/2026/11/29/na-domskoi-ploshhadi-vystupit-orkestr-vvs-ssa-v-rige-otkryvaetsia-rozdestvenskaia-iarmarka?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.la.lv/5-pasakaini-ziemassvetku-tirdzini-eiropa-kur-nav-turistu-pulu-un-karstvins-nemaksa-veselu-bagatibu-viens-tirdzins-ir-tepat-kaiminos",
 "https://www.la.lv/beidzot-ari-pieaugusajiem-savs-happy-meal-jauna-akcija-ir-tik-vilinosa-ka-uz-mcdonalds-steidz-pat-pieaugusie",
-"https://www.la.lv/foto-kura-ir-visskaistaka-iedegtas-visu-triju-baltijas-valstu-galvaspilsetu-centralas-egles"
+"https://www.la.lv/foto-kura-ir-visskaistaka-iedegtas-visu-triju-baltijas-valstu-galvaspilsetu-centralas-egles",
+"https://www.lsm.lv/raksts/zinas/latvija/29.11.2026-tornkalna-iemirdzas-ziemassvetku-darzs.a673946/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/740254-ievertejiet-ka-sniega-karalienes-motivos-daugavpili-iemirdz-pilsetas-galvena-egle",
+"https://jauns.lv/raksts/zinas/740251-luk-kada-rosiba-valdijusi-atklataja-ziemassvetku-tirdzina-doma-laukuma-foto",
+"https://pmo.ee/8591316",
+"https://www.lsm.lv/raksts/kultura/kilograms-kulturas/30.11.2026-kulturas-gaisma-gada-tumsakaja-laika-ko-redzet-un-piedzivot-sonedel.a673956/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/30.11.2026-liepajas-ziemassvetku-egle-kluvusi-baltaka-atvadas-no-sarkanajam-bumbam.a673948/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/samoupravlenija/30.11.2026-v-torniakalnse-zasiial-rozdestvenskii-sad.a673955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/740264-tukstosiem-gaisminu-un-jauna-tradicija-jelgava-saposusies-ziemassvetkiem",
+"https://rus.jauns.lv/article/novosti/740235-kto-toropitsia-tot-platit-vtridoroga-rizane-obsuzdaiut-ceny-na-elki-za-mesiac-do-rozdestva",
+"https://pmo.ee/8592397",
+"https://www.la.lv/video-noklausies-tev-patiks-aktieru-duets-grabulis-izdod-ziemassvetku-graveju-masin-bralit-ej-tu-nost",
+"https://www.la.lv/20-spozas-un-viegli-realizejamas-idejas-ziemassvetku-elfa-darbiem-un-nedarbiem-kas-liks-berniem-spiegt-no-sajusmas"
 ],
 "tips_debug": {
 "date": "2026-11-26",
