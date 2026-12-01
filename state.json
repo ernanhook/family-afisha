@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.0,
-"calls": 0
+"cost": 0.0007392000000000001,
+"calls": 1
 },
 "last_digest": "2026-11-26",
 "shown_ongoing": {
@@ -62,230 +62,6 @@
 "count": 24
 },
 "portal_queue": [
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/vesture/18.11.2026-latvisko-edienu-vesture-ko-eda-karaviri-un-kas-tika-celts-svetku-galda-skaidro-vestures-petnieki.a671486/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Latvisko ēdienu vēsture: ko ēda karavīri un kas tika celts svētku galdā? Skaidro vēstures pētnieki",
-"summary": "Līdz pat 19. gadsimtam ēdieni, ko šobrīd saucam par tradicionāliem vai latviskiem un ceļam galdā svētku reizēs, bija vienkārša ikdienas maltīte, taču starpkaru periodā tie ieguva pavisam citu nozīmi. Savukārt karavīru uzturs bija salīdzinoši vienveidīgs un pat vienmuļš, Latvijas Radio raidījumā \"Zin",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/gatavojam-kopa-ar-berniem/18.11.2026-sarkanbaltsarkana-svetku-kuka-bez-cepsanas-gatavojam-kopa-ar-berniem.a672153/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Sarkanbaltsarkanā svētku kūka bez cepšanas. Gatavojam kopā ar bērniem",
-"summary": "Latvijas dzimšanas diena ir lielisks iemesls ne tikai svinīgi klāt galdu, bet arī kopā ar bērniem pagatavot ko īpašu. Turklāt svētku desertam nebūt nav jābūt sarežģītam vai jāprasa vairākas stundas pie plīts. Šoreiz gatavosim sarkanbaltsarkanu kūku bez cepšanas, kuras pagatavošanā var iesaistīties p",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 10
-},
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/vesture/18.11.2026-latvijas-neatkaribas-diena-un-ukrainas-tautas-republikas-proklamesana-notikumi-ar-viena-gada-starpibu.a672186/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Latvijas neatkarības diena un Ukrainas Tautas Republikas proklamēšana. Notikumi ar viena gada starpību",
-"summary": "Latvijas galvenie svētki – Latvijas Republikas proklamēšanas diena – tiek svinēti 18. novembrī. Par šiem svētkiem un ar tiem saistītām interesantām detaļām ir daudz stāstīts. Arī Ukrainā pāris dienas vēlāk ir svarīgs atceres datums – 20. novembrī tika nodibināta Ukrainas Tautas Republika. Šiem notik",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/18.11.2026-ministru-prezidents-kulbergs-uzruna-valsts-svetkos-kopa-esam-tik-stipri-cik-stipra-ir-musu-pasu-atbildiba.a672412/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Ministru prezidents Kulbergs uzrunā valsts svētkos: Kopā esam tik stipri, cik stipra ir mūsu pašu atbildība",
-"summary": "Ministru prezidents Andris Kulbergs Latvijas Republikas proklamēšanas 108. gadadienā sveic tautu un mudina ikkatru aizdomāties par atbildību, kas ir visa pamatā. Valdības vadītājs arī atzīmē, ka viņam un valdībai ir īpaša atbildība, jo tauta tai uzticējusi pieņemt lēmumus visas valsts vārdā: \"Šī uzt",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/18.11.2026-ko-jauniesi-mil-latvija-un-kas-vinus-mudinatu-seit-palikt.a672371/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Ko jaunieši mīl Latvijā, un kas viņus mudinātu šeit palikt?",
-"summary": "Valsts svētku laikā bieži runājam par Latvijas pagātni un neatkarības izcīnīšanu. Taču ne mazāk svarīgs ir jautājums par valsts nākotni un tiem, kuri to veidos pēc desmit, divdesmit vai vairāk gadiem. Latvijas Radio uzrunātie jaunieši Latviju mīl tādēļ, ka šeit ir viņu mājas, ģimene un draugi, vienl",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/laika-zinas/18.11.2026-valsts-svetku-diena-bus-apmacies-un-daudzviet-lis.a672411/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Valsts svētku dienā būs apmācies un daudzviet līs",
-"summary": "Latvijas Republikas proklamēšanas gadadienā būs mākoņains laiks, bet pēcpusdienā daudzviet gaidāms neliels lietus, prognozē Latvijas Vides, ģeoloģijas un meteoroloģijas centrs.",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/vesture/18.11.2026-si-diena-vesture-kadas-runas-teica-latvijas-valsts-dibinasanas-pasakuma.a622621/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Šī diena vēsturē. Kādas runas teica Latvijas valsts dibināšanas pasākumā",
-"summary": "Laikam gan maz mūsu valstī būs to, kuri neatpazītu ikonisko fotoattēlu no Latvijas Republikas pasludināšanas akta 1918. gada 18. novembrī toreizējā Rīgas pilsētas 2. teātrī. Taču samērā mazāk ir to, kuri zina vārdus, kādi todien izskanēja no skatuves, kurai ierastāki bija Šillera un Šekspīra varoņu ",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/gimene/18.11.2026-briviba-nav-tikai-skaists-vards-cetru-meitu-mammas-stasts-par-latviju-un-dzivi-honkonga.a672132/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "«Brīvība nav tikai skaists vārds.» Četru meitu mammas stāsts par Latviju un dzīvi Honkongā",
-"summary": "Latviju no Honkongas šķir tūkstošiem kilometru, sešas stundas laika starpība un pavisam cita ikdiena. Taču attālums nebūt nenozīmē attālināšanos no savām saknēm. Arī pasaules otrā malā var skanēt latviešu valoda, svētku galdā tiek celts rupjmaizes kārtojums un 18. novembrī pie apģērba piesprausts sa",
-"pub": "2026-11-18",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/18.11.2026-tvorit-nikogda-ne-pozdno-v-bma-otkrylas-vystavka-xudoznic-serebrianogo-vozrasta.a672359/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Творить никогда не поздно: в БМА открылась выставка художниц серебряного возраста",
-"summary": "Накануне 34-летия Балтийской Международной академии в ее стенах открылась выставка «Яркие краски нашего мира». Ее подготовила художественная галерея BIArt под руководством куратора, члена Союза художников Латвии Валентина Даниленко. В экспозиции собраны работы художниц студии Sincera Arte («Искренне",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 4
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/obschestvo/18.11.2026-ne-otkladyvaite-zizn-do-nastupleniia-spokoinyx-vremen-i-tvorite-dobro-uze-seicas-liuteranskii-arxiepiskop-grants.a672444/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "«Не откладывайте жизнь до наступления спокойных времен и творите добро уже сейчас» — лютеранский архиепископ Грантс",
-"summary": "На недавних парламентских выборах одной политической силе было оказано особое доверие, и это дает возможность сделать то, что ранее не удавалось из-за политической раздробленности, сказал в своей проповеди архиепископ Евангелическо-лютеранской церкви Латвии Риналд Грантс на праздничном богослужении ",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/obschestvo/18.11.2026-priamaia-transliaciia-torzestvennoe-zasedanie-seima-po-slucaiu-108-i-godovshhiny-provozglaseniia-latviiskoi-respubliki.a672414/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "ПРЯМАЯ ТРАНСЛЯЦИЯ: Торжественное заседание Сейма по случаю 108-й годовщины провозглашения Латвийской Республики",
-"summary": "По случаю 108-й годовщины провозглашения Латвийской Республики в среду, 18 ноября, состоится торжественное заседание Сейма.",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/krugozor/istorija/18.11.2026-istoriia-latysskoi-kuxni-cto-eli-soldaty-i-kakie-bliuda-podavali-k-prazdnicnomu-stolu-rasskazyvaiut-istoriki.a672430/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "История латышской кухни: что ели солдаты и какие блюда подавали к праздничному столу? Рассказывают историки.",
-"summary": "До самого XIX века блюда, которые сегодня мы называем традиционными или латышскими и подаем к праздничному столу, были обычной повседневной едой. Однако в межвоенный период они приобрели совершенно иное значение. Рацион солдат, в свою очередь, был сравнительно однообразным и даже монотонным. Об этом",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 6
-},
-{
-"link": "https://rus.lsm.lv/statja/krugozor/istorija/18.11.2026-etot-den-v-istorii-kakie-reci-prozvucali-na-meropriiatii-posviashhennom-osnovaniiu-latviiskogo-gosudarstva.a672428/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Этот день в истории. Какие речи прозвучали на мероприятии, посвященном основанию Латвийского государства?",
-"summary": "Пожалуй, в нашей стране найдется немного людей, которые не узнали бы знаменитую фотографию с провозглашения независимости Латвийской Республики 18 ноября 1918 года в тогдашнем 2-м Рижском городском театре. Однако значительно меньше тех, кто знает, какие слова прозвучали в тот день со сцены, на котор",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 4
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/pogoda/18.11.2026-sreda-18-noiabria-oblacno-mestami-proidut-dozdi.a672336/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Среда, 18 ноября: облачно, местами пройдут дожди",
-"summary": "В праздничный день небо будет затянуто облаками. В первой половине дня местами на востоке страны, а во второй половине дня уже на большей части территории ожидается небольшой дождь, прогнозируют синоптики.",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 6
-},
-{
-"link": "https://rus.lsm.lv/statja/za-efirom/tochka-zrenija/18.11.2026-den-nezavisimosti-latvii-i-provozglasenie-ukrainskoi-narodnoi-respubliki.a671669/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "День независимости Латвии и провозглашение Украинской народной республики",
-"summary": "Главный праздник Латвии, провозглашение Независимости, отмечается 18 ноября. О нем и его интересных деталях сказано немало. Но его значение и уроки кажутся еще более рельефными в сравнении с важной украинской датой — 20 ноября была учреждена Украинская народная республика. Эти события произошли во в",
-"pub": "2026-11-18",
-"source": "rus.lsm.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8585782",
-"title": "Kleinbergs valsts svētkos aicina vairāk lepoties ar saviem un citu panākumiem",
-"summary": "Latvijas lielākā vērtība ir tās cilvēki, viņu drosme, uzņēmība, radošums un spēja darīt vairāk nekā no viņiem tiek sagaidīts, Rīgas domes svinīgajā sēdē par godu Latvijas Republikas proklamēšanas 108. gadadienai uzsvēra Rīgas mērs Viesturs Kleinbergs (P).",
-"pub": "2026-11-18",
-"source": "tvnet.lv",
-"score": 3
-},
-{
-"link": "https://pmo.ee/8585711",
-"title": "FOTO ⟩ \"Lielajā dzintarā\" izskanējis valsts svētku koncerts ar Zigmara Liepiņa opusu \"Mesa 2020\"",
-"summary": "Otrdien, 17. novembrī, Latvijas 108. dzimšanas dienas priekšvakarā, klausītāji Liepājas koncertzālē \"Lielais dzintars\" un tiešraidē pie ekrāniem visā pasaulē baudīja valsts svētku koncertu kopā ar spožākajiem akadēmiskās mūzikas māksliniekiem diriģenta Jāņa Liepiņa vadībā.",
-"pub": "2026-11-18",
-"source": "tvnet.lv",
-"score": 10
-},
-{
-"link": "https://pmo.ee/8585665",
-"title": "Arhibīskaps aicina politiķus izmantot uzticību, lai paveiktu vairāk",
-"summary": "Nesenakās parlamenta vēlēšanās vienam politiskajam spēkam uzticēts īpaši daudz, un tas dod iespēju paveikt to, kas iepriekš politiskās sadrumstalotības dēļ nav izdevies, valsts svētkiem veltītajā dievkalpojumā Rīgas Doma baznīcā sacīja Latvijas Evaņģēliski luteriskās baznīcas arhibīskaps Rinalds Gra",
-"pub": "2026-11-18",
-"source": "tvnet.lv",
-"score": 3
-},
-{
-"link": "https://pmo.ee/8585526",
-"title": "Rīgā valsts svētkos plaši satiksmes ierobežojumi",
-"summary": "Latvijas Republikas proklamēšanas 108. gadadienas svinību laikā Rīgā gaidāmi plaši satiksmes ierobežojumi, informēja Rīgas pašvaldības Ārējās komunikācijas nodaļā.",
-"pub": "2026-11-18",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8585638",
-"title": "Высшие должностные лица государства возложили цветы к памятнику Свободы",
-"summary": "18 ноября Латвия отмечает 108-ю годовщину провозглашения независимости. В честь государственного праздника у Памятника Свободы в Риге состоялась торжественная церемония возложения цветов, в которой приняли участие президент страны, премьер-министр и другие высшие должностные лица государства.",
-"pub": "2026-11-18",
-"source": "rus.tvnet.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8585477",
-"title": "ВИДЕО ⟩ Госполиция опубликовала праздничное поздравление ко дню рождения Латвии",
-"summary": "В честь 108-й годовщины провозглашения Латвийской Республики Государственная полиция опубликовала праздничное видеопоздравление Латвии.",
-"pub": "2026-11-18",
-"source": "rus.tvnet.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8584233",
-"title": "18 ноября в Риге: куда идти за праздничным настроением - от утреннего парада до ночных световых шоу",
-"summary": "В честь 108-й годовщины провозглашения независимости Латвии 18 ноября по всей Риге пройдут праздничные мероприятия. Жителей и гостей столицы ждут концерты, световые шоу и другие торжества. RUS TVNET собрал программу самых ярких событий этого дня.",
-"pub": "2026-11-18",
-"source": "rus.tvnet.lv",
-"score": 8
-},
-{
-"link": "https://www.delfi.lv/video/54057146/kapec/120142796/priecaties-un-izbaudit-kas-mums-dots-kapec-intervija-ar-eksprezidenti-vairu-viku-freibergu",
-"title": "Priecāties un izbaudīt, kas mums dots – \"Kāpēc\" intervija ar Vairu Vīķi-Freibergu valsts svētkos",
-"summary": "\"Mums atkal un atkal sev jāatgādina – izbaudīsim to, kas mums patlaban ir dots, un rūpēsimies, cik nu mūsu spēkos, lai tas tā arī paliktu!\" tā \"Delfi TV\" raidījumā \"Kāpēc\" aicina kādreizējā Latvijas Valsts prezidente Vaira Vīķe-Freiberga. Kāpēc tik daudz Latvijas iedzīvotāju nepiedalās vēlēšanās un ",
-"pub": "2026-11-18",
-"source": "delfi.lv",
-"score": 3
-},
-{
-"link": "https://rus.delfi.lv/57860/latvia/120143000/tanki-istrebiteli-soldaty-flagi-18-stran-chto-pokazhut-na-voennom-parade-v-rige",
-"title": "Танки, истребители, солдаты, флаги 18 стран. Что покажут на военном параде в Риге?",
-"summary": "18 ноября, в 108-ю годовщину провозглашения Республики Латвия, в 13.30 в Риге, на набережной 11 ноября, пройдет военный парад Национальных вооруженных сил (НВС), союзных подразделений и служб, участвующих в обороне страны. В нём примут участие военнослужащие Латвии и союзников, будет представлена об",
-"pub": "2026-11-18",
-"source": "rus.delfi.lv",
-"score": 6
-},
-{
-"link": "https://pmo.ee/8585436",
-"title": "Latvijas dzimšanas dienas uguņošana notiks trīs pilsētās",
-"summary": "Atzīmējot Latvijas dzimšanas dienu, šodien Ogrē, Ventspilī un Jūrmalā plānota svētku uguņošana, liecina pašvaldību sniegtā informācija.",
-"pub": "2026-11-18",
-"source": "apollo.lv",
-"score": 8
-},
-{
-"link": "https://pmo.ee/8585428",
-"title": "Valsts svētkos sabiedriskais transports vairākās pilsētās būs bez maksas",
-"summary": "Šodien, Latvijas Republikas proklamēšanas 108. gadadienā, vairākās pilsētās sabiedriskais transports būs bez maksas, informēja attiecīgajās pašvaldībās.",
-"pub": "2026-11-18",
-"source": "apollo.lv",
-"score": 6
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/18/nociu-nacnetsia-sinoptiki-rasskazali-o-pogode-v-blizaisie-sutki_2?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Ночью начнётся: синоптики рассказали о погоде в ближайшие сутки",
-"summary": "В четверг, 19 ноября, в Латвии сохранится преимущественно облачная погода, во многих районах пройдут дожди. Местами на востоке страны возможен мокрый снег, прогнозирует Латвийский центр окружающей среды, геологии и метеорологии (LVĢMC).",
-"pub": "2026-11-18",
-"source": "bb.lv",
-"score": 2
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/18/nociu-nacnetsia-sinoptiki-rasskazali-o-pogode-v-blizaisie-sutki?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Ночью начнётся: синоптики рассказали о погоде в ближайшие сутки",
-"summary": "В четверг, 19 ноября, в Латвии сохранится преимущественно облачная погода, во многих районах пройдут дожди. Местами на востоке страны возможен мокрый снег, прогнозирует Латвийский центр окружающей среды, геологии и метеорологии (ЛЦОСГМ).",
-"pub": "2026-11-18",
-"source": "bb.lv",
-"score": 2
-},
 {
 "link": "https://bb.lv/statja/nasha-latvija/2026/11/18/sobaki-losadi-i-policeiskie-neobycnoe-pozdravlenie-ko-dniu-nezavisimosti-latvii-foto?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "title": "Собаки, лошади и люди в форме: силовые службы Латвии необычно поздравили страну с праздником (ФОТО)",
@@ -4861,12 +4637,233 @@
 "pub": "2026-11-30",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/kulturtelpa/01.12.2026-tiesraide-radio-naba-svin-24-gadadienu-koncerti-sarunas-un-svinibas-dienas-garuma.a674060/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "TIEŠRAIDE: «Radio Naba» svin 24. gadadienu! Koncerti, sarunas un svinības dienas garumā",
+"summary": "Latvijas Radio 6 – LU \"Radio Naba\" 1. decembrī aicina klausītājus piedzīvot eksperimentālu mākslas un skaņas maratonu \"Naba raida XXIV\", svinot radiostacijas 24. pastāvēšanas gadadienu. No pulksten 13.00 audio un video tiešraidēs gaidāma bagātīga koncertu, sarunu un radošu notikumu programma, kurā i",
+"pub": "2026-12-01",
+"source": "lsm.lv",
+"score": 5
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/01.12.2026-valsts-aizsardzibas-dienesta-2027-gada-julija-iesaukumam-obligata-karta-atlasis-1400-latvijas-pilsonus.a674190/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Valsts aizsardzības dienesta 2027. gada jūlija iesaukumam obligātā kārtā atlasīs 1400 Latvijas pilsoņus",
+"summary": "Trešdien, 2. decembrī, pulksten 14.30 Aizsardzības ministrijā norisināsies valsts aizsardzības dienestā iesaucamo atlase, kurā pēc nejaušības principa ar speciālu gadījumskaitļu ģenerēšanas programmu kopumā tiks atlasīti 1400 Latvijas pilsoņi – vīrieši primāri vecumā no 18 līdz 19 gadiem. Tas ir iev",
+"pub": "2026-12-01",
+"source": "lsm.lv",
+"score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/vecaki-un-berni/radosas-idejas-katrai-dienai/01.12.2026-vecakiem-un-berniem-kopa-veicamo-darbu-kalendars-decembrim-idejas-katrai-dienai.a673994/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Vecākiem un bērniem kopā veicamo darbu kalendārs decembrim. Idejas katrai dienai",
+"summary": "Svētku gaidīšanas laikā daudz darba, lai svētki būtu izdevušies – plānošana, dāvanu gatavošana, rotaļu mācīšanās, gardumu uzburšana, mājas rotāšana un daudz cita darāmā. Mēs sagatavojām idejas, lai palīdzētu jums svinēt skaistus svētkus!",
+"pub": "2026-12-01",
+"source": "lsm.lv",
+"score": 10
+},
+{
+"link": "https://www.lsm.lv/raksts/vecaki-un-berni/radosas-idejas-katrai-dienai/01.12.2026-cepam-lielus-un-mazus-kukulus-ziemassvetku-laikam-izdrukajamas-darba-lapas-pirmsskoleniem.a673991/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Cepam lielus un mazus kukuļus Ziemassvētku laikam! Izdrukājamas darba lapas pirmsskolēniem",
+"summary": "Decembris ir Ziemassvētkus svinēšanas un jaunā gada gaidīšanas laiks. Skaistai svinēšanai jāgatavojas – aicinām mācīties tautasdziesmas, rotāt eglīti, gatavot dāvanas un pētīt dabu.",
+"pub": "2026-12-01",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/01.12.2026-v-xudozestvennoi-akademii-v-tecenie-dvux-nedel-proidut-tradicionnye-otkrytye-smotry-rabot-studentov.a674209/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "В Художественной академии в течение двух недель пройдут традиционные открытые смотры работ студентов",
+"summary": "В Латвийской художественной академии в течение двух недель будут проходить традиционные Открытые смотры. На временных экспозициях, размещенных в нескольких корпусах академии, каждый желающий сможет познакомиться с творческими работами студентов отделений живописи, графики, реставрации, рисунка, сцен",
+"pub": "2026-12-01",
+"source": "rus.lsm.lv",
+"score": 2
+},
+{
+"link": "https://rus.lsm.lv/statja/novosti/obschestvo/01.12.2026-dlia-letnego-prizyva-na-sluzbu-gosoborony-v-obiazatelnom-poriadke-otberut-1400-grazdan.a674201/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Для летнего призыва на Службу гособороны в обязательном порядке отберут 1400 граждан",
+"summary": "В среду, 2 декабря, в 14:30 в Министерстве обороны состоится отбор призывников Службы гособороны: с помощью специальной программы генерации случайных чисел будут выбраны 1 400 граждан Латвии — мужчины преимущественно в возрасте от 18 до 19 лет. Это значительно больше, чем годом ранее: на июльский пр",
+"pub": "2026-12-01",
+"source": "rus.lsm.lv",
+"score": 2
+},
+{
+"link": "https://rus.lsm.lv/statja/kultura/muzika/01.12.2026-priamoi-efir-s-1300-radio-naba-otmecaet-24-letie-koncerty-besedy-i-prazdnik-v-tecenie-vsego-dnia.a674155/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "ПРЯМОЙ ЭФИР с 13.00: Radio Naba отмечает 24-летие! Концерты, беседы и праздник в течение всего дня",
+"summary": "1 декабря Latvijas Radio 6 — университетская радиостанция LU Radio Naba — приглашает слушателей на экспериментальный марафон искусства и звука Naba raida XXIV, посвященный 24-летию радиостанции. С 13:00 в прямом эфире — аудио- и видеотрансляции концертов, бесед и творческих событий с участием авторо",
+"pub": "2026-12-01",
+"source": "rus.lsm.lv",
+"score": 3
+},
+{
+"link": "https://rus.lsm.lv/statja/novosti/obschestvo/01.12.2026-gosagentstvo-zaniatosti-1-dekabria-vpervye-provodit-iarmarku-vakansii-dlia-vysokokvalificirovannyx-specialistov.a674148/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Госагентство занятости 1 декабря впервые проводит ярмарку вакансий для высококвалифицированных специалистов",
+"summary": "Государственное агентство занятости (NVA) во вторник, 1 декабря, впервые проводит ярмарку вакансий для высококвалифицированных специалистов. Посетители ярмарки вакансий смогут встретиться с работодателями, ознакомиться с актуальными предложениями о работе и получить полезные знания для развития карь",
+"pub": "2026-12-01",
+"source": "rus.lsm.lv",
+"score": 6
+},
+{
+"link": "https://jauns.lv/raksts/zinas/740505-apsleptas-velmes-un-mezonigi-instinkti-izzinota-legendara-latvijas-makslas-akademijas-karnevala-tema",
+"title": "Apslēptas vēlmes un mežonīgi instinkti – izziņota leģendārā Latvijas Mākslas akadēmijas karnevāla tēma",
+"summary": "Latvijas Mākslas akadēmijas (LMA) 87. karnevāls notiks 2027. gada 5. februārī, un to pavadīs tēma “Purva alkas: Iestigšanas svētki”.",
+"pub": "2026-12-01",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://rus.jauns.lv/article/afisha/740474-v-rige-otkroetsia-besplatnyi-svetovoi-park-kotoryi-budet-rabotat-daze-posle-novogodnix-prazdnikov",
+"title": "В Риге откроется бесплатный световой парк, который будет работать даже после новогодних праздников",
+"summary": "Световые туннели, сияющий Млечный Путь, сказочные животные и хрустальная люстра под открытым небом - уже в ближайшие выходные в Риге появится еще одно место для атмосферных зимних прогулок. Причем наслаждаться праздничной иллюминацией здесь можно будет совершенно бесплатно почти два месяца.",
+"pub": "2026-12-01",
+"source": "rus.jauns.lv",
+"score": 11
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/740478-v-latvii-slucainym-obrazom-otberut-1400-muzcin-dlia-sluzby-v-armii-kak-proverit-kto-popal-v-spisok",
+"title": "В Латвии случайным образом отберут 1400 мужчин для службы в армии. Как проверить, кто попал в список?",
+"summary": "В среду, 2 декабря, в Министерстве обороны Латвии состоится очередной отбор призывников на службу государственной обороны. С помощью специальной компьютерной программы будут выбраны 1400 мужчин, причем за процессом отбора можно будет наблюдать в прямом эфире.",
+"pub": "2026-12-01",
+"source": "rus.jauns.lv",
+"score": 4
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/739008-dvazdy-po-cetyre-dnia-otdyxa-kakimi-budut-rozdestvenskie-i-novogodnie-vyxodnye-v-latvii",
+"title": "Дважды по четыре дня отдыха: какими будут рождественские и новогодние выходные в Латвии",
+"summary": "Декабрь 2026 года порадует жителей Латвии сразу двумя продолжительными праздничными периодами. Благодаря удачному расположению Рождества и Нового года в календаре работающие смогут дважды отдохнуть по четыре дня подряд.",
+"pub": "2026-12-01",
+"source": "rus.jauns.lv",
+"score": 3
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/740324-po-vsei-latvii-poiavliaiutsia-doma-novogo-tipa-dlia-pozilyx-liudei-cto-v-nix-osobennogo",
+"title": "По всей Латвии появляются дома нового типа для пожилых людей. Что в них особенного?",
+"summary": "4 декабря 2026 года в 11:00 в Лиепае по адресу ул. Лабрага, 11, состоится торжественное открытие апартаментов для пожилых людей RŪRE – Liepāja. Это новый комплекс долговременного социального ухода.",
+"pub": "2026-11-30",
+"source": "rus.jauns.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593297",
+"title": "Sadursmes autostāvvietās var izmaksāt pat vairākus tūkstošus eiro. Kā no tām izvairīties?",
+"summary": "Šogad apdrošināšanas akciju sabiedrība \"BTA Baltic Insurance Company\" (BTA) saņēmusi jau teju 1400 KASKO apdrošināšanas atlīdzību pieteikumu par negadījumiem stāvvietās. Tuvojoties Ziemassvētkiem un Jaunajam gadam, kad pie veikaliem un tirdzniecības centriem gaidāma intensīvāka satiksme, BTA un auto",
+"pub": "2026-12-01",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593298",
+"title": "Liepājā starptautiskā forumā \"miers (ne)mierā\" diskutēs par miera nākotni nemierpilnā pasaulē",
+"summary": "Pulcējot politikas un sociālo zinātņu ekspertus, filozofus, māksliniekus un kultūras profesionāļus no dažādām valstīm, 2027. gada 27. un 28. februārī Liepājas Latviešu biedrības namā programmas \"Liepāja – Eiropas kultūras galvaspilsēta 2027\" (Liepāja 2027) ietvaros norisināsies starptautisks forums ",
+"pub": "2026-12-01",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://pmo.ee/8593263",
+"title": "\"Vizuāli esam ļoti līdzīgi, bet raksturu ziņā…\" Gatis Grāvers atklāj, kā iejuties slavenā tēva lomā filmā par \"Jumpravu\"",
+"summary": "25. novembrī pirmizrādi piedzīvoja filma \"Jumprava. Lielais notikums\", kur Aigara Grāvera loma uzticēta viņa dēlam Gatim.",
+"pub": "2026-12-01",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593224",
+"title": "Aktieris Ritvars Logins un flautiste Rūta Sīpola aicina uz dzejkoncertu \"Saviem vārdiem\"",
+"summary": "Sestdien, 5. decembrī, plkst. 18.00 Kultūras centrā \"Iļģuciems\" uz dzejkoncertu \"Saviem vārdiem\" aicina Jaunā Rīgas teātra aktieris Ritvars Logins un flautiste Rūta Sīpola. Abu jauno mākslinieku satikšanās kļūs par muzikālu un poētisku ceļojumu Knuta Skujenieka dzejā, vēstulēs un dziesmās, meklējot ",
+"pub": "2026-12-01",
+"source": "tvnet.lv",
+"score": 7
+},
+{
+"link": "https://pmo.ee/8593160",
+"title": "Полиция задержала объявленного в розыск мужчину; изъяты наркотики и наличные деньги",
+"summary": "Сотрудники 4-го бюро Управления криминальной полиции Рижского регионального управления Государственной полиции в сотрудничестве со 2-м отделом 1-го бюро Рижского регионального управления 13 ноября этого года провели следственные и оперативные мероприятия в рамках ранее начатого уголовного процесса п",
+"pub": "2026-12-01",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593335",
+"title": "Gatis Grāvers atklāj, kā iejuties slavenā tēva lomā filmā par \"Jumpravu\"",
+"summary": "Novembra izskaņā pirmizrādi piedzīvoja filma \"Jumprava. Lielais notikums\", kur Aigara Grāvera loma uzticēta viņa dēlam Gatim. Viņš stāsta, kā iejuties tēva lomā.",
+"pub": "2026-12-01",
+"source": "apollo.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593083",
+"title": "VIDEO ⟩ Paziņoti pirmie \"Summer Sound 2027\" mākslinieki",
+"summary": "Nākamā gada 30. un 31. jūlijā Liepājas pludmalē jau 15. reizi notiks Baltijas grandiozākais mūzikas festivāls \"Summer Sound\". Uz festivāla vētrainās skatuves varēsim sagaidīt elektroniskās deju mūzikas visskaļāko trompeti – austrālieti Timmy Trumpet, britu hitu producentu Sigala un leģendāro Latvija",
+"pub": "2026-12-01",
+"source": "apollo.lv",
+"score": 6
+},
+{
+"link": "https://pmo.ee/8593081",
+"title": "Vācijā drošības draudu dēļ slēdz Ziemassvētku tirdziņu",
+"summary": "Vācijas rietumu pilsētā Trīrē pirmdien drošības apdraudējuma dēļ slēgts Ziemassvētku tirdziņš. Plašas policijas meklēšanas operācijas rezultātā aizturēts 22 gadus vecs vīrietis, vēsta \"Euronews\".",
+"pub": "2026-12-01",
+"source": "apollo.lv",
+"score": 10
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/12/01/vy-zaxoteli-by-proxodit-obsledovanie-v-gostinice-tureckie-stomatologi-vyzvali-trevogu-u-latviiskix-vracei?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "«Вы захотели бы проходить обследование в гостинице?» Турецкие стоматологи вызвали тревогу у латвийских врачей",
+"summary": "Бесплатная консультация, индивидуальный план лечения и возможность существенно сэкономить на восстановлении зубов — такими предложениями турецкие стоматологи привлекали внимание жителей Латвии в социальных сетях. Однако запланированный в рижской гостинице прием пациентов пришлось отменить после вмеш",
+"pub": "2026-12-01",
+"source": "bb.lv",
+"score": 2
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/12/01/pervyi-den-zimy-v-latvii-gde-vo-vtornik-budet-6-gradusov-a-gde-soxranitsia-moroz?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Первый день зимы в Латвии: где во вторник будет +6 градусов, а где сохранится мороз",
+"summary": "Первый день календарной зимы в Латвии пройдет преимущественно под облачным небом, но сильных осадков синоптики не прогнозируют. При этом температурные различия между регионами будут заметными: если во внутренних районах страны сохранится небольшой мороз, то на побережье воздух прогреется до +6 граду",
+"pub": "2026-12-01",
+"source": "bb.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/francuzi-kas-atbrauc-uz-latviju-to-redz-bet-mes-pasi-ne-sieviete-dalas-visai-divaina-noverojuma",
+"title": "Francūži, kas atbrauc uz Latviju, to redz, bet mēs paši – nē: sieviete dalās visai dīvainā novērojumā",
+"summary": "Franczūži ar aizrautību filmē gan mūsu lidostu, gan Ziemassvētku tirdziņu, kamēr paši latvieši ik uz soļa atrod iemeslu paburkšķēt – ar šādu interesantu novērojumu dalījusies kāda “Threads” lietotāja. Un, visticamāk, liela daļa piekritīs, ka viņai ir pilnīga taisnība. “Atbrauc cilvēki no Francijas –",
+"pub": "2026-12-01",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/rezeknes-dome-lems-vai-satversmes-tiesa-apstridet-koncertzales-gors-likumu",
+"title": "Rēzeknes dome lems, vai Satversmes tiesā apstrīdēt koncertzāles “Gors” likumu",
+"summary": "Rēzeknes dome piektdien, 4. decembrī, lems par vēršanos Satversmes tiesā (ST) saistībā ar Rēzeknes koncertzāles “Gors” likumu, liecina izsludinātā sēdes darba kārtība. Sēde notiks piektdien plkst. 9, pašlaik tās darba kārtībā iekļauti pieci jautājumi. Dome lems arī par projekta “Profesionālas veļas ",
+"pub": "2026-12-01",
+"source": "la.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/ko-sogad-uzdavinat-savejiem-ziemassvetkos-d-vitamins-neliela-bet-vertiga-davana-rupes-par-milo-cilveku-veselibu",
+"title": "Ko šogad uzdāvināt savējiem Ziemassvētkos? D vitamīns – neliela, bet vērtīga dāvana rūpēs par mīļo cilvēku veselību",
+"summary": "Tuvojoties Ziemassvētkiem, arvien biežāk domājam, ko šogad likt zem eglītes saviem mīļajiem. Lielākoties jau gribas, lai dāvana ir noderīga un sagādā prieku, lai tā parāda rūpes un mīļumu, vai ne? Mums ir variants! Dāvanas, kas palīdz parūpēties par tiem, ko mīlam, vienmēr būs tiešs trāpījums mērķī.",
+"pub": "2026-12-01",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/lai-davana-pec-tam-neapput-dzili-atvilktne-10-noderigas-idejas-ko-davinat-kolegiem-ziemassvetkos",
+"title": "Lai dāvana pēc tam neapput dziļi atvilktnē – 10 noderīgas idejas, ko dāvināt kolēģiem Ziemassvētkos",
+"summary": "Decembris darbā mēdz būt viens no saspringtākajiem gada mēnešiem. Jāpagūst nobeigt iesāktos darbus, jāatrisina pēdējie jautājumi, jāplāno svētki, jādomā par ģimeni un jāatrod dāvanas. Tikmēr darba kolektīvā pamazām sākas sarunas par Ziemassvētku pārsteigumiem un tradicionālo dāvanu apmaiņu, kas daud",
+"pub": "2026-12-01",
+"source": "la.lv",
+"score": 8
+},
+{
+"link": "https://www.la.lv/ko-lai-es-saku-dzivokla-ipasniekam-marim-apnicis-ka-prieksnieks-algu-maksa-pec-saviem-ieskatiem",
+"title": "“Ko lai es saku dzīvokļa īpašniekam?” Mārim apnicis, ka priekšnieks algu maksā pēc saviem ieskatiem",
+"summary": "Algas diena daudziem ir gandrīz kā ikmēneša mazā svētku diena, beidzot var samaksāt rēķinus, nopirkt ko garšīgu un ieplānot nākamos tēriņus. Taču citiem šis datums sagādā nevis prieku, bet gan satraukumu un negulētas naktis, domājot, vai vispār saņems godīgi nopelnīto naudu. LA.LV redakcijā vērsies ",
+"pub": "2026-12-01",
+"source": "la.lv",
+"score": 2
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
 [
 "2026-10-29",
@@ -8935,31 +8932,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://pmo.ee/8541600",
-"https://pmo.ee/8570964",
-"https://www.lsm.lv/raksts/kultura/maksla/25.10.2026-makslinieks-roberts-kolcovs-par-slinkuma-briziem-puikiem-vajag-disciplinu-un-disciplina-ir-glabins.a667942/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.jauns.lv/article/lifestyle/734935-kim-kardasian-proizvela-furor-v-rime-poiavivsis-v-leopardovom-plate-iz-1980-x-godov",
-"https://pmo.ee/8571087",
-"https://pmo.ee/8570215",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/26.10.2026-ko-par-latvijas-isfilmam-doma-starptautiska-auditorija-atklaj-riga-iff-zurija.a669052/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/26.10.2026-pazudusi-vecaki-un-sausmas-gimenes-ligzdina-ko-sonedel-redzet-kino.a669054/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kino/26.10.2026-isceznuvsie-roditeli-i-uzasy-v-semeinom-gnezdyske-cto-posmotret-v-kino-na-etoi-nedele.a669071/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.jauns.lv/article/lifestyle/734965-ot-semeinogo-trillera-do-vampirskoi-gei-dramy-filmy-riga-iff-kotorye-vyidut-v-sirokii-prokat",
-"https://pmo.ee/8571496",
-"https://pmo.ee/8571640",
-"https://pmo.ee/8571546",
-"https://www.la.lv/lvm-dabas-parks-tervete-aicina-baudit-rudens-krasnumu-un-apmeklet-radosas-darbnicas",
-"https://www.la.lv/pasi-ka-tauta-esam-vien-vainigi-tuvojoties-halovinam-uzvirmo-asas-diskusijas-par-so-svetku-svinesanu",
-"https://rus.jauns.lv/article/afisha/735092-takogo-botaniceskogo-sada-vy-eshhe-ne-videli-v-rige-gotoviat-masstabnoe-svetovoe-sou",
-"https://rus.jauns.lv/article/afisha/735114-gigantskii-korablik-svetiashhiesia-griby-letaiushhii-ekran-i-ne-tolko-cem-udivit-staro-riga-2026",
-"https://rus.jauns.lv/article/afisha/735042-latviiskii-flag-nad-moriami-mira-v-ventspilse-pokazut-istorii-otvaznyx-kapitanov",
-"https://bb.lv/statja/nasha-latvija/2026/10/26/vdoxnovlennye-adom-obycai-s-priblizeniem-xellouina-socseti-sporiat-o-tom-nado-li-ego-prazdnovat-v-latvii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://jauns.lv/raksts/zinas/735128-saldus-novada-prezentets-prevencijas-plans-bernu-aizsardzibai-no-seksualas-izmantosanas",
-"https://pmo.ee/8570207",
-"https://jauns.lv/raksts/zinas/732318-kur-un-ka-nosvinet-baisakos-gada-svetkus-halovinu-spoku-un-sausmu-kalendars-visai-latvijai",
-"https://jauns.lv/raksts/zinas/735195-rigas-laikmetigas-makslas-telpa-tiks-atklata-elizabetes-andersones-pirma-personalizstade",
-"https://jauns.lv/raksts/sievietem/734731-stasts-burcina-ar-garsu-davinat",
-"https://bb.lv/statja/kultura/2026/10/27/gorod-kosmarov-vampiry-i-sou-sotni-dronov-v-latvii-otkrylsia-neobycnyi-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.la.lv/latvijas-zivju-produkcija-ar-konkuretspeju-pasaules-tirgu",
 "https://rus.jauns.lv/article/afisha/735293-v-proslom-godu-prisli-20-tysiac-celovek-cem-ezitis-migla-udivit-gostei-na-xellouin-2026",
 "https://www.lsm.lv/raksts/kultura/muzika/27.10.2026-ka-par-mocartu-stasta-sodien-ieskats-vines-multimedialaja-izstade-mits-par-mocartu.a669319/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -9734,7 +9706,32 @@
 "https://rus.jauns.lv/article/novosti/740235-kto-toropitsia-tot-platit-vtridoroga-rizane-obsuzdaiut-ceny-na-elki-za-mesiac-do-rozdestva",
 "https://pmo.ee/8592397",
 "https://www.la.lv/video-noklausies-tev-patiks-aktieru-duets-grabulis-izdod-ziemassvetku-graveju-masin-bralit-ej-tu-nost",
-"https://www.la.lv/20-spozas-un-viegli-realizejamas-idejas-ziemassvetku-elfa-darbiem-un-nedarbiem-kas-liks-berniem-spiegt-no-sajusmas"
+"https://www.la.lv/20-spozas-un-viegli-realizejamas-idejas-ziemassvetku-elfa-darbiem-un-nedarbiem-kas-liks-berniem-spiegt-no-sajusmas",
+"https://www.lsm.lv/raksts/kultura/muzika/30.11.2026-tas-bija-vesturisks-mirklis-riga-viesojas-legendarais-trompetists-vintons-marsaliss.a674100/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/30.11.2026-roze-un-maigais-briesmonis-kino-repertuaru-jaunumos-riga-iff-filmas.a674040/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/maksla/30.11.2026-muzigais-partapsanas-cikls-un-trauslais-dzivibas-speks-laimdotas-malles-izstade-zvaigznu-putekli.a674016/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/muzika/30.11.2026-eto-byl-istoriceskii-moment-v-rige-vystupaet-legendarnyi-trubac-uinton-marsalis.a674125/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/kino/30.11.2026-roza-i-neznyi-monstr-filmy-riga-iff-v-novom-kinoprokate.a674055/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/iskusstvo/30.11.2026-vecnyi-cikl-prevrashhenii-i-xrupkaia-sila-zizni-vystavka-laimdoty-malle-zvezdnaia-pyl.a674017/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://pmo.ee/8592785",
+"https://www.delfi.lv/life/56017218/atputa/120144140/cik-sogad-maksa-ziemassvetku-vecisa-ruku-vai-elfu-izsaukums-uz-majam-skolam-un-bernudarziem",
+"https://www.delfi.lv/life/56017218/atputa/120144544/ko-likt-zem-eglites-lai-trapitu-desmitnieka-gramatu-blogeres-ieteikumi",
+"https://rus.delfi.lv/57860/latvia/120144568/rashody-na-festival-sveta-v-yurmale-vyzvali-voprosy-deputat-obratilsya-v-goskontrol",
+"https://bb.lv/statja/nasha-latvija/2026/11/30/prazdnik-sveta-za-125-milliona-evro-v-iurmale-trebuiut-proverit-rasxody-na-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/kamer-valsts-mekle-kur-ietaupit-indriksone-atgadina-par-tiem-kurus-nedrikst-aizmirst",
+"https://www.la.lv/vecgada-ballite-ar-musiqq-kura-pilseta-vini-ieskandinas-jauno-gadu",
+"https://www.la.lv/foto-video-mazpilsetas-izgriez-pogas-rigai-iedzivotaji-neizpratne-par-svetku-eglem",
+"https://www.la.lv/foto-cena-ir-krietni-zem-tirgus-vertibas-mazdels-martins-tirgo-vecteva-staditas-eglites-ledmane",
+"https://www.lsm.lv/raksts/vecaki-un-berni/radosas-idejas-katrai-dienai/01.12.2026-vecakiem-un-berniem-kopa-veicamo-darbu-kalendars-decembrim-idejas-katrai-dienai.a673994/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/vecaki-un-berni/radosas-idejas-katrai-dienai/01.12.2026-cepam-lielus-un-mazus-kukulus-ziemassvetku-laikam-izdrukajamas-darba-lapas-pirmsskoleniem.a673991/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/muzika/01.12.2026-priamoi-efir-s-1300-radio-naba-otmecaet-24-letie-koncerty-besedy-i-prazdnik-v-tecenie-vsego-dnia.a674155/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/obschestvo/01.12.2026-gosagentstvo-zaniatosti-1-dekabria-vpervye-provodit-iarmarku-vakansii-dlia-vysokokvalificirovannyx-specialistov.a674148/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/740505-apsleptas-velmes-un-mezonigi-instinkti-izzinota-legendara-latvijas-makslas-akademijas-karnevala-tema",
+"https://rus.jauns.lv/article/afisha/740474-v-rige-otkroetsia-besplatnyi-svetovoi-park-kotoryi-budet-rabotat-daze-posle-novogodnix-prazdnikov",
+"https://rus.jauns.lv/article/novosti/739008-dvazdy-po-cetyre-dnia-otdyxa-kakimi-budut-rozdestvenskie-i-novogodnie-vyxodnye-v-latvii",
+"https://pmo.ee/8593297",
+"https://pmo.ee/8593083",
+"https://pmo.ee/8593081"
 ],
 "tips_debug": {
 "date": "2026-11-26",
@@ -10221,6 +10218,12 @@
 "text": "no 50,00 EUR 04.06.27 15:00 Zobens un Lemess 2027 Bauskas Pilskalna Estrāde",
 "src": "https://ticketshop.lv/lv/categories/3",
 "seen": "2026-11-29"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108521",
+"text": "no 5,00 EUR 08.01.27 22:00 NEIZSVINĒTAIS JAUNAIS GADS! Fontaine Palace",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-01"
 }
 ],
 "watch_errors": {},
