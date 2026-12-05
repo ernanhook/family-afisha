@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.18325699999999998,
-"calls": 32
+"cost": 0.18390709999999996,
+"calls": 33
 },
 "last_digest": "2026-12-03",
 "shown_ongoing": {
@@ -70,46 +70,6 @@
 "count": 6
 },
 "portal_queue": [
-{
-"link": "https://www.la.lv/eiropa-gatavo-negaiditu-paversienu-benzina-un-dizelauto-ipasniekiem-kas-notiks-pec-2035-gada",
-"title": "Eiropa gatavo negaidītu pavērsienu benzīna un dīzeļauto īpašniekiem! Kas notiks pēc 2035. gada?",
-"summary": "Eiropas Parlamentā (EP) apspriežot iespēju mīkstināt no 2035. gada jaunajām automašīnām paredzētās izmešu prasības, Lietuvas pārstāvji Virdžinijus Sinkevičs un Vītenis Povils Andrjukaitis norāda, ka šāds lēmums Eiropas automobiļu ražotājiem nodrošinātu lielāku elastību. Pēc eiroparlamentāriešu domām",
-"pub": "2026-11-20",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8587050",
-"title": "Ministru prezidenta kundzes elegantajam tēlam pievienojas vēl viena sarkanās kleitas cienītāja",
-"summary": "18. novembris Rīgas pilī šogad bija īpašs arī Ministru prezidenta Andra Kulberga ģimenei. Dienu iepriekš Saeima bija apstiprinājusi viņa vadīto valdību, un valsts svētku pieņemšana pie Valsts prezidenta Edgara Rinkēviča kļuva par vienu no vakariem, kuros uzmanība dabiski pievērsās arī premjera kundz",
-"pub": "2026-11-20",
-"source": "tvnet.lv",
-"score": 6
-},
-{
-"link": "https://pmo.ee/8587048",
-"title": "Sabiedrībā zināmas dāmas svin dzīvi īpašā burziņā",
-"summary": "Lai izrautos no ikdienas steigas un smeltos iedvesmu dzīves svinēšanaisabiedrībā zināmas dāmas pulcējās īpašā pasākumā. Viņu vidū bija māksliniece Ieva Bondare, satura veidotājas Kristīne Stakena, Iveta Simsone un Mairita Liepiņa, aktrise Lelde Dreimane, stiliste Dace Bahmane un daudzas citas.",
-"pub": "2026-11-20",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8587120",
-"title": "\"Es gāju uz pilnu banku!\": Čehova teātra aktrise Elīna Bartkeviča par karjeru un dzīvi starp krievu un latviešu valodu",
-"summary": "\"Tiklīdz mēģinājuma laikā ir kaut kas jākomentē, valoda automātiski pārslēdzas uz latviešu,\" atzīst Mihaila Čehova Rīgas Krievu teātra aktrise un \"Spēlmaņu nakts\" nominante Elīna Bartkeviča. Sarunā ar TVNET+ aktrise stāsta par to, kā viņas dzīvē savijas krievu un latviešu valoda, par sāpīgajiem atte",
-"pub": "2026-11-20",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8585022",
-"title": "\"Я пошла ва-банк\": актриса Театра Чехова Элина Барткевич о карьере и жизни между русским и латышским",
-"summary": "\"Как только во время репетиции нужно что-то прокомментировать, язык автоматически переключается на латышский\", - признается Актриса Рижского русского театра имени Михаила Чехова и номинантка \"Ночи лицедеев\" Элина Барткевич. В беседе с RUS TVNET она рассказала о том, как в ее жизни переплетаются русс",
-"pub": "2026-11-20",
-"source": "rus.tvnet.lv",
-"score": 2
-},
 {
 "link": "https://bb.lv/statja/nasha-latvija/2026/11/20/sobor-arxangela-mixaila-cto-mozno-i-cto-nelzia-delat-pravoslavnym-latvii-21-noiabria-2026-goda?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "title": "Собор Архангела Михаила. Что можно и что нельзя делать православным Латвии 21 ноября 2026 года?",
@@ -4869,9 +4829,52 @@
 "pub": "2026-12-04",
 "source": "bb.lv",
 "score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/05.12.2026-vai-tiesam-redzesim-visu-dokumentalas-filmas-tu-redzesi-visu-recenzija.a674797/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Vai tiešām redzēsim visu? Dokumentālās filmas «Tu redzēsi visu» recenzija",
+"summary": "Dokumentālā filma \"Tu redzēsi visu\" (2026) kļuvusi par visaptverošu pasaules kino fenomenu, kas kinoteātros līdz šim pulcējusi rekordlielu skatītāju skaitu. Pēdējo 30 gadu laikā šāda apmēra interesi dokumentālajā žanrā izpelnījušās vien koncertfilmas vai politiskās dokumentālās filmas, taču \"Tu redz",
+"pub": "2026-12-05",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/literatura/05.12.2026-latgales-prozas-lasijumu-2026-konkursa-uzvar-silvestrs-solovjevs-ar-stastu-jei.a674825/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "«Latgales prozas lasījumu 2026» konkursā uzvar Silvestrs Solovjevs ar stāstu «Jei!»",
+"summary": "Latvijas literatūras festivālā \"Prozas lasījumi\" šogad pirmo reizi reģionālie prozas konkursi aptver visus Latvijas kultūrvēsturiskos novadus, tostarp arī Sēliju. Festivāla programmā sestdien, 5. decembrī, Rīgā, grāmatmīļu namā \"Valters un Rapa\", ar saviem stāstiem pulcēsies reģionālo konkursu uzvar",
+"pub": "2026-12-05",
+"source": "lsm.lv",
+"score": 5
+},
+{
+"link": "https://bb.lv/statja/kultura/2026/12/05/magiia-predprazdnicnyx-melodii-dzintari-priglasaet-na-rozdestvenskii-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Магия предпраздничных мелодий: «Дзинтари» приглашает на Рождественский фестиваль!",
+"summary": "Рождество в Латвии немыслимо без пушистой, богато украшенной елки, без венков Адвента и пряного вкуса пипаркукас.",
+"pub": "2026-12-05",
+"source": "bb.lv",
+"score": 5
+},
+{
+"link": "https://www.la.lv/krasai-ir-nozime-luk-kados-tonos-jarota-ziemassvetku-eglite-lai-piesaistitu-veiksmi-2027-gada",
+"title": "Krāsai ir nozīme! Lūk, kādos toņos jārotā Ziemassvētku eglīte, lai piesaistītu veiksmi 2027. gadā",
+"summary": "Gatavojoties Ziemassvētkiem un 2027. gada sagaidīšanai un izvēloties eglītes rotājumus, ieteicams pievērst uzmanību piecām krāsām, kas spēj piesaistīt veiksmi. Šie toņi ir saistīti ar pieciem elementiem – koku, uguni, zemi, metālu un ūdeni – un simbolizē labklājību, atjaunošanos, harmoniju un mieru,",
+"pub": "2026-12-05",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/no-masinas-biju-prom-45-sekundes-sieviete-pie-tirdzniecibas-centra-piedzivo-nepatikamu-parsteigumu-un-bridina-citus",
+"title": "“No mašīnas biju prom 45 sekundes…” Sieviete pie tirdzniecības centra piedzīvo nepatīkamu pārsteigumu un brīdina citus",
+"summary": "Pirmssvētku laikā, kad daudzi steidz iegādāties dāvanas un apmeklē vairākus veikalus pēc kārtas, automašīnās mēdzam atstāt nopirktās dāvanas. Iepirkumu maisiņi, somas un citas mantas tiek atstātas salonā, kamēr paši dodas iepirkties. Taču arī pavisam īsa prombūtne var būt pietiekama, lai garnadži iz",
+"pub": "2026-12-05",
+"source": "la.lv",
+"score": 2
 }
 ],
-"portal_errors": {},
+"portal_errors": {
+"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
+"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
+},
 "places_history": [
 [
 "2026-11-05",
@@ -9522,27 +9525,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://rus.jauns.lv/article/novosti/734324-dva-raza-po-cetyre-vyxodnyx-podriad-kak-ziteli-latvii-budut-rabotat-i-otdyxat-v-noiabre-i-dekabre",
-"https://bb.lv/statja/kultura/2026/11/01/rossiiskaia-mobilizaciia-v-latviiskix-dekoraciiax-riga-sygrala-oblastnoi-centr-rf-i-vosxitila-francuzov?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://jauns.lv/raksts/zinas/736002-dauza-durvis-blaustas-un-bezkaunigi-pieprasa-saldumus-sieviete-pec-halovina-svinibam-neslepj-vilsanos-par-bernu-uzvedibu",
-"https://rus.jauns.lv/article/afisha/736009-rozdestvo-pridet-v-rigu-uze-v-noiabre-kogda-otkroiutsia-iarmarki-i-zazgut-glavnuiu-elku",
-"https://rus.jauns.lv/article/novosti/736008-ne-zvonili-a-lomilis-v-dver-zitelnica-latvii-pozalovalas-na-povedenie-detei-v-xellouin",
-"https://pmo.ee/8575127",
-"https://pmo.ee/8574450",
-"https://pmo.ee/8575133",
-"https://pmo.ee/8575066",
-"https://pmo.ee/8575114",
-"https://pmo.ee/8575075",
-"https://bb.lv/statja/nasha-latvija/2026/11/01/tragediia-v-nepale-v-rige-sobiraiut-sredstva-dlia-semei-33-propavsix-zitelei-latvii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.la.lv/foto-cinevilla-ar-krasnu-svetku-programmu-nosledzies-devinu-dienu-festivals-danger-fest-2026",
-"https://www.la.lv/svesas-durvis-nav-boksa-maiss-un-konfektes-nav-obligata-nodeva-halovina-svinetaji-daudziem-skiet-nepienemami",
-"https://www.lsm.lv/raksts/zinas/latvija/01.11.2026-bauska-jau-tagad-lemj-par-ziemassvetku-egli.a670058/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.la.lv/saulkrastos-konfektes-saliktas-adatas-madliena-saudas-halovina-svinesana-sogad-daudzviet-izgajusi-arpus-robezam",
-"https://pmo.ee/8575303",
-"https://www.delfi.lv/193/politics/120140703/dargaki-sutijumi-un-apkure-lielaki-pabalsti-kas-mainisies-novembri",
-"https://rus.delfi.lv/57860/latvia/120139905/posylki-i-teplo-dorozhe-posobiya-vyshe-latviya-vo-glave-sovbeza-oon-chto-izmenitsya-v-noyabre",
-"https://www.la.lv/dazi-padomi-kas-var-palidzet-uzziedinat-ziemassvetku-kaktusu",
-"https://rus.jauns.lv/article/znamenitosti/736149-video-gde-moi-zont-korol-karl-iii-poterial-terpenie-vo-vremia-oficialnoi-ceremonii",
 "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/02.11.2026-mazs-tels-ar-lielu-raksturu-gimenes-ar-berniem-aicina-uz-muzikalu-izradi-nukucitis.a670186/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://www.lsm.lv/raksts/kultura/maksla/02.11.2026-augu-skats-uz-pasauli-kristines-kutepovas-izstade-ar-augu-acim.a670172/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://rus.lsm.lv/statja/kultura/iskusstvo/02.11.2026-vzgliad-flory-na-mir-vystavka-kristine-kutepovoi-glazami-rastenii.a670189/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -10321,7 +10303,28 @@
 "https://rus.jauns.lv/article/afisha/740780-cvetok-paporotnika-v-zimniuiu-noc-nacionalnyi-teatr-gotovit-prazdnicnyi-koncert",
 "https://rus.jauns.lv/article/lifestyle/741110-velikaia-izabel-iupper-vpervye-priezzaet-na-gastroli-v-latviiu",
 "https://pmo.ee/8595783",
-"https://pmo.ee/8594159"
+"https://pmo.ee/8594159",
+"https://pmo.ee/8594033",
+"https://pmo.ee/8595675",
+"https://bb.lv/statja/kultura/2026/12/04/v-rige-poiavitsia-neobycnaia-rozdestvenskaia-pocta-poslaniia-mozno-budet-otpravit-iz-prianicnogo-domika?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://bb.lv/statja/tehno/2026/12/04/piat-izobretenii-piat-medalei-latviiskie-ucenye-i-skolnik-otlicilis-na-mezdunarodnoi-vystavke?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/pirms-ziemassvetkiem-skoleniem-parbaudijums-pec-parbaudijuma-kadam-nedela-jaraksta-pat-sesi",
+"https://www.la.lv/kapec-svetku-rasols-sanaca-tads-ne-visai-6-kludas-ko-pielauj-pat-pieredzejusas-saimnieces",
+"https://www.la.lv/sniegoti-kalni-ziemassvetku-tirdzini-un-silti-baseini-10-eiropas-galamerki-neaizmirstamam-celojumam-ziema",
+"https://www.la.lv/foto-pie-spices-atklata-viena-no-iespaidigakajam-ziemassvetku-dekoracijam-riga",
+"https://www.la.lv/sutisi-davanu-luk-par-ko-svetku-laika-bridina-omniva-dpd-un-venipak",
+"https://rus.jauns.lv/article/polezno/741155-kak-ne-perenesti-lisnie-rasxody-v-2027-god-i-na-cem-mozno-sekonomit-uze-v-dekabre",
+"https://rus.jauns.lv/article/afisha/741003-sem-koncertov-i-mirovye-zvezdy-saksofona-festival-saxophonia-obieiavil-programmu",
+"https://pmo.ee/8594366",
+"https://pmo.ee/8594947",
+"https://pmo.ee/8590025",
+"https://www.delfi.lv/193/politics/120145072/danute-tomsone-stepanovs-kalve-un-van-gogs-10-raksti-ko-novembri-izlasiju-lidz-galam",
+"https://bb.lv/statja/nasha-latvija/2026/12/04/prokopiev-den-cto-mozno-i-cto-nelzia-delat-pravoslavnym-latvii-5-dekabria-2026-goda?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://bb.lv/statja/lifenews/2026/12/04/vrac-rasskazal-mozno-li-prinimat-vmeste-vitaminy-i-alkogol?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.lsm.lv/raksts/kultura/literatura/05.12.2026-latgales-prozas-lasijumu-2026-konkursa-uzvar-silvestrs-solovjevs-ar-stastu-jei.a674825/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://bb.lv/statja/kultura/2026/12/05/magiia-predprazdnicnyx-melodii-dzintari-priglasaet-na-rozdestvenskii-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/krasai-ir-nozime-luk-kados-tonos-jarota-ziemassvetku-eglite-lai-piesaistitu-veiksmi-2027-gada",
+"https://www.la.lv/no-masinas-biju-prom-45-sekundes-sieviete-pie-tirdzniecibas-centra-piedzivo-nepatikamu-parsteigumu-un-bridina-citus"
 ],
 "tips_debug": {
 "date": "2026-12-03",
