@@ -71,54 +71,6 @@
 },
 "portal_queue": [
 {
-"link": "https://pmo.ee/8588660",
-"title": "VIDEO ⟩ Stambulas apkaimē izsludināta trauksme – brīvībā izkļuvusi lauvene",
-"summary": "Turcijā uz ziemeļiem no Stambulas pirmdien notiek drošības pasākumi, varasiestādēm reaģējot uz ziņām, ka reģionā savā vaļā klīst lauvene, pavēstīja amatpersonas.",
-"pub": "2026-11-23",
-"source": "apollo.lv",
-"score": 2
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/23/v-rige-zazgut-glavnuiu-rozdestvenskuiu-elku-kogda-i-gde-sostoitsia-prazdnik?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "В Риге зажгут главную рождественскую елку: когда и где состоится праздник",
-"summary": "В субботу, 28 ноября, в 17:00 на Ратушной площади Риги состоится торжественное зажжение рождественской елки. Для жителей и гостей столицы подготовили праздничное представление с музыкой, танцами и сказочными персонажами.",
-"pub": "2026-11-23",
-"source": "bb.lv",
-"score": 9
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/23/uze-v-piatnicu-v-centre-rigi-otkroetsia-rozdestvenskaia-iarmarka-programma-i-vremia-raboty?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Уже в пятницу в центре Риги откроется Рождественская ярмарка: программа и время работы",
-"summary": "В пятницу, 27 ноября, на Домской площади в Риге откроется традиционная Рождественская ярмарка Старого города. Посетителей ждут праздничные угощения, изделия латвийских ремесленников, концерты, развлечения для детей и атмосфера приближающегося Рождества.",
-"pub": "2026-11-23",
-"source": "bb.lv",
-"score": 12
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/11/23/bolee-48-millionov-evro-na-obrazovanie-kto-v-latvii-smozet-polucit-finansirovanie-erasmus-v-2027-godu?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Более 48 миллионов евро на образование: кто в Латвии сможет получить финансирование Erasmus+ в 2027 году",
-"summary": "В 2027 году в Латвии на образовательные, молодежные и спортивные проекты по программе Евросоюза Erasmus+ будет доступно 48,09 миллиона евро. Финансирование предусмотрено для университетов, школ, профессионального образования, молодежных организаций и спортивных объединений. Особое внимание уделят ме",
-"pub": "2026-11-23",
-"source": "bb.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/kultura/2026/11/23/keit-middlton-rasskazala-o-borbe-s-rakom-v-novom-dokumentalnom-filme?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Кейт Миддлтон рассказала о борьбе с раком в новом документальном фильме",
-"summary": "Принцесса Уэльская Кейт Миддлтон приняла участие в съемках документального фильма Heal («Исцеление»), посвященного ее борьбе с онкологическим заболеванием. Премьера картины состоится 30 ноября на американском телеканале NBC.",
-"pub": "2026-11-23",
-"source": "bb.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/tiesibsardze-karina-palkova-tallina-ar-igaunijas-prezidenti-apmekle-kino",
-"title": "Tiesībsardze Karina Palkova Tallinā ar Igaunijas prezidenti apmeklē kino",
-"summary": "Igaunijas ziņu portāls “Postimees” publiskojis fotogrāfijas, kurā redzams, ka Igaunijas prezidente Ille Madise kopār ar Latvijas tiesībsardzi Karinu Palkova 19. novembrī kopā apmeklējusi režisora Andreja Zvjaginceva filmas “Mīnotaurs” seansu kinoteātrī “Apollo Solaris”. Filmu izrādīja Tallinas kinof",
-"pub": "2026-11-23",
-"source": "la.lv",
-"score": 2
-},
-{
 "link": "https://www.la.lv/kluvis-zinams-kad-saks-darboties-vecrigas-ziemassvetku-tirdzins",
 "title": "Kļuvis zināms, kad sāks darboties Vecrīgas Ziemassvētku tirdziņš",
 "summary": "Piektdien, 27. novembrī, Doma laukumā vārtus vērs Vecrīgas Ziemassvētku tirdziņš, kas arī šogad aicinās rīdziniekus un pilsētas viesus baudīt Ziemassvētku gaidīšanas laiku, aģentūru LETA informēja organizatoru pārstāve Linda Ertmane. Līdz 3. janvārim Doma laukums pārtaps svētku satikšanās vietā, kur",
@@ -4869,6 +4821,54 @@
 "pub": "2026-12-06",
 "source": "la.lv",
 "score": 14
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/06.12.2026-apvienoto-pasvaldibu-karti-pagaidam-neparzimes.a674926/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Apvienoto pašvaldību karti pagaidām nepārzīmēs",
+"summary": "Apvienoto novadu administrācija katram novada iedzīvotājam izmaksā vidēji mazāk nekā novados, kur apvienošanās process nenotika. Tas ir viens no secinājumiem, izvērtējot pašvaldību attīstību pēc novadu reformas 2021. gadā. Viedās administrācijas un reģionālās attīstības ministrs Edgars Tavars (\"Apvi",
+"pub": "2026-12-06",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/741350-ugunigi-un-krasni-ukrainu-kvartets-dakhabrakha-uzstajas-koncertzale-palladium-foto",
+"title": "Ugunīgi un krāšņi ukraiņu kvartets \"DakhaBrakha\" uzstājas koncertzālē \"Palladium\". FOTO",
+"summary": "Rīgas koncertzālē \"Palladium\" svētdien uzstājās ukraiņu kvartets \"DakhaBrakha\".",
+"pub": "2026-12-06",
+"source": "jauns.lv",
+"score": 5
+},
+{
+"link": "https://www.delfi.lv/kultura/174/music/120145379/vakars-ar-ukrainu-muzikas-dargakmeni-dakhabrakha-fotoieskats-koncerta-un-publikas-rindas",
+"title": "Vakars ar ukraiņu mūzikas dārgakmeni \"DakhaBrakha\". Fotoieskats koncertā un publikas rindās",
+"summary": "Svētdienas, 6. decembra, vakarā koncertzāli \"Palladium\" pieskandināja viena no starptautiski zināmākajām Ukrainas mūzikas apvienībām – \"etnohaosa\" kvartets \"DakhaBrakha\". Mūziķi Latvijā uzstājās sava jaunākā albuma \"Ptakh\" turnejas ietvaros. Albumā 14 skaņdarbos apvienota ukraiņu tradicionālā mūzika",
+"pub": "2026-12-06",
+"source": "delfi.lv",
+"score": 5
+},
+{
+"link": "https://www.la.lv/video-skat-ka-briti-sagaida-ziemassvetku-laiku-ar-fejam-un-lampinam-rotatiem-traktoriem",
+"title": "VIDEO. Skat, kā briti sagaida Ziemassvētku laiku – ar fejām un lampiņām rotātiem traktoriem",
+"summary": "Anglijas dienvidrietumu grāfistē Devonā esošajā Mortonhempstedas pilsētiņā atklāts ikgadējais Ziemassvētku tirdziņš. Atklāšanas laikā tika iedegta svētku egle, ko papildināja arī krāšņi izrotātu traktoru parāde. It kā viss ierasti, sirsnīgi un skaisti, taču viens no parādes dalībniekiem piesaistīja ",
+"pub": "2026-12-06",
+"source": "la.lv",
+"score": 14
+},
+{
+"link": "https://www.la.lv/klementjevs-par-budzeta-pienemsanu-marta-man-tas-skiet-loti-aizdomigs-pasakums",
+"title": "Klementjevs par budžeta pieņemšanu martā: Man tas šķiet ļoti aizdomīgs pasākums",
+"summary": "Valsts budžeta pieņemšanas atlikšana līdz martam rada jautājumus par valdības darba organizāciju un kavēšanās patiesajiem iemesliem. Budžetu būtu iespējams sagatavot daudz ātrāk, nepieciešamības gadījumā strādājot arī Ziemassvētkos, TV24 raidījumā “Ziņu TOP” uzsver Saeimas deputāts (LPV), Saeimas So",
+"pub": "2026-12-06",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/veikala-kludas-del-sieviete-izmeta-loterijas-bileti-kura-bija-laimejusi-138-miljonus-eiro",
+"title": "Veikala kļūdas dēļ sieviete izmeta loterijas biļeti, kurā bija laimējusi 13,8 miljonus eiro",
+"summary": "46 gadus vecā divu bērnu māmiņa Keta Meina (Kath Main) no Velsas saņēmusi neticamu Ziemassvētku dāvanu – sieviete loterijā laimējusi 12 miljonus sterliņu mārciņu (aptuveni 13,8 miljonus eiro). Tomēr jaunajai miljonārei nācās sešus mēnešus dzīvot neziņā, jo laimīgā loterijas biļete kļūdas dēļ tika iz",
+"pub": "2026-12-06",
+"source": "la.lv",
+"score": 4
 }
 ],
 "portal_errors": {},
@@ -7657,174 +7657,6 @@
 },
 "health_date": "2026-12-03",
 "cards": {
-"144": {
-"t": "Семейные дни в музеях Латвийского университета",
-"a": "Семейная программа с играми и исследованиями",
-"c": "family",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-19",
-"d2": "2026-10-23",
-"time": "12:00",
-"v": "LU Muzeja kolekcijas Raiņa bulvārī 19 un Kronvalda bulvārī 4",
-"l": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/66534/skolenu-rudens-brivlaika-celvedis-2026-ko-darit-riga-un-citviet-latvija-neterejot-lielu-naudu",
-"s": "Ориентирование, изучение растений, грибов, камней и минералов, мастер-классы по линогравюре и печати на ткани. Программа разная по дням.",
-"p": "5 евро взрослым, 4 евро школьникам; дошкольники бесплатно"
-},
-"145": {
-"t": "Выставка тыкв и перца 2026",
-"a": "Тематическая выставка тыкв, перцев и чили",
-"c": "exhibition",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-21",
-"d2": "2026-10-25",
-"time": "10:00",
-"v": "Latvijas Nacionālais dabas muzejs",
-"l": "https://jauns.lv/raksts/zinas/733172-latvijas-nacionalais-dabas-muzejs-aicina-uz-krasno-kirbjaugu-un-paprikas-izstadi",
-"s": "Около 300 сортов тыкв, около 60 сортов перца и 40 видов чили. Можно проголосовать за самую красивую тыкву, получить консультации по выращиванию овощей и купить семена. Три проголосовавших получат тыквы в подарок.",
-"p": ""
-},
-"146": {
-"t": "Гигантский адвентский венок в Яунмокском замке",
-"a": "совместная работа по украшению венка",
-"c": "family",
-"city": "Тукумс",
-"dg": "2026-10-22",
-"d1": "2026-10-23",
-"d2": "2026-10-25",
-"time": "10:00",
-"v": "парк Яунмокского замка",
-"l": "https://rus.jauns.lv/article/afisha/734435-v-latvii-sozdadut-samyi-bolsoi-v-mire-rozdestvenskii-venok-pomoc-mogut-vse-zelaiushhie",
-"s": "Участники вместе украшают каркас гигантского венка еловыми ветками; работают командами, инструктаж проводится в начале каждого часа. Для участников вход в музей замка бесплатный.",
-"p": "бесплатно"
-},
-"147": {
-"t": "Mazuļu skoliņa: занятие для малышей",
-"a": "занятие «мама + малыш»",
-"c": "mom",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-23",
-"d2": "2026-10-23",
-"time": "10:00",
-"v": "Vecāku skola",
-"l": "https://maminuklubs.lv/vecaku-skola/mazulu-skolina-14260/",
-"s": "Занятие для малышей и родителей, длительность около часа.",
-"p": "€ 5–€ 30"
-},
-"149": {
-"t": "Выставка породистой домашней птицы и кроликов",
-"a": "выставка птиц и кроликов с продажей животных",
-"c": "exhibition",
-"city": "Мадона",
-"dg": "2026-10-22",
-"d1": "2026-10-24",
-"d2": "2026-10-25",
-"time": "10:00",
-"v": "Madonas sporta centrs",
-"l": "https://bb.lv/statja/kultura/2026/10/20/sotni-krolikov-i-redkie-pticy-v-madone-proidet-neobycnaia-vystavka-s-vozmoznostiu-pokupki-zivotnyx?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"s": "Вторая международная выставка породистых кур, других домашних птиц и кроликов из Латвии, Литвы и Эстонии. Судейская оценка пород, торговая зона с фермерской продукцией и ремесленными изделиями.",
-"p": ""
-},
-"150": {
-"t": "Шоу роботов «Спасательная миссия»",
-"a": "семейное шоу с роботами",
-"c": "family",
-"city": "Тукумс",
-"dg": "2026-10-22",
-"d1": "2026-10-24",
-"d2": "2026-10-24",
-"time": "12:00",
-"v": "",
-"l": "https://www.visittukums.lv/lv/Pasakumi/0/5969",
-"s": "Шоу роботов: дети помогают спасти Вселенную от злого Мегабота.",
-"p": ""
-},
-"151": {
-"t": "Цирковое шоу «Цирк на воде»",
-"a": "цирковое шоу для всей семьи",
-"c": "family",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-24",
-"d2": "2026-10-24",
-"time": "14:00",
-"v": "Aptiekas iela 4",
-"l": "https://ticketshop.lv/lv/events/108348",
-"s": "Жонглёры, эквилибристы, акробаты, гимнасты, клоун, представление с мыльными пузырями и танцующий фонтан.",
-"p": "от 12 EUR до 20 EUR"
-},
-"152": {
-"t": "Цирковое шоу «Цирк на воде»",
-"a": "цирковое шоу для всей семьи",
-"c": "family",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-25",
-"d2": "2026-10-25",
-"time": "14:00",
-"v": "Aptiekas iela 4",
-"l": "https://ticketshop.lv/lv/events/108319",
-"s": "Жонглёры, эквилибристы, акробаты, гимнасты, клоун, представление с мыльными пузырями и танцующий фонтан.",
-"p": "от 12 EUR до 20 EUR"
-},
-"154": {
-"t": "Mazuļu skoliņa: занятие для малышей",
-"a": "занятие «мама + малыш»",
-"c": "mom",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-28",
-"d2": "2026-10-28",
-"time": "11:00",
-"v": "Vecāku skola",
-"l": "https://maminuklubs.lv/vecaku-skola/mazulu-skolina-14260/",
-"s": "Занятие для малышей и родителей, длительность около часа.",
-"p": "€ 20"
-},
-"156": {
-"t": "ContaKids для мам и малышей",
-"a": "занятие «мама + малыш» с движением",
-"c": "mom",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-31",
-"d2": "2026-10-31",
-"time": "10:30",
-"v": "Vecāku skola",
-"l": "https://maminuklubs.lv/vecaku-skola/contakids-nodarbibas-maminu-kluba-kustiba-rotala-un-tuviba-gimenei-14263/",
-"s": "Движение, игра и близость для мамы и малыша, около 45 минут.",
-"p": "€ 20 за участника"
-},
-"157": {
-"t": "Цирковое шоу «Цирк на воде»",
-"a": "цирковое шоу для всей семьи",
-"c": "family",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-10-31",
-"d2": "2026-10-31",
-"time": "14:00",
-"v": "Emmas iela 45 (aiz DUS Viada)",
-"l": "https://ticketshop.lv/lv/events/108355",
-"s": "Жонглёры, эквилибристы, акробаты, гимнасты, клоун, представление с мыльными пузырями и танцующий фонтан.",
-"p": "от 12 EUR"
-},
-"158": {
-"t": "Цирковое шоу на воде",
-"a": "цирковое шоу для всей семьи",
-"c": "kids",
-"city": "Рига",
-"dg": "2026-10-22",
-"d1": "2026-11-01",
-"d2": "2026-11-01",
-"time": "14:00",
-"v": "Emmas iela 45 (aiz DUS Viada)",
-"l": "https://ticketshop.lv/lv/events/108357",
-"s": "Жонглёры, эквилибристы, акробаты, воздушные гимнастки, клоун, мыльные пузыри и танцующие фонтаны.",
-"p": "12–20 EUR"
-},
 "167": {
 "t": "Большие торжества у памятника Кришьянису Барону",
 "a": "Народное торжество у памятника Барону",
@@ -10335,12 +10167,6 @@
 ]
 },
 "watch_queue": [
-{
-"link": "https://ticketshop.lv/lv/events/107713",
-"text": "no 29,00 EUR 21.11.26 20:00 Вышел Покурить / Vyshel Pokurit | RĪGA FIRST CLUB",
-"src": "https://ticketshop.lv/lv/categories/1",
-"seen": "2026-11-15"
-},
 {
 "link": "https://ticketshop.lv/lv/events/107742",
 "text": "no 45,00 EUR 21.11.26 20:00 PLATINA | RĪGA READY koncertzāle",
