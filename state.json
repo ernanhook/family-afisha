@@ -1,10 +1,10 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.3892878999999999,
-"calls": 71
+"cost": 0.5585667999999998,
+"calls": 97
 },
-"last_digest": "2026-12-10",
+"last_digest": "2026-12-17",
 "shown_ongoing": {
 "ab6c0aa419fad978": "2026-10-14",
 "2dd95b7626d11a6c": "2026-10-14",
@@ -69,186 +69,28 @@
 "64625d632c9f0e0e": "2026-W50",
 "868ef346798fcc3b": "2026-W50",
 "0e634d00c98d6494": "2026-W50",
-"aafcf8323d857e8b": "2026-W50"
+"aafcf8323d857e8b": "2026-W50",
+"f21b1cd64dc185c8": "2026-W51",
+"d1f310ced4e94383": "2026-W51",
+"ea9aae3d5edb4ebd": "2026-W51",
+"60329abd64e45ad3": "2026-W51",
+"6a3f91afbfb1ef2c": "2026-W51",
+"20a3c56017aaac72": "2026-W51",
+"75a192354d345cd2": "2026-W51",
+"50718103c3dad0a8": "2026-W51",
+"6882dcf3daa9f671": "2026-W51",
+"acc553137ac15ebe": "2026-W51"
 },
 "last_places": [
-"Laimas šokolādes muzejs",
-"Rīgas vēstures un kuģniecības muzejs",
-"Kosmosa izziņas centrs"
+"Latvijas Nacionālā bibliotēka, детский отдел",
+"Rīgas Nacionālais zooloģiskais dārzs",
+"Latvijas Dzelzceļa vēstures muzejs"
 ],
 "events_api": {
 "month": "2026-12",
-"count": 12
+"count": 18
 },
 "portal_queue": [
-{
-"link": "https://jauns.lv/raksts/zinas/740910-ziemassvetku-klasika-jaunas-skanas-liepajas-lielaja-dzintara-koncertes-rolands-ce-alise-haijima-un-gospelkoris",
-"title": "Ziemassvētku klasika jaunās skaņās – Liepājas “Lielajā dzintarā” koncertēs rolands če, Alise Haijima un gospeļkoris",
-"summary": "Liepājas koncertzāles “Lielais dzintars” Lielajā zālē 19. decembrī plkst. 18.00 gaidāms svētku ieskaņas koncerts “Ziemassvētku gospelis. Gaismas atgriešanās”. Klausītājiem skaistākās Ziemassvētku melodijas ar gospeļmūzikas enerģiju dāvās Eiropas čempioni – Rīgas Doma kora skolas gospeļkoris diriģent",
-"pub": "2026-12-03",
-"source": "jauns.lv",
-"score": 14
-},
-{
-"link": "https://jauns.lv/raksts/zinas/740888-rigas-doma-izskanes-ineses-galantes-tradicionala-ziemassvetku-preludija",
-"title": "Rīgas Domā izskanēs Ineses Galantes tradicionālā \"Ziemassvētku prelūdija\"",
-"summary": "12. decembrī Rīgas Domā majestātiskajās velvēs izskanēs viens no gaidītākajiem ziemas sezonas muzikālajiem notikumiem - Ineses Galantes koncerts “Ziemassvētku prelūdija”.",
-"pub": "2026-12-03",
-"source": "jauns.lv",
-"score": 6
-},
-{
-"link": "https://rus.jauns.lv/article/znamenitosti/740877-dzoli-sobrala-dvux-iz-trex-svoix-byvsix-muzei-v-odnom-meste-draki-ne-bylo",
-"title": "Джоли собрала двух из трех своих бывших мужей в одном месте - драки не было",
-"summary": "Анджелина Джоли устроила поклонникам настоящий сюрприз: на одном мероприятии в Нью-Йорке актриса встретилась сразу с двумя своими бывшими мужьями. Совместная фотография троих голливудских звезд уже привлекла большое внимание в соцсетях.",
-"pub": "2026-12-03",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/740866-ogromnyi-siiaiushhii-samolet-i-vstreca-s-dedom-morozom-segodnia-v-rige-otkryvaiut-neobycnuiu-rozdestvenskuiu-lokaciiu",
-"title": "Огромный сияющий самолет и встреча с Дедом Морозом. Сегодня в Риге открывают необычную рождественскую локацию",
-"summary": "В Риге появилась необычная рождественская инсталляция - самолет Деда Мороза, украшенный более чем 5000 лампочек. В отличие от большинства праздничных декораций, внутрь самолета можно будет забраться и попробовать себя в роли пилота.",
-"pub": "2026-12-03",
-"source": "rus.jauns.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8594616",
-"title": "Принцесса Кэтрин после трехлетнего перерыва блистает в Виндзорском замке в любимой тиаре Дианы",
-"summary": "Принцесса Уэльская Кэтрин после трехлетнего перерыва вернулась на одно из самых пышных ежегодных мероприятий британской королевской семьи - дипломатический прием в Виндзорском замке, где она вместе с принцем Уильямом, королем Карлом III и королевой Камиллой принимала сотни дипломатов. Особое внимани",
-"pub": "2026-12-03",
-"source": "rus.tvnet.lv",
-"score": 8
-},
-{
-"link": "https://www.delfi.lv/life/56010800/notikumi/120145035/svetku-burvibai-ir-adrese-viena-karte-apkopoti-ziemassvetku-pasakumi-visa-latvija",
-"title": "Svētku burvībai ir adrese: vienā kartē apkopoti Ziemassvētku pasākumi visā Latvijā",
-"summary": "Sākoties adventes laikam, arvien vairāk Latvijas pilsētu un mazpilsētu aicina apmeklēt Ziemassvētku tirdziņus un citus svētku pasākumus. Lai iedzīvotājiem būtu vieglāk atrast sev interesējošos pasākumus un plānot braucienus, izveidota \"Svētku karte\", kas aptver visu Latviju.",
-"pub": "2026-12-03",
-"source": "delfi.lv",
-"score": 23
-},
-{
-"link": "https://www.delfi.lv/life/56017218/atputa/120145028/otrs-magiskakais-ziemassvetku-tirdzins-eiropa-atrodas-tepat-riga-balins-dodas-to-ievertet",
-"title": "Vai ir jēga apmeklēt? Bāliņš recenzē otro maģiskāko Eiropas Ziemassvētku tirdziņu",
-"summary": "27. novembrī Doma laukumā vārtus vēris Vecrīgas Ziemassvētku tirdziņš, kas arī šogad aicinās rīdziniekus un pilsētas viesus baudīt Ziemassvētku gaidīšanas laiku Rīgas sirdī. Līdz 3. janvārim Doma laukums ir pārtapis par svētku satikšanās vietu, kur apmeklētājus priecē Latvijas amatnieku un mājražotā",
-"pub": "2026-12-03",
-"source": "delfi.lv",
-"score": 18
-},
-{
-"link": "https://www.delfi.lv/life/56010800/notikumi/120144902/no-tejas-bumbam-lidz-rotam-ar-slepenu-vestijumu-desmit-skolenu-raditas-ziemassvetku-davanu-idejas",
-"title": "No tējas bumbām līdz rotām ar slepenu vēstījumu – desmit skolēnu radītas Ziemassvētku dāvanu idejas",
-"summary": "Ik gadu, tuvojoties Ziemassvētkiem, daudzi no mums nonāk pie jautājuma – ko uzdāvināt saviem mīļajiem, lai viņus patiesi pārsteigtu? Iespējams, atbildi uz šo jautājumu jau ir atraduši Latvijas skolēni. Sestdien, 5. decembrī, Rimi Olimpiskajā centrā norisināsies tradicionālais skolēnu mācību uzņēmumu",
-"pub": "2026-12-02",
-"source": "delfi.lv",
-"score": 9
-},
-{
-"link": "https://www.delfi.lv/life/56010800/notikumi/120144915/sasildi-kepas-petcity-aicina-sarupet-ziemassvetku-davanas-patversmes-ulubele-iemitniekiem",
-"title": "\"Sasildi ķepas\": \"PetCity\" aicina sarūpēt Ziemassvētku dāvanas patversmes \"Ulubele\" iemītniekiem",
-"summary": "No 2026. gada 1. līdz 31. decembrim četros lielākajos \"PetCity\" veikalos Rīgā norisināsies labdarības kampaņa \"Sasildi ķepiņas\". Tā notiks jau otro gadu, šoreiz aicinot sarūpēt Ziemassvētku dāvanas dzīvnieku patversmes \"Ulubele\" kaķiem un suņiem.",
-"pub": "2026-12-02",
-"source": "delfi.lv",
-"score": 9
-},
-{
-"link": "https://bb.lv/statja/kultura/2026/12/03/ot-idei-do-voploshheniia-kak-sozdaetsia-interaktivnyi-spektakl-novogodnii-perepolox-20?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "От идеи до воплощения: как создаётся интерактивный спектакль «Новогодний переполох 2.0»",
-"summary": "В декабре рижских зрителей ждёт интерактивная сказка «Новогодний переполох 2.0». Как рассказывают создатели проекта, история этого спектакля началась с чистого энтузиазма трёх друзей и желания сделать для детей по-настоящему живой, современный праздник. Цифра «2.0» в названии появилась не случайно: ",
-"pub": "2026-12-03",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/02/proklov-den-cto-mozno-i-cto-nelzia-delat-pravoslavnym-latvii-3-dekabria-2026-goda?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Проклов день. Что можно и что нельзя делать православным Латвии 3 декабря 2026 года?",
-"summary": "3 декабря 2026 года — это предпразднство введения во храм Богородицы, день перед большим праздником. Также вспоминают архиепископа Константинопольского святителя Прокла и преподобного Григория Декаполита.",
-"pub": "2026-12-02",
-"source": "bb.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/02/prazdnik-po-sredstvam-latviia-okazalas-na-poslednem-meste-sredi-stran-baltii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Праздник по средствам: Латвия оказалась на последнем месте среди стран Балтии",
-"summary": "Жители Латвии оказались самыми экономными среди населения стран Балтии, когда речь заходит о покупке рождественских подарков. Потратить на подарки близким более 200 евро готовы лишь 10% латвийцев, тогда как в Эстонии таких 18%, а в Литве — 24%, свидетельствуют результаты исследования Norstat, провед",
-"pub": "2026-12-02",
-"source": "bb.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/lifenews/2026/12/02/mlecnyi-put-svetovye-tunneli-i-zolotye-ogni-v-rige-otkroiut-neobycnyi-park?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "В Риге появится сказочный парк, который можно посетить бесплатно",
-"summary": "5 декабря в Риге зажгут рождественскую ёлку и откроют световой парк в Зиемельблазме. Посетителей ждут необычные световые инсталляции, сияющие аллеи, сказочные фигуры и праздничная атмосфера. Причём полюбоваться иллюминацией можно будет совершенно бесплатно и не только в рождественские дни.",
-"pub": "2026-12-02",
-"source": "bb.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/lifenews/2026/12/02/kuda-sxodit-v-rige-besplatno-v-dekabre-rozdestvenskie-koncerty-elki-i-prazdnicnye-guliania?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Куда сходить в Риге бесплатно в декабре: рождественские концерты, ёлки и праздничные гулянья",
-"summary": "В декабре в Риге пройдут праздничные мероприятия, которые можно посетить бесплатно. Жителей и гостей столицы ждут рождественские концерты, выступления музыкантов, зажжение ёлки, традиционные шествия и встреча Нового года.",
-"pub": "2026-12-02",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/02/kazdyi-den-xotia-by-odin-rebenok-v-latvii-zvonit-na-telefon-doveriia-s-mysliami-o-samoubiistve?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Каждый день хотя бы один ребенок в Латвии звонит на телефон доверия с мыслями о самоубийстве",
-"summary": "Пока одни дети с нетерпением ждут Рождества и Нового года, для других приближение праздников становится источником дополнительного эмоционального напряжения. В декабре количество обращений на детский телефон доверия традиционно увеличивается. Об этом в передаче «900 секунд» телеканала TV3 рассказала",
-"pub": "2026-12-02",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/ieva-brante-un-magone-atklaj-ko-izveletos-pec-savas-naves-kapinus-vai-kremesanu",
-"title": "Ieva Brante un Magone atklāj, ko izvēlētos pēc savas nāves – kapiņus vai kremēšanu",
-"summary": "360TV šovā “Slavenības. Bez filtra” Ievas Brantes saruna ar Magoni negaidīti pāraugusi dziļā un ļoti personīgā diskusijā par dzīves norietu, bērēm un attieksmi pret aizgājējiem. Kamēr Ieva stingri iestājas par kremāciju, lai neapgrūtinātu tuviniekus ar kapu ravēšanu un lapu grābšanu, Magone aizstāv ",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/foto-no-parlaicigas-klasikas-lidz-rotaligam-krasam-ka-sogad-noformet-ziemassvetku-galdu",
-"title": "FOTO. No pārlaicīgas klasikas līdz rotaļīgām krāsām – kā šogad noformēt Ziemassvētku galdu",
-"summary": "Ziemassvētku vakariņas ģimenes lokā ir svarīgākā Ziemassvētku tradīcija 51% Latvijas iedzīvotāju, liecina IKEA veiktas aptaujas dati. Taču tikai 4% respondentu svētku galda klāšanu ierindo starp nozīmīgākajiem sagatavošanās darbiem Ziemassvētku svinībām. Interjera dizainers dalās ar praktiskiem pado",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 14
-},
-{
-"link": "https://www.la.lv/kurjers-gribeja-atriebties-sievietei-pie-pakomata-nakas-pacinities-ar-pamatigi-iespiestu-kasti",
-"title": "“Kurjers gribēja atriebties?!” Sievietei pie pakomāta nākas pacīnīties ar pamatīgi iespiestu kasti",
-"summary": "Tuvojoties Ziemassvētkiem, pakomāti kļūst arvien noslogotāki, un sūtījumu apjoms pieaug. Ja nerunājam šobrīd par to, kur un cik tālu no plānotā paciņas ievietotas, bet par ko citu, tad reizēm pārsteidz arī pašu paciņu izmēri un tas, cik veiksmīgi tās ievietotas nodalījumos. Kurš gan nav redzējis, ka",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/spare-svetku-laika-aicina-baudit-atputu-dabas-tuvuma-un-iemuzinat-skaistakos-mirklus",
-"title": "“Spāre” svētku laikā aicina baudīt atpūtu dabas tuvumā un iemūžināt skaistākos mirkļus",
-"summary": "AS “Latvijas valsts meži” (LVM) tūrisma un atpūtas centrs “Spāre” aicina izbaudīt svētku gaidīšanas burvību dabas tuvumā. Līdz 27. decembrim centra kamīnzālē iekārtota īpaša telpa fotosesijām ar dabas iedvesmotu noformējumu, kurā iespējams iemūžināt gada sirsnīgākos mirkļus. Skuju zaļums, koka eleme",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/sis-dienas-jaunumi-muzika-santa-sillere-prezente-vinila-plati-lielais-dzintars-aicina-uz-gospelmuzikas-noskanam",
-"title": "Šīs dienas jaunumi mūzikā: Santa Šillere prezentē vinila plati; “Lielais dzintars” aicina uz gospeļmūzikas noskaņām",
-"summary": "2. decembrī Jelgavas Kultūras namā dziedātāja Santa Šillere atklāja koncertprogrammas „Džezs un Ziemassvētki” piecgadi un prezentēja jauno vinila plati. Dzimtajā pilsētā aizvadītais svētku koncerts ievadīja astoņu koncertu sēriju, kas decembrī turpināsies dažādās Latvijas pilsētās. Uz skatuves kopā ",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 15
-},
-{
-"link": "https://www.la.lv/lielus-svetku-terinus-var-atlauties-tikai-retais-ziemassvetkiem-daudzi-teres-lidz-300-eiro",
-"title": "Lielus svētku tēriņus var atļauties tikai retais – Ziemassvētkiem daudzi tērēs līdz 300 eiro",
-"summary": "Lielākā daļa jeb 62 % Latvijas iedzīvotāju šogad Ziemassvētku dāvanu un svinību izdevumus plāno iekļaut līdz 300 eiro robežās, liecina Luminor bankas aptauja*. Visbiežāk iedzīvotāji iecerējuši tērēt 51–150 eiro, savukārt krietni lielākai svētku dāvanu un svinību budžeta summai par labu nosliecas sal",
-"pub": "2026-12-03",
-"source": "la.lv",
-"score": 12
-},
 {
 "link": "https://www.la.lv/par-skolotajas-vardadienas-davanu-1-klases-vecaki-25-metas-pa-5-eiro-kada-leiputrija-mes-dzivojam",
 "title": "Par skolotājas vārdadienas dāvanu 1. klases vecāki (25) metas pa 5 eiro… “Kādā leiputrijā mēs dzīvojam?!”",
@@ -4880,25 +4722,178 @@
 "pub": "2026-12-16",
 "source": "tvnet.lv",
 "score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/17.12.2026-bralu-naids-kops-kaina-un-abela-laikiem-teatra-jaunumu-apskats.a676599/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Brāļu naids kopš Kaina un Ābela laikiem. Teātra jaunumu apskats",
+"summary": "Šajā sezonā ir vismaz trīs izrādes, kurās analizētas brāļu attiecības, un jāsecina, ka lielākoties tās nav pārlieku harmoniskas. \"Willa teātra\" izrādē \"Miesas brāļi\" Varis Piņķis, kurš ir arī izrādes režisors, kopā ar aktieri Ediju Klievēnu izspēlē trīs sižetus, no kuriem viens ir Vecās Derības stās",
+"pub": "2026-12-17",
+"source": "lsm.lv",
+"score": 14
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/maksla/17.12.2026-saites-ar-butnem-par-spiti-iznicibai-agas-pokrivkas-izstade-mikromantija-rixc-galerija.a676591/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Saites ar būtnēm par spīti iznīcībai Agas Pokrivkas izstādē «Mikromantija» RIXC galerijā",
+"summary": "Jauno mediju kultūras centrā RIXC 17. decembrī tiks atklāta mākslinieces Agas Pokrivkas izstāde. Tās centrā ir vientuļa astronauta sastapšanās ar zilaļģēm: mikroorganismiem, kas palīdz uzturēt dzīvību ārpus Zemes. Ar šo stāstu māksliniece rosina domāt par cilvēku attiecībām ar citām dzīvības formām ",
+"pub": "2026-12-17",
+"source": "lsm.lv",
+"score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/celosana/17.12.2026-vai-zini-ka-meksika-ziemassvetku-svinibas-sakas-jau-12-decembri.a676439/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Vai zini, ka Meksikā Ziemassvētku svinības sākas jau 12. decembrī?",
+"summary": "Runājot par Ziemassvētkiem, parasti iedomājamies eglīti, dāvanas, svētku vakariņas un baznīcas apmeklējumu. Taču Meksikā svētku sezona ir daudz garāka un krāšņāka. Tā sākas jau 12. decembrī un turpinās līdz pat 6. janvārim, kad tiek svinēta Triju ķēniņu diena.",
+"pub": "2026-12-17",
+"source": "lsm.lv",
+"score": 8
+},
+{
+"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/17.12.2026-kulturas-iedvesma-gada-izskanai-latvijas-skolas-somas-pasakumu-izlase-berniem.a676425/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Kultūras iedvesma gada izskaņai: «Latvijas skolas somas» pasākumu izlase bērniem",
+"summary": "Vai nav tā, ka decembrī esam kopā ar kultūru intensīvāk nekā jebkurā citā gada mēnesī? Viena pēc otras iedegas adventes sveces, kalendārā uzšķirta gada pēdējā mēneša lapa, plānotājā par vietu cīnās koncerti, izrādes un pasākumi gan bērniem, gan pieaugušajiem. Visur skan mūzika, acis priecē skaisti p",
+"pub": "2026-12-17",
+"source": "lsm.lv",
+"score": 14
+},
+{
+"link": "https://rus.lsm.lv/statja/kultura/teatr/17.12.2026-bratskaia-vrazda-so-vremen-kaina-i-avelia-obzor-teatralnyx-novostei.a676600/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Братская вражда со времен Каина и Авеля. Обзор театральных новостей",
+"summary": "В этом сезоне есть как минимум три спектакля, в которых исследуются отношения между братьями. И приходится признать, что в большинстве случаев они далеко не безоблачны. В спектакле «Братья по плоти» театра Willa Варис Пинькис, который выступает также режиссером постановки, вместе с актером Эдисом Кл",
+"pub": "2026-12-17",
+"source": "rus.lsm.lv",
+"score": 6
+},
+{
+"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/17.12.2026-sviazi-s-zivymi-sushhestvami-vopreki-razruseniiu-vystavka-agi-pokrivki-mikromantiia-v-galeree-rixc.a676594/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Связи с живыми существами вопреки разрушению: выставка Аги Покривки «Микромантия» в галерее RIXC",
+"summary": "17 декабря в Центре культуры новых медиа RIXC откроется выставка художницы Аги Покривки. В ее центре — встреча одинокого астронавта с цианобактериями — микроорганизмами, помогающими поддерживать жизнь за пределами Земли. Через эту историю художница предлагает задуматься об отношениях человека с друг",
+"pub": "2026-12-17",
+"source": "rus.lsm.lv",
+"score": 8
+},
+{
+"link": "https://jauns.lv/raksts/zinas/742896-busulis-praulina-un-latvijas-radio-bigbends-uzstasies-pasaule-lielakaja-dzeza-industrijas-pasakuma",
+"title": "Busulis, Prauliņa un Latvijas Radio bigbends uzstāsies pasaulē lielākajā džeza industrijas pasākumā",
+"summary": "2027. gada aprīlī Brēmenē, Vācijā, Latvijas Radio bigbends kopā ar Intaru Busuli un Kristīni Prauliņu uzstāsies pasaulē lielākā džeza industrijas pasākuma “jazzahead!” atklāšanā. Par 2027. gada partnerreģionu izraudzītas Baltijas valstis.",
+"pub": "2026-12-17",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://jauns.lv/raksts/zinas/742774-vtu-valmiera-bridina-par-izmainam-autobusu-kustiba-ziemassvetkos-un-jaungada",
+"title": "\"VTU Valmiera\" brīdina par izmaiņām autobusu kustībā Ziemassvētkos un Jaungadā",
+"summary": "SIA “VTU Valmiera” informē par izmaiņām Ziemassvētku un Jaungada sagaidīšanas laikā, kā arī skolēnu ziemas brīvlaikā no 21. decembra līdz 3. janvārim (ieskaitot).",
+"pub": "2026-12-17",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://jauns.lv/raksts/maja-un-darzs/742772-eglisu-cenas-kops-2021-gada-dubultojusas-ka-izveleties-zalo-rotu-neparmaksajot-un-nekaitejot-dabai",
+"title": "Eglīšu cenas kopš 2021. gada dubultojušās: kā izvēlēties zaļo rotu, nepārmaksājot un nekaitējot dabai",
+"summary": "Tuvojoties Ziemassvētkiem, aktuāls kļūst jautājums, kādu svētku eglīti izvēlēties. Vieniem svētki nav iedomājami bez svaigu skuju smaržas, citi priekšroku dod mākslīgajai eglei, bet vēl kāds iegādājas eglīti podiņā ar cerību pavasarī to iestādīt dārzā. Kura izvēle ir maciņam, dabai un klimatam draud",
+"pub": "2026-12-17",
+"source": "jauns.lv",
+"score": 6
+},
+{
+"link": "https://pmo.ee/8599341",
+"title": "Aukstā gaļa jeb galerts: dažādas gaļas un atšķirīgi izpildījumi",
+"summary": "Jaunāku paaudžu ēdāji ko šādu, iespējams, nav ne gatavojuši, ne ēduši, bet velti. Galerti jeb aukstās gaļas ir ļoti gardi ēdieni, ko, pasniedzot ar dažādām piedevām, var baudīt ikdienā un, piedomājot pie noformējuma, celt galdā arī svētku reizēs. Ja esi gatavs izvārīt pats savu galertu, meklē sev tī",
+"pub": "2026-12-17",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8603282",
+"title": "Saeima pagarina atbalstu Ukrainas civiliedzīvotājiem līdz 2027. gada budžeta pieņemšanai",
+"summary": "Saeima ceturtdien galīgajā lasījumā pieņēma grozījumu Ukrainas civiliedzīvotāju atbalsta likumā, paredzot saglabāt atsevišķus Ukrainas bēgļiem paredzētos atbalsta pasākumus līdz 2027. gada valsts budžeta likuma spēkā stāšanās dienai.",
+"pub": "2026-12-17",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8603170",
+"title": "Jaungada nakts Salaspilī – ar Kārli Būmeisteru un \"CoCo Orchestra\", dejām un svētku mirdzumu",
+"summary": "31. decembrī plkst. 22.00 jaunā Salaspils koncertzāle aicina uz savu pirmo Jaungada sagaidīšanas balli, lai kopā ar grupu \"CoCo Orchestra\" un tās solistu Kārli Būmeisteru jeb Kažu svētku noskaņās atvadītos no aizvadītā gada un ar mūziku, dejām un priecīgām emocijām sagaidītu 2027. gadu. Mūzika un de",
+"pub": "2026-12-17",
+"source": "tvnet.lv",
+"score": 11
+},
+{
+"link": "https://pmo.ee/8601862",
+"title": "Время волшебства: Какие световые парки посетить этой зимой",
+"summary": "Зима - самое время поверить в волшебство. А помогут в этом световые парки и фестивали. RUS TVNET собрал подборку световых инсталляций, которые можно посетить этой зимой. В подборке - шесть мест в Латвии и одно в Литве (для тех, кто готов отправиться за чудом чуть дальше).",
+"pub": "2026-12-17",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8593951",
+"title": "Культовый красный грузовик Coca-Cola снова едет в Ригу",
+"summary": "19 декабря в Риге у торгового центра Spice сделает остановку легендарный грузовик Coca-Cola, который ежегодно становится одним из самых ожидаемых событий праздничного сезона.",
+"pub": "2026-12-17",
+"source": "rus.tvnet.lv",
+"score": 4
+},
+{
+"link": "https://pmo.ee/8603103",
+"title": "В четверг местами пройдет дождь и будет дуть умеренный ветер",
+"summary": "В четверг местами в Латвии пройдет небольшой дождь, больше осадков ожидается на севере страны, прогнозируют синоптики.",
+"pub": "2026-12-17",
+"source": "rus.tvnet.lv",
+"score": 10
+},
+{
+"link": "https://www.delfi.lv/kultura/174/music/120146849/mekle-kas-slepjas-aiz-kekatnieku-maskam-ieskats-aulu-ziemas-saulgriezu-koncerta",
+"title": "Meklē, kas slēpjas aiz ķekatnieku maskām! Ieskats \"Auļu\" Ziemas saulgriežu koncertā",
+"summary": "Koncertzālē \"Palladium\" trešdien 16. decembrī izskanēja dūdu un bungu grupas \"Auļi\" koncerts \"Ķekatās\". Ziemas saulgriežiem veltītajā vakarā grupa bija aicinājusi arī ikvienu apmeklētāju izzināt tradīcijas un tērpties ķekatu maskās. Liela daļa publikas to bija arī ņēmusi vērā, veidojot krāšņu un lus",
+"pub": "2026-12-17",
+"source": "delfi.lv",
+"score": 6
+},
+{
+"link": "https://www.delfi.lv/193/politics/120146835/kulbergs-dosies-tris-nedelu-atvalinajuma",
+"title": "Kulbergs dosies trīs nedēļu garā atvaļinājumā",
+"summary": "Ministru prezidents Andris Kulbergs (AS) īsi pirms ziemassvētkiem dosies trīs nedēļu ilgā atvaļinājumā, liecina paziņojuma \"Latvijas Vēstnesī\".",
+"pub": "2026-12-17",
+"source": "delfi.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8603106",
+"title": "Kulbergs drīzumā dosies garā atvaļinājumā. Ziemassvētkos premjera pienākumus pildīs NA politiķe",
+"summary": "Šī gada izskaņā un nākamā gada sākumā premjers Andris Kulbergs (AS) uz nepilnām trim nedēļām dosies atvaļinājumā, liecina viņa izdotais rīkojums.",
+"pub": "2026-12-17",
+"source": "apollo.lv",
+"score": 2
+},
+{
+"link": "https://pmo.ee/8603102",
+"title": "ASV zagtās kravas mašīnās atrod \"Nvidia\" mikroshēmas 200 miljonu dolāru vērtībā",
+"summary": "ASV Kalifornijas štata policija pēc zagtu kravas mašīnu apturēšanas tajās atrada \"Nvidia\" mikroshēmas vairāk nekā 200 miljonu ASV dolāru vērtībā, šādi izjaucot sarežģītu noziedzīgu pasākumu.",
+"pub": "2026-12-17",
+"source": "apollo.lv",
+"score": 2
+},
+{
+"link": "https://bb.lv/statja/tehno/2026/12/17/na-rozdestvenskoi-elke-mogut-zit-tysiaci-nasekomyx-ucenye-obieiasnili-stoit-li-ix-boiatsia?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "На рождественской елке могут жить тысячи насекомых: ученые объяснили, стоит ли их бояться",
+"summary": "Живая рождественская елка может принести в дом не только праздничное настроение, но и маленьких незваных гостей. Эстонские ученые призывают жителей внимательно осматривать купленные хвойные деревья и сообщать о найденных насекомых. Особый интерес у исследователей вызывает североамериканская пихтовая",
+"pub": "2026-12-17",
+"source": "bb.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/ziemassvetku-zvaigzne-puansetija-ka-to-kopt-pareizi-lai-ta-uzziedetu-atkal",
+"title": "Ziemassvētku zvaigzne – puansetija: kā to kopt visu gadu pareizi, lai tā uzziedētu atkal?",
+"summary": "Euphorbia pulcherrima, eiforbija, Ziemassvētku zvaigzne, puansetija – visi šie vārdi apzīmē krāšņo, visbiežāk koši sarkano zvaigznes formas augu, kas rada Ziemassvētku noskaņu ne vienā vien mājā. Pavisam drīz puansetijas parādīsies veikalu plauktos, atgādinot – arī svētki nav aiz kalniem. Puansetiju",
+"pub": "2026-12-17",
+"source": "la.lv",
+"score": 8
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
-[
-"2026-11-12",
-"Latvijas Nacionālā bibliotēka, детский отдел"
-],
-[
-"2026-11-12",
-"Rīgas Nacionālais zooloģiskais dārzs"
-],
-[
-"2026-11-12",
-"Latvijas Dzelzceļa vēstures muzejs"
-],
 [
 "2026-11-19",
 "Latvijas Dabas muzejs"
@@ -4946,16 +4941,23 @@
 [
 "2026-12-10",
 "Kosmosa izziņas centrs"
+],
+[
+"2026-12-17",
+"Latvijas Nacionālā bibliotēka, детский отдел"
+],
+[
+"2026-12-17",
+"Rīgas Nacionālais zooloģiskais dārzs"
+],
+[
+"2026-12-17",
+"Latvijas Dzelzceļa vēstures muzejs"
 ]
 ],
 "last_report": {
-"date": "2026-12-10",
+"date": "2026-12-17",
 "sources": [
-{
-"name": "airdancia.com",
-"chars": 315,
-"link": "https://airdancia.com/event/new-year-party-2-rooms-at-prima-studio-riga/"
-},
 {
 "name": "getekiro.com",
 "chars": 559,
@@ -4963,133 +4965,193 @@
 },
 {
 "name": "www.bilesuparadize.lv",
-"chars": 421,
-"link": "https://www.bilesuparadize.lv/en/event/181512"
+"chars": 484,
+"link": "https://www.bilesuparadize.lv/en/event/176488"
 },
 {
-"name": "fienta.com",
-"chars": 408,
-"link": "https://fienta.com/lv/obdo-gin-making-class-212617"
+"name": "pasakumiii.lv",
+"chars": 465,
+"link": "https://pasakumiii.lv/en/event/30132"
 },
 {
 "name": "sodiena.lv",
-"chars": 238,
-"link": "https://sodiena.lv/en/events/rigas-basketbola-skola-vs-marupelu-Wk7Abr"
+"chars": 408,
+"link": "https://sodiena.lv/en/events/ziemassvetku-dzina-radisanas-meistarklase-obdo-dzina-razotne-mVk0kd"
 },
 {
-"name": "kusmillal.ee",
-"chars": 434,
-"link": "https://kusmillal.ee/e/08bd50a1-810c-49b5-95f9-815adb679254"
+"name": "ra.co",
+"chars": 461,
+"link": "https://ra.co/events/2596863"
 },
 {
-"name": "www.bilesuparadize.lv",
-"chars": 522,
-"link": "https://www.bilesuparadize.lv/en/event/181757"
+"name": "sodiena.lv",
+"chars": 366,
+"link": "https://sodiena.lv/en/events/ziemas-saulgriezu-svinibas-sizsNh"
+},
+{
+"name": "www.kidgo.lv",
+"chars": 406,
+"link": "https://www.kidgo.lv/events/bluka-vilksana-1793877295889-2"
+},
+{
+"name": "kodols.lv",
+"chars": 514,
+"link": "https://kodols.lv/pasakumi/19-xii-pasakums-berniem-kopa-ziemassvetku-gaisma-olaine-206187"
+},
+{
+"name": "sodiena.lv",
+"chars": 366,
+"link": "https://sodiena.lv/en/events/ziemas-saulgriezu-svinibas-sizsNh"
+},
+{
+"name": "kscur.com",
+"chars": 209,
+"link": "https://kscur.com/events/latvian-christmas-log-night-in-old-riga/?lang=et"
+},
+{
+"name": "sodiena.lv",
+"chars": 414,
+"link": "https://sodiena.lv/en/events/ziemas-saulgriezu-svinibas-ar-tradicionalo-bluka-vilksanu-7c27b1"
+},
+{
+"name": "pasakumiii.lv",
+"chars": 346,
+"link": "https://pasakumiii.lv/en/event/31020"
+},
+{
+"name": "pasakumiii.lv",
+"chars": 273,
+"link": "https://pasakumiii.lv/en/event/38970"
 },
 {
 "name": "jauns.lv",
-"chars": 2830,
+"chars": 2893,
 "link": "https://jauns.lv/raksts/zinas/740787-ropazos-norisinasies-ziemassvetku-tirdzins-ar-svetku-koncertu-un-aktivitatem-visai-"
 },
 {
-"name": "delfi.lv",
-"chars": 6110,
-"link": "https://www.delfi.lv/life/56010800/notikumi/120145035/svetku-burvibai-ir-adrese-viena-karte-apkopoti-ziemassvetku-pasaku"
-},
-{
 "name": "lsm.lv",
-"chars": 5043,
+"chars": 488,
 "link": "https://www.lsm.lv/raksts/kultura/muzika/04.12.2026-starp-ziemassvetkiem-un-liviem-koncertu-ieteikumi-skanigakai-nedelas"
 },
 {
 "name": "la.lv",
-"chars": 3391,
-"link": "https://www.la.lv/visatmosferigakais-ziemassvetku-tirdzins-eiropa-ir-atverts-tikai-vienu-dienu-kur-tas-atrodas"
+"chars": 5348,
+"link": "https://www.la.lv/nedelas-nogale-pakrojas-muiza-atklata-iespaidiga-ziemassvetku-karaliste-no-ledus-sova-un-devinu-valstu"
+},
+{
+"name": "rus.lsm.lv",
+"chars": 4897,
+"link": "https://rus.lsm.lv/statja/kultura/kultura/12.12.2026-podarki-s-istoriei-i-bolsim-serdcem-v-rige-proidet-blagotvoritelnai"
 },
 {
 "name": "la.lv",
-"chars": 3384,
-"link": "https://www.la.lv/eiropas-ziemassvetku-tirdzinos-pastiprinati-drosibas-pasakumi-turistus-aicina-but-modriem"
-},
-{
-"name": "lsm.lv",
-"chars": 1708,
-"link": "https://www.lsm.lv/raksts/zinas/latvija/29.11.2026-foto-doma-laukuma-atklats-vecrigas-ziemassvetku-tirdzins.a673863/?utm"
-},
-{
-"name": "delfi.lv",
-"chars": 4372,
-"link": "https://www.delfi.lv/life/56017218/atputa/120144140/cik-sogad-maksa-ziemassvetku-vecisa-ruku-vai-elfu-izsaukums-uz-majam"
-},
-{
-"name": "la.lv",
-"chars": 6113,
-"link": "https://www.la.lv/foto-video-mazpilsetas-izgriez-pogas-rigai-iedzivotaji-neizpratne-par-svetku-eglem"
-},
-{
-"name": "delfi.lv",
-"chars": 3755,
-"link": "https://www.delfi.lv/life/56017218/atputa/120145028/otrs-magiskakais-ziemassvetku-tirdzins-eiropa-atrodas-tepat-riga-bal"
-},
-{
-"name": "lsm.lv",
-"chars": 2086,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/30.11.2026-puculenu-pirma-gramata-nacionalaja-biblioteka-notik"
+"chars": 5300,
+"link": "https://www.la.lv/davanas-skolotajiem-vecaku-pienakums-vai-brivpratiga-izvele-pedagoge-pauz-savu-nostaju"
 },
 {
 "name": "jauns.lv",
-"chars": 3722,
-"link": "https://jauns.lv/raksts/zinas/740171-foto-jurmala-partop-ziemas-pasaka-iedegta-pilsetas-vesture-augstaka-ziemassvetku-eg"
+"chars": 6106,
+"link": "https://jauns.lv/raksts/maja-un-darzs/742087-gimenes-svetku-galds-ar-3-edieniem-lidz-25-eur-tas-ir-iespejams-ar-zilu-cen"
+},
+{
+"name": "lsm.lv",
+"chars": 530,
+"link": "https://www.lsm.lv/raksts/vecaki-un-berni/bernu-audzinasana/14.12.2026-labdariba-nav-tikai-naudas-iemesana-ziedojumu-kas"
+},
+{
+"name": "delfi.lv",
+"chars": 1730,
+"link": "https://www.delfi.lv/life/56010800/notikumi/120146088/delfi-ziemassvetku-aptauja-cik-terejam-davanam-ko-liekam-galda-un-"
 },
 {
 "name": "la.lv",
-"chars": 3221,
-"link": "https://www.la.lv/bernu-vecaki-saspicejiet-ausis-berni-var-sanemt-atbildi-no-ziemassvetku-vecisa-nosutot-vestuli-uz-so-a"
-},
-{
-"name": "la.lv",
-"chars": 1904,
-"link": "https://www.la.lv/5-pasakaini-ziemassvetku-tirdzini-eiropa-kur-nav-turistu-pulu-un-karstvins-nemaksa-veselu-bagatibu-vie"
-},
-{
-"name": "la.lv",
-"chars": 3278,
+"chars": 3262,
 "link": "https://www.la.lv/sonedel-saksies-festivals-eiropas-ziemassvetki"
 },
 {
 "name": "lsm.lv",
-"chars": 1685,
+"chars": 403,
 "link": "https://www.lsm.lv/raksts/zinas/latvija/03.12.2026-foto-valsts-prezidents-kopa-ar-daudzbernu-gimenem-iededz-rigas-pils-z"
 },
 {
-"name": "jauns.lv",
-"chars": 2588,
-"link": "https://jauns.lv/raksts/zinas/740087-liepaja-iemirdzas-svetku-gaismas-krasni-iedegta-pilsetas-galvena-ziemassvetku-egle"
-},
-{
-"name": "delfi.lv",
-"chars": 3405,
-"link": "https://www.delfi.lv/life/56010800/notikumi/120144196/foto-vecrigas-ziemassvetku-tirdzins-ir-atverts-cenas-gardumi-rokda"
-},
-{
 "name": "la.lv",
-"chars": 3629,
-"link": "https://www.la.lv/foto-sodien-doma-laukuma-vartus-ver-vecrigas-ziemassvetku-tirdzins"
+"chars": 4758,
+"link": "https://www.la.lv/lidz-50-ir-pienemami-vecaku-catos-sakas-skolotaju-davanu-kari-cik-liela-summa-no-vecaka-ir-adekvata"
 },
 {
 "name": "rus.lsm.lv",
-"chars": 2187,
+"chars": 2191,
 "link": "https://rus.lsm.lv/statja/kultura/kultura/09.12.2026-tri-pokoleniia-i-cetyrnadcat-zatonuvsix-zamkov-teatralnaia-truppa-k"
 },
 {
+"name": "lsm.lv",
+"chars": 456,
+"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/17.12.2026-bralu-naids-kops-kaina-un-abela-laikiem-teatra-jaunumu-apsk"
+},
+{
+"name": "lsm.lv",
+"chars": 490,
+"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/17.12.2026-kulturas-iedvesma-gada-izskanai-latvijas-skolas-som"
+},
+{
+"name": "lsm.lv",
+"chars": 516,
+"link": "https://www.lsm.lv/raksts/dzive-stils/vide-un-dzivnieki/16.12.2026-mielojas-ar-kerpjiem-un-vislabak-jutas-aukstuma-ciemo"
+},
+{
+"name": "rus.lsm.lv",
+"chars": 6138,
+"link": "https://rus.lsm.lv/statja/kultura/kino/15.12.2026-13-filmov-polucivsix-mezdunarodnoe-priznanie-i-premera-biodestruktorov"
+},
+{
 "name": "la.lv",
-"chars": 5712,
-"link": "https://www.la.lv/sis-dienas-jaunumi-muzika-santa-sillere-prezente-vinila-plati-lielais-dzintars-aicina-uz-gospelmuzikas"
+"chars": 6137,
+"link": "https://www.la.lv/likums-ierobezo-bet-vecaki-turpina-ari-sogad-pirms-ziemassvetkiem-skolas-vac-naudu-dargam-skolotaju-da"
+},
+{
+"name": "rus.lsm.lv",
+"chars": 6138,
+"link": "https://rus.lsm.lv/statja/kultura/kino/16.12.2026-13-filmov-polucivsix-mezdunarodnoe-priznanie-i-premera-biodestruktorov"
+},
+{
+"name": "la.lv",
+"chars": 4101,
+"link": "https://www.la.lv/rigas-ziemassvetku-tirdzina-apmekletaji-dusmigi-par-tadu-naudu-pat-vacu-pensionars-nepirktu"
+},
+{
+"name": "lsm.lv",
+"chars": 520,
+"link": "https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/15.12.2026-13-starptautiski-atzitas-filmas-un-biodestruktoru-pirmizrad"
+},
+{
+"name": "rus.lsm.lv",
+"chars": 6138,
+"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/14.12.2026-anslav-eglitis-i-sila-semi-scastlivoe-vremia-odnoi-dinastii-na-vy"
+},
+{
+"name": "lsm.lv",
+"chars": 558,
+"link": "https://www.lsm.lv/raksts/zinas/latvija/13.12.2026-ziemassvetku-tirdzina-organizators-kopa-ar-maratonu-dod-pieci-esam-ti"
+},
+{
+"name": "la.lv",
+"chars": 6112,
+"link": "https://www.la.lv/foto-vilna-mani-parsteidza-nesagatavotu-ziemassvetku-noskana-te-rodama-ik-uz-stura"
 },
 {
 "name": "jauns.lv",
-"chars": 5304,
-"link": "https://jauns.lv/raksts/zinas/740708-kad-ziemas-nakts-uzplaukst-svetku-burviba-nacionalais-teatris-aicina-uz-gadumijas-k"
+"chars": 6123,
+"link": "https://jauns.lv/raksts/izklaide/742027-kamer-mes-skatamies-viens-pats-majas-zviedri-ziemassvetkus-nevar-iedomaties-bez-"
+},
+{
+"name": "delfi.lv",
+"chars": 6121,
+"link": "https://www.delfi.lv/life/56017194/attiecibas/120145973/brivlaika-berns-nav-jaizklaide-no-rita-lidz-vakaram-ka-veidot-ik"
+},
+{
+"name": "la.lv",
+"chars": 1701,
+"link": "https://www.la.lv/video-sirsniga-tradicija-skotija-jau-vairak-neka-20-gadus-parvers-bernu-zimejumus-miligas-ziemassvetku"
 },
 {
 "name": "la.lv",
@@ -5098,28 +5160,18 @@
 },
 {
 "name": "la.lv",
-"chars": 1674,
+"chars": 1661,
 "link": "https://www.la.lv/video-skat-ka-briti-sagaida-ziemassvetku-laiku-ar-fejam-un-lampinam-rotatiem-traktoriem"
 },
 {
 "name": "la.lv",
-"chars": 3126,
+"chars": 3127,
 "link": "https://www.la.lv/pec-ziemassvetku-pasakas-nav-jabrauc-talu-latvijas-pilseta-iekluvusi-eiropas-labako-svetku-galamerku-t"
 },
 {
 "name": "bb.lv",
-"chars": 2971,
+"chars": 3000,
 "link": "https://bb.lv/statja/kultura/2026/12/04/v-rige-poiavitsia-neobycnaia-rozdestvenskaia-pocta-poslaniia-mozno-budet-otpravi"
-},
-{
-"name": "jauns.lv",
-"chars": 3865,
-"link": "https://jauns.lv/raksts/zinas/740910-ziemassvetku-klasika-jaunas-skanas-liepajas-lielaja-dzintara-koncertes-rolands-ce-a"
-},
-{
-"name": "la.lv",
-"chars": 2168,
-"link": "https://www.la.lv/foto-no-parlaicigas-klasikas-lidz-rotaligam-krasam-ka-sogad-noformet-ziemassvetku-galdu"
 },
 {
 "name": "la.lv",
@@ -5127,73 +5179,58 @@
 "link": "https://www.la.lv/februari-jau-15-reizi-notiks-festivals-saxophonia"
 },
 {
-"name": "lsm.lv",
-"chars": 6110,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/02.12.2026-izradei-kaka-un-pavasaris-tapusi-ipasa-versija-ista"
-},
-{
-"name": "la.lv",
-"chars": 2517,
-"link": "https://www.la.lv/kamer-valsts-mekle-kur-ietaupit-indriksone-atgadina-par-tiem-kurus-nedrikst-aizmirst"
-},
-{
 "name": "jauns.lv",
-"chars": 2751,
-"link": "https://jauns.lv/raksts/zinas/739573-izlukgajiens-meza-un-strelnieku-dziesmas-skoleni-iejutas-ziemassvetku-kauju-noskana"
-},
-{
-"name": "la.lv",
-"chars": 5475,
-"link": "https://www.la.lv/foto-kura-ir-visskaistaka-iedegtas-visu-triju-baltijas-valstu-galvaspilsetu-centralas-egles"
-},
-{
-"name": "jauns.lv",
-"chars": 3342,
-"link": "https://jauns.lv/raksts/zinas/740158-foto-atskiribu-ir-gruti-pamanit-cesu-ziemassvetku-rotajumi-sogad-ir-parsteidzosi-li"
-},
-{
-"name": "jauns.lv",
-"chars": 4622,
+"chars": 4714,
 "link": "https://jauns.lv/raksts/izklaide/741808-ir-talants-finaliste-erna-daugaviete-aicina-uz-koncertu-vivaldi-zimmers-un-ziema"
 },
 {
-"name": "delfi.lv",
-"chars": 2449,
-"link": "https://www.delfi.lv/193/politics/120144439/foto-jurmala-atklats-gaismas-festivals-uzstadita-augstaka-egle"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 6111,
-"link": "https://rus.jauns.lv/article/afisha/739993-kuda-sxodit-v-latvii-28-noiabria-zazzenie-elok-festivali-sveta-koncerty-i-iar"
-},
-{
 "name": "lsm.lv",
-"chars": 5444,
-"link": "https://www.lsm.lv/raksts/kultura/muzika/27.11.2026-pedejais-mirklis-pirms-ziemassvetku-pasakumu-biruma-koncertu-ieteiku"
-},
-{
-"name": "bb.lv",
-"chars": 2666,
-"link": "https://bb.lv/statja/kultura/2026/11/27/pirogi-muzyka-i-sekrety-amerikanskoi-kuxni-v-rige-otmetiat-den-blagodareniia?utm"
+"chars": 502,
+"link": "https://www.lsm.lv/raksts/dzive-stils/celosana/16.12.2026-ka-sogad-parsteidz-eiropas-ziemassvetku-tirdzini-parize-atgrie"
 },
 {
 "name": "la.lv",
-"chars": 6093,
-"link": "https://www.la.lv/ak-es-nevaru-megana-markla-nespej-valdit-emocijas-radio-etera"
+"chars": 6139,
+"link": "https://www.la.lv/kamer-parkets-bus-svarigaks-par-berniem-kristaps-talbergs-netiek-ielaists-kulturas-nama-jo-tur-esot-pa"
 },
 {
-"name": "tvnet.lv",
-"chars": 3619,
-"link": "https://pmo.ee/8597819"
+"name": "rus.lsm.lv",
+"chars": 6129,
+"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/14.12.2026-xudozestvennye-naklonnosti-kak-zatonuvsie-dvorcy-semia-mellisov-s"
+},
+{
+"name": "lsm.lv",
+"chars": 446,
+"link": "https://www.lsm.lv/raksts/zinas/latvija/13.12.2026-aizpute-slavenie-apsis-un-ezis-palidz-atrast-ziemassvetkus.a675968/?u"
+},
+{
+"name": "lsm.lv",
+"chars": 454,
+"link": "https://www.lsm.lv/raksts/zinas/latvija/13.12.2026-varaklanos-par-svetku-noskanu-rupejas-20-ipasi-rotati-traktori.a67597"
+},
+{
+"name": "la.lv",
+"chars": 1368,
+"link": "https://www.la.lv/ka-panakt-lai-maja-smarzotu-pec-ziemassvetkiem-jau-pirms-ziemassvetkiem-9-praktiskas-idejas"
+},
+{
+"name": "lsm.lv",
+"chars": 518,
+"link": "https://www.lsm.lv/raksts/dzive-stils/celosana/11.12.2026-tests-cik-edienu-ziemassvetkos-liek-galda-poli-un-ko-riske-san"
+},
+{
+"name": "la.lv",
+"chars": 3613,
+"link": "https://www.la.lv/ziemassvetku-davana-meitenei-kas-nepaliks-plaukta-radosas-kastes-kuras-davana-sakas-ar-atversanu-un-tu"
 },
 {
 "name": "ticketshop.lv",
-"chars": 6900,
+"chars": 7100,
 "link": "https://ticketshop.lv/lv"
 },
 {
 "name": "ticketshop.lv",
-"chars": 2758,
+"chars": 2647,
 "link": "https://ticketshop.lv/lv/categories/1"
 },
 {
@@ -5252,139 +5289,114 @@
 "link": "https://ticketshop.lv/lv/events/108535"
 },
 {
-"name": "lsm.lv",
-"chars": 3661,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/08.12.2026-cau-zemeslode-vecakus-un-bernus-aicina-uz-animacija"
+"name": "rus.jauns.lv",
+"chars": 4691,
+"link": "https://rus.jauns.lv/article/afisha/742663-latviiskie-znamenitosti-sygraiut-v-futbol-i-basketbol-radi-pomoshhi-zivotnym"
 },
 {
-"name": "lsm.lv",
-"chars": 3906,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/06.12.2026-biletes-uz-kulturas-pasakumiem-pasiem-mazakajiem-sk"
+"name": "rus.jauns.lv",
+"chars": 5300,
+"link": "https://rus.jauns.lv/article/afisha/742659-aktery-teatra-cexova-perevoplotiatsia-v-znamenityx-pevcov-i-ispolniat-xity-na"
 },
 {
-"name": "lsm.lv",
-"chars": 4675,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/03.12.2026-veriguma-izteles-un-sarunu-rosinasanai-izdota-mudzg"
+"name": "rus.jauns.lv",
+"chars": 5583,
+"link": "https://rus.jauns.lv/article/afisha/742655-bolee-10-kilometrov-girliand-i-siiaiushhii-kostel-balvskii-krai-priglasaet-v-"
 },
 {
-"name": "lsm.lv",
-"chars": 6026,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/02.12.2026-izradei-kaka-un-pavasaris-tapusi-ipasa-versija-ista"
+"name": "rus.jauns.lv",
+"chars": 5259,
+"link": "https://rus.jauns.lv/article/afisha/742648-zacem-riazenye-budut-tashhit-brevno-po-ulicam-staroi-rigi-i-szigat-ego"
 },
 {
-"name": "lsm.lv",
-"chars": 3038,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/01.12.2026-latvijas-lellu-teatris-aicina-uz-divam-pirmizradem-"
+"name": "rus.jauns.lv",
+"chars": 5729,
+"link": "https://rus.jauns.lv/article/afisha/742509-iskusstvo-po-cene-ot-30-do-1000-evro-cto-mozno-priobresti-na-odnodnevnoi-art-"
 },
 {
-"name": "lsm.lv",
-"chars": 2001,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/30.11.2026-puculenu-pirma-gramata-nacionalaja-biblioteka-notik"
+"name": "rus.jauns.lv",
+"chars": 3635,
+"link": "https://rus.jauns.lv/article/afisha/742494-kak-v-zimnei-skazke-na-granice-latvii-i-estonii-mozno-budet-besplatno-prokati"
 },
 {
-"name": "lsm.lv",
-"chars": 2229,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/27.11.2026-izzini-filmu-veidosanu-skolenus-un-pedagogus-aicina"
+"name": "rus.jauns.lv",
+"chars": 5170,
+"link": "https://rus.jauns.lv/article/afisha/742295-riga-vpervye-na-marsrute-rozdestvenskogo-ekspressa-gde-i-kogda-detei-zdut-bes"
 },
 {
-"name": "lsm.lv",
-"chars": 1656,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/27.11.2026-es-ta-negribeju-aspratigs-stasts-berniem-par-nedarb"
-},
-{
-"name": "lsm.lv",
-"chars": 3597,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/23.11.2026-melosana-vientuliba-un-velme-iedereties-izdota-bilz"
-},
-{
-"name": "lsm.lv",
-"chars": 2682,
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/19.11.2026-kapibara-barbara-gramatu-jaunums-berniem-par-drosmi"
+"name": "rus.jauns.lv",
+"chars": 5384,
+"link": "https://rus.jauns.lv/article/afisha/742213-gonki-v-temnote-stanut-odnim-iz-glavnyx-ispytanii-ralli-sarma-2027"
 },
 {
 "name": "rus.jauns.lv",
 "chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latv"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 4992,
-"link": "https://rus.jauns.lv/article/afisha/741806-18-mln-detalei-lego-v-rige-otkrylsia-ogromnyi-mir-iz-kotorogo-deti-ne-zaxotia"
+"link": "https://rus.jauns.lv/article/afisha/742209-pakruoiskaia-usadba-etoi-zimoi-zamaxnulas-na-necto-bolsee-cem-rozdestvenskii-"
 },
 {
 "name": "rus.jauns.lv",
 "chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741415-kuda-sxodit-v-rige-v-trete-voskresene-adventa-programma-prazdnicnyx-meropriia"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 5475,
-"link": "https://rus.jauns.lv/article/afisha/741468-pokorivsii-mirovye-carty-amerikanskii-pevec-devid-kusner-dast-koncert-pod-otk"
+"link": "https://rus.jauns.lv/article/afisha/742128-v-iurmale-otkryvaetsia-pervyi-v-latvii-interaktivnyi-svetovoi-sad-posetiteli-"
 },
 {
 "name": "rus.jauns.lv",
 "chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741285-v-elgave-ustroiat-mirovoi-karnaval-izo-lda-na-ego-sozdanie-uidet-bolee-80-ton"
+"link": "https://rus.jauns.lv/article/afisha/742190-v-poiskax-nebanalnyx-podarkov-otkrito-posetil-krupneisuiu-rozdestvenskuiu-iar"
 },
 {
 "name": "rus.jauns.lv",
-"chars": 5355,
-"link": "https://rus.jauns.lv/article/afisha/741091-inessa-galante-tradicionno-podarit-slusateliam-rozdestvenskii-vecer-pod-svoda"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 5048,
-"link": "https://rus.jauns.lv/article/afisha/741084-daugavpils-gotovitsia-k-prazdnicnoi-iarmarke-i-otkrytiiu-elocnyx-bazarov"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 4880,
-"link": "https://rus.jauns.lv/article/afisha/740985-udivitelnyi-mir-mxov-v-latviiskom-muzee-prirody-otkroetsia-novaia-vystavka"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741071-liepaia-resila-otkazatsia-ot-privycnogo-rozdestvenskogo-oblika-cto-pridumali-"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741117-ne-sidite-doma-v-etu-subbotu-13-interesnyx-meropriiatii-v-rige-i-drugix-gorod"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 6000,
-"link": "https://rus.jauns.lv/article/afisha/741003-sem-koncertov-i-mirovye-zvezdy-saksofona-festival-saxophonia-obieiavil-progra"
-},
-{
-"name": "rus.jauns.lv",
-"chars": 5203,
-"link": "https://rus.jauns.lv/article/afisha/741005-koncert-bez-muzykantov-i-romanticeskii-zakat-u-moria-cem-eshhe-udivit-festiva"
+"chars": 5630,
+"link": "https://rus.jauns.lv/article/afisha/741813-vmesto-rozdestvenskoi-iarmarki-za-resetku-v-elgave-predlagaiut-neobycnoe-zimn"
 },
 {
 "name": "mammamuntetiem.lv",
-"chars": 3758,
+"chars": 4247,
+"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67166/vai-zini-ko-dzivnieki-ed-vakarinas-sakas-ziemas-naktis-ri"
+},
+{
+"name": "mammamuntetiem.lv",
+"chars": 3433,
+"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67147/bluki-vecriga-vares-vilkt-pat-divreiz"
+},
+{
+"name": "mammamuntetiem.lv",
+"chars": 5429,
+"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67114/pakrojas-muiza-vares-pabut-pasakaina-ziemassvetku-pasaule"
+},
+{
+"name": "mammamuntetiem.lv",
+"chars": 3734,
 "link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67086/kad-brivdabas-muzeja-notiks-istena-ziemassvetku-svinesana"
 },
 {
 "name": "mammamuntetiem.lv",
-"chars": 4278,
+"chars": 4230,
 "link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67054/rigas-cirka-ziemassvetku-izrades-notiks-istas-svetku-dzir"
 },
 {
-"name": "mammamuntetiem.lv",
-"chars": 5510,
-"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67018/decembris-riga-bus-piepildits-ziemassvetku-ieskanas-pasak"
+"name": "sejas.tvnet.lv",
+"chars": 2811,
+"link": "https://sejas.tvnet.lv/8603170/jaungada-nakts-salaspili-ar-karli-bumeisteru-un-coco-orchestra-dejam-un-svetku-mirdzumu"
 },
 {
-"name": "mammamuntetiem.lv",
-"chars": 2621,
-"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67001/lielais-vislatvijas-ziemassvetku-eglu-celvedis-kura-var-p"
+"name": "sejas.tvnet.lv",
+"chars": 6000,
+"link": "https://sejas.tvnet.lv/8602760/liepaja-eiropas-kulturas-galvaspilseta-2027-atklasanas-svinibas-turpinasies-visas-nakts-g"
 },
 {
-"name": "mammamuntetiem.lv",
-"chars": 3139,
-"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/66829/festivala-staro-riga-uzmirdzes-ari-violeta-krasa-par-godu"
+"name": "sejas.tvnet.lv",
+"chars": 1502,
+"link": "https://sejas.tvnet.lv/8601220/uz-marupes-novada-bibliotekas-ekas-izveidots-muralis-savvala"
+},
+{
+"name": "sejas.tvnet.lv",
+"chars": 2788,
+"link": "https://sejas.tvnet.lv/8600986/krasnais-tv3-jaungada-sovs-zvaigznu-kalendars-2027-pulces-latvijas-muzikas-zvaigznes"
+},
+{
+"name": "sejas.tvnet.lv",
+"chars": 2313,
+"link": "https://sejas.tvnet.lv/8599779/riga-sagaidis-2027-gadu-ar-verienigam-jaungada-svinibam-vecpilseta"
 },
 {
 "name": "sejas.tvnet.lv",
@@ -5412,43 +5424,18 @@
 "link": "https://sejas.tvnet.lv/8594747/dagamba-koncerta-xiaomi-arena-uzstasies-vairak-neka-150-makslinieku"
 },
 {
-"name": "sejas.tvnet.lv",
-"chars": 3529,
-"link": "https://sejas.tvnet.lv/8593883/liepaja-2027-aicina-ziemas-saulgriezus-sagaidit-adisanas-reiva"
-},
-{
-"name": "sejas.tvnet.lv",
-"chars": 4107,
-"link": "https://sejas.tvnet.lv/8593298/liepaja-starptautiska-foruma-miers-ne-miera-diskutes-par-miera-nakotni-nemierpilna-pasaul"
-},
-{
-"name": "sejas.tvnet.lv",
-"chars": 2669,
-"link": "https://sejas.tvnet.lv/8593224/aktieris-ritvars-logins-un-flautiste-ruta-sipola-aicina-uz-dzejkoncertu-saviem-vardiem"
-},
-{
-"name": "sejas.tvnet.lv",
-"chars": 1897,
-"link": "https://sejas.tvnet.lv/8592615/foto-projekts-brinumskapis-ar-uzvedumu-ziemassvetki-brinumskapi-svin-piecpadsmit-gadu-jub"
-},
-{
-"name": "sejas.tvnet.lv",
-"chars": 1498,
-"link": "https://sejas.tvnet.lv/8591204/rigas-ziemassvetku-tirdzins-starp-eiropas-labakajiem-par-to-vesta-ari-forbes"
-},
-{
 "name": "kaskurkad.lv",
-"chars": 6342,
+"chars": 5853,
 "link": "https://www.kaskurkad.lv/bernu-pasakumi/visur/jebkad"
 },
 {
 "name": "kaskurkad.lv",
-"chars": 9710,
+"chars": 9410,
 "link": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
 "name": "kaskurkad.lv",
-"chars": 6994,
+"chars": 6412,
 "link": "https://www.kaskurkad.lv/viss/riga/jebkad/bezmaksas"
 },
 {
@@ -5458,7 +5445,7 @@
 },
 {
 "name": "bilesuserviss.lv",
-"chars": 8654,
+"chars": 9005,
 "link": "https://www.bilesuserviss.lv/"
 },
 {
@@ -5478,17 +5465,17 @@
 },
 {
 "name": "dabasmuzejs.gov.lv",
-"chars": 7134,
+"chars": 6693,
 "link": "https://www.dabasmuzejs.gov.lv/"
 },
 {
 "name": "riga.lv",
-"chars": 5924,
+"chars": 6445,
 "link": "https://www.riga.lv/lv/jaunumi"
 },
 {
 "name": "tmr.gov.lv",
-"chars": 1230,
+"chars": 765,
 "link": "https://tmr.gov.lv/lv/notikumu-kalendars"
 },
 {
@@ -5498,12 +5485,12 @@
 },
 {
 "name": "kalendars.kuldigasnovads.lv",
-"chars": 5522,
+"chars": 5644,
 "link": "https://kalendars.kuldigasnovads.lv/"
 },
 {
 "name": "visittukums.lv",
-"chars": 2957,
+"chars": 3139,
 "link": "https://www.visittukums.lv/lv/Pasakumi"
 },
 {
@@ -5518,12 +5505,12 @@
 },
 {
 "name": "rigaplaza.lv",
-"chars": 9382,
+"chars": 9540,
 "link": "https://www.rigaplaza.lv/notikumi"
 },
 {
 "name": "akropoleriga.lv",
-"chars": 5365,
+"chars": 5171,
 "link": "https://akropoleriga.lv/pasakumi/"
 },
 {
@@ -5533,1018 +5520,888 @@
 },
 {
 "name": "origo.lv",
-"chars": 3136,
+"chars": 2670,
 "link": "https://www.origo.lv/events/"
 },
 {
-"name": "Jauns.lv",
-"chars": 263,
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEJLY1Blb1Fhc2dVNEZqSWxZYlFCUHdLVk9kOUs0QjlsUlZONy1WVWd2cnc5aGdxVzR"
-},
-{
-"name": "LSM",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2ZwU2RFRHM1YTJhSUg0OUZOQnlNNE5ZZFZxVGRiV0t2VV9mQTRPaFUxS1lQMlpqLWE"
-},
-{
-"name": "LA.LV",
+"name": "1188.lv",
 "chars": 207,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3Q1Rkg2VjloZjdjbk5Ebk9Ed2RSRlBZMTJGemQ0cXZ1SGVSb2dETVFtRkxYMVE3aDB"
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFJmNXNVeURNTTdncDNuYWdBUFJrSVpCTnNFZHZ2ZXkxaGFnU3NhUVZVeG1KOGlYcDJ"
 },
 {
-"name": "BB.LV",
-"chars": 225,
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVVVcmxoR3dNYndTV3pFNE9Qb1dORG9yNm5rQV9kNkJ4YlhJZ3dyTVF6MS0wLURYMC1"
+"name": "Новосибирские новости",
+"chars": 187,
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWl5dkV2VEpTcWtyWXpGYWJfdmZnOTl1ZGQtUFJWSjNVTXVWUGk5dE1ZcFVYSFZRN1h"
 },
 {
-"name": "Mixnews",
-"chars": 257,
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlJjU3ktYmhjTHA1d3pjaFIwTDlLNGJRS1ZZMzlTVWJrZ2lQV2xNb19WRjZrcHlqVmo"
-},
-{
-"name": "https://persik.by/",
-"chars": 185,
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40VGVnMm9QckxTc1czc3VPSVJxTjN1VEpSWktDa0dRbld2U2tNblpLOUdlNzFqbndJajN"
+"name": "нгс.новости",
+"chars": 211,
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqUlBuVGpCWlRDT2V3UUtvOW9ya2hQczlTZWdYdDh3VjMtUnpCUjBzR3ZJa2h6ekhaNDJ"
 },
 {
 "name": "DELFI",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZUhaZlE4X2NBN0VuaDdXYjdXamhUdzdwRXdfTURFZVpteGFMODJqWXdsTnlsVGRNRm4"
-},
-{
-"name": "ircity.ru",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QSDZVQkhWOU1PSVRQRU1ncjZZSkgxZEJ3WExpMWJDVEFWWVlDLUZGOE5HNzU3Vy1lWXJ"
-},
-{
-"name": "ircity.ru",
-"chars": 225,
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUWHhNTldEVEh0OUhWRWdkTWgxMF9NOXQ4T19QUGJXZWkwWTNrSEtoWDcwY0dxTGNuVDZ"
+"chars": 219,
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPalpTRWtCZXM2U2RqbmZZRFQ3d2NIWTNWSktoMXZUaXotMFpHUkpERlE5RmMxYVN4RjV"
 },
 {
 "name": "BauskasDzive.lv",
-"chars": 267,
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOWdxVlQxVUFmQUcwVGVaT2xaVXI0WDZwc0tqLWNXZkZhdkRpcnJVSThXVzBmRzV6NzF"
+"chars": 191,
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXRVZ0FsUVRxU0J3cDBFc0ZsSGlmNDFSUy0xUXRlM3k2MzFtWDdha3F6NU5tSGg3Zi0"
 },
 {
-"name": "Ventspils",
+"name": "tv3.lv",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFlncEh0cmFMRDBGZnN4R2JQSjljQ09MR3RqV2FETWU2RlBnNWwyWXBnb0tUV2YybGZ"
+},
+{
+"name": "Jūrmalas valstspilsētas pašvaldība",
+"chars": 235,
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVJuT21pMlJ2azRjdVBZVGowVk9EMjVjaVZjTXYtRmgwMlBvbkNhVk1JRVVaTXF0dlF"
+},
+{
+"name": "Jēkabpils Laiks",
 "chars": 181,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFd0NEJaQXJvRUU5QWpoazNIRS12Tm9Fa3VnWEptYnZOa0tCelQ3Y1RCZFBaMm5hc3Z"
-},
-{
-"name": "Liepaja.lv",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeS1CZ19qS1JacU0tTV94Y2V0WFV5MjVhTlVZMDJhNWM3Z2hMbF9nMGRyYXgzR2Vudzh"
-},
-{
-"name": "LSM",
-"chars": 209,
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX0VSVFpIY1hkdGdhZXFwNGRHNnI2c3R2OFdLR3pSRExsYWxHSmJvdUhEckxhMGh6OV9"
-},
-{
-"name": "Dzirkstele.lv",
-"chars": 169,
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUhjU2dIRHpRMWlHMmV2S2NpSVpyOTRjWHhGdHVYYVRiUGJLd2hpeVJOY3FQSHFlZjh"
-},
-{
-"name": "Daugavpils.lv",
-"chars": 299,
-"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSzNyS29FanEzN0FnakRqUHd2SEMyTWU4REVTQXlCWUNLajJTdHYtbHZseklnQVJGR04"
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXFOSTVlMHJpbk9aR3AybzJmWWF2Ymw2VFJianhWTUpoVklab1RZd0FZSmpvdWZqLTJ"
 },
 {
 "name": "Auseklis.lv",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFd0bzJJV29vUGtRbUg3aHRwRVNocEtkeWVKNGxDQ2tWVG80dlRBdEpWMkwwYWprTmo"
-},
-{
-"name": "Daugavpils.lv",
-"chars": 129,
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVG1aLVBMRFFxTkFIWE8xRlVMdHJVb3BvdTRtbXJqSWpvdVVlVTY1VmFnenBZYnQ2RFl"
-},
-{
-"name": "Dzirkstele.lv",
-"chars": 189,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1c0RU5hVmM2VzZTSzV4RVNJSS1la0xYaFNuazlMUmNPNThPaHdmLVl6MWw2T2ZDRHh"
-},
-{
-"name": "Daugavpils.lv",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd1JuZkdHbXhTMmNfWWNkSU03emlUU0g0U0p3dGtrMU5TRWJhdnhta0VFN1NKRVhYMTB"
-},
-{
-"name": "BauskasDzive.lv",
-"chars": 197,
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUc0cFFGODVQNWxDcGJkZzJ2MUJzd2pJWEhFVk9aVEhGUVF2QnBtZDNRMW9wekdqbzF"
-},
-{
-"name": "Jauns.lv",
-"chars": 237,
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRmpFZUtQemkzTHZja1gtRDRYc196YW82Z0o0MkowLVhhQ3QxQ0JTcGF5Sk5BTzFURzV"
-},
-{
-"name": "irLiepāja",
-"chars": 183,
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDhNREp1Yy0tQlZFTlpDbzBKMXBzb1VkZzJaVUFsM0VIdTlqeERod01sVzNpXzJPN3Z"
-},
-{
-"name": "Auseklis.lv",
-"chars": 169,
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0lkSnRzM2RVRXRGcjBIR0dtb1lZZ1FPd18wam9UcmRpQUlIUEdhbkQ3aUw1a0tJaml"
-},
-{
-"name": "Sortir à Paris",
-"chars": 205,
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWWtFMHhFN2lfMzU4VUhwNlZjYzA0YTJqRUszWmZHdjFyQnlwM0xnWXE4RTNQWWowN3l"
-},
-{
-"name": "Sortir à Paris",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdGNQQkFGTkJsbnJDamxiMXFzQnBHVHkxN2Z1MnFXN09mMlFqUWV1dGJmcWIxajVuU0l"
-},
-{
-"name": "Sortir à Paris",
-"chars": 249,
-"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWnYwSWZUVFhfdTF6UmwtbW92SVZXZkliZzNrOC1STGJxdWtCaEs1UGYyOHkzeVBtUWd"
-},
-{
-"name": "Sortir à Paris",
-"chars": 235,
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQno5OC05dmh2dE53U1NHN0RQWkxyM1ltZ3Y4WEQyRTRyRTdCZUVtaDNlNHlNbGdMZTV"
-},
-{
-"name": "Sortir à Paris",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSF9OdUtpN2R0TDJFNVdiVHlWS2tYdHBEZUFKYjc1UGNXY1pmOE83bzZPbHpOS3BVMVN"
-},
-{
-"name": "Sortir à Paris",
-"chars": 255,
-"link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVEtnSHp5V0V3aExxdUJLajdxYno1U3IySjNtN1JrWjZ2UDZOcGVOMXRkYWdSTURBTUt"
-},
-{
-"name": "Sortir à Paris",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd1BNalh6SlBfSFo3TDctc002Tk9YaFJacnFSVWdsY282bzQ4VUZyVkY1NjAzak9iZm9"
-},
-{
-"name": "Sortir à Paris",
-"chars": 197,
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFFXTFZoWGRWWHZjWkRpV0V3bWFvaG9ERUt1dldIWGpsRFBLQURnRXJCd3VVMXMwUGd"
-},
-{
-"name": "Sortir à Paris",
-"chars": 225,
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0ZNTVBzd1M2T2hIRTZvVDZ0dEZXQTNHam9tMW1LMWZOQVBQOEwtRDZIX2p4dWUxVV9"
-},
-{
-"name": "Sortir à Paris",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNME9kOEZXcFRtUDhNUnFCVEVzamJWMEtrUmEwRjZ2MVNLSVQ4V3pVV2lYSFF2MUxFR2p"
-},
-{
-"name": "Sortir à Paris",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRXhfV0I4aW10ZnpmdjlCUVdWbTJMT2ZkUXpKb1FjTzgxc0oyVUVQQjZoYmFGcE1NN05"
-},
-{
-"name": "Sortir à Paris",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWW1vQi1TYWRjRU0wU21qRFFXbHRWSnRMeTJsVHRzYnlQekZtZ0dSdFBXQjZNOWxkMXc"
-},
-{
-"name": "Sortir à Paris",
-"chars": 235,
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHVBUzRoeUhyU05DRk8yMHJlajgyUW9WVlJJLWZhUHU2dDhwRlZ6X1RNYmFmMUNNQjd"
-},
-{
-"name": "Sortir à Paris",
-"chars": 253,
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM0h5Zko1djBudDZNbjZRLWFWb1RneDczMjVnU3p1dXNSN1JrRVg1ZnRReThrTWpCQjN"
-},
-{
-"name": "Sortir à Paris",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRFNMczdtbnB2R2VTQmU2UXpWMnZNQTNNOEtqUlJvTWY2a2tNSkFKczhKVE9FOVFDbzJ"
-},
-{
-"name": "Latviesi.com",
-"chars": 195,
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXBUb1FHd3dGVW42MzVoYTE5VUF0Y0t0WnlfTXpKUEx6bmNKNjR0bDhQNEpDYVhzcEt"
-},
-{
-"name": "Radio1.lv",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVW1rbkNxTnZ2MWtzY2FaTUw4S2hadUtFcG9KWXlHWHZnQlhHQnlpd3JDUVB3cHRCYjM"
-},
-{
-"name": "Ventas Balss",
-"chars": 149,
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbndPdjI5S21SX3Z0eldkb1UwR3lrOEtIcXg4a0dBOVFSclRBeU0tVkI3ZUxHUWxfY3R"
-},
-{
-"name": "Sortir à Paris",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbTdyTjFMQkpDR2hFLVYweFo0RFJOM0c4X05VWUtVekFJZVh2MlktcExoNnpIUkZ3YUd"
-},
-{
-"name": "Sortir à Paris",
-"chars": 215,
-"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ01HT3pmclJ0Tjd2RnNaSzhCSTRMazBscHh6ZExHek1DWTlPWmdaeXVhTW94ZlBxaGl"
-},
-{
-"name": "Sortir à Paris",
-"chars": 193,
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZuVTFkUVBldFBEdWpGTERKc05jcEpLQnhLU25iMWd2bkdUZkhUemVTR0swVkhya0d"
-},
-{
-"name": "Sortir à Paris",
-"chars": 205,
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcl9RRW1zQk5vM0duaG5aNWItWXY4RktFVjlrSm5Hczc0eU9qQ0JPZ290M19DN01VY1R"
-},
-{
-"name": "Jauns.lv",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXlmRHhvVm1Iak9vQzJic18yZHJKUmYycEs4MXZEOU9ERk0tLWJXeGx3REJtVFpLclJ"
+"chars": 167,
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXdxY0RkcWo0dWlSb0sydC1rcmhxdWxCREYwT0JvZkdpRjU2UWI2NTgxdXpSSFZxZ2h"
 },
 {
 "name": "Sportazinas.com",
 "chars": 239,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1p5d2hHc0k4NkpGa2FhQjhKdVMtOFdXcWdHVEdxanFLWnNlR3A3WFJidkVPdWd6TDF"
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEFDd0IyNG9rcHNVZ1FuRl9Qb1BrZ3U1WHBxRXZoQy1IaGxtbFNtb1JFM25lUVhsZ0h"
 },
 {
-"name": "Sortir à Paris",
+"name": "Rīgas valstspilsētas pašvaldība",
+"chars": 267,
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOTRMeFA3aWozVzlGWXpKbGN1aUNuRlRTcGxSY3I2ZnVjdThaSzNtZ2gyemRsbVZXTHJ"
+},
+{
+"name": "Daugavpils.lv",
+"chars": 193,
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMU95el9ER1dqZVR2TGtYT1cycWRScmZ2dTJKcTk5bnpJMU5CVDVSNHA1RV93TlNnUnF"
+},
+{
+"name": "LSM",
+"chars": 219,
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc3o3ZTR6ZGZ5bGo3TmFjcGQzbXkwSnZSdzllVXVQRGV3SXFBZEdEWEpBMDlBbmhsVTJ"
+},
+{
+"name": "Farmacija-mic",
 "chars": 251,
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGJVRm0zVDlCQ0lWR2VGQjVLOFlpSjlXQkYycmEyUkRCNkJrV1NPNEdjNHhzTkFRbXF"
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2lKekFRS0JUT2taUWdhdk04WFdRREpWRFRLUEpodVdSVjZJN0V1UlI2NlRZdjFsajJ"
 },
 {
-"name": "Sortir à Paris",
-"chars": 191,
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV1dDNHdKTUYwcjZGeFBfbEtnWlpFRDgwQXY3Wkc1ZGpjTklGRllkY2Z3TGJiNldlbnE"
+"name": "VisitVentspils",
+"chars": 257,
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVBwNVE3bVhxcDlzcjhJVjhVekFYbUZlYWRQY0NhQlR3TTFTWXRrOUotTVBIYXB1UVl"
 },
 {
-"name": "Sortir à Paris",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUEljOXBtQ0lkMk1JX3pvUWI2d0hfZ1ZYWWpoRm9IN1ZUT3lJX0puN2oxb3dkaDRPU2p"
+"name": "liepajniekiem.lv",
+"chars": 171,
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3Qya2NaRkZXSEpheFpoMVV5SG5wWUxOZnZPWF9zNkpqNTJQa2hxY2ZZRW5uZE9IUk5"
+},
+{
+"name": "Jauns.lv",
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHdBbl9Jamk5TzU3MVdFQTlJQ2xlY2RKOUdGekp6Nl9JS0JVSUd3YkxmTkpPRWhNTVZ"
+},
+{
+"name": "ReKurZeme.lv",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWhTVElmblhGcEpnb1hyOHR3bUkwbTczTVRzZEZfVW9VUS1ZM25lUmROcm1jN2ZRanU"
+},
+{
+"name": "BauskasDzive.lv",
+"chars": 155,
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV013TjZpU2QyOGEtbHJQcTFGYWtCVEgzenFnOHBNbnhLZHFGTWlvVHhncmdkNmo1NjI"
+},
+{
+"name": "Daugavpils.lv",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3ktVGZPWlJ1YXRuTkViOTdpM01FSVBzZTBXb3dOLU5KNnZTcDhGOHFOS19NQkd1LTZ"
+},
+{
+"name": "VisitVentspils",
+"chars": 169,
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmh1UDkxN3pwVTQzcWF3TW9SQjBvYmNtLXd4dUluMnR3LVRaNDZlNE9PUXFKWExNSHd"
+},
+{
+"name": "BauskasDzive.lv",
+"chars": 153,
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUI0WmYwWWVNM2o1SzRXSVFUdmZQSUxEQVRJb2pTSU51al9sTm02NEc2ZEY2bHl2Wnl"
+},
+{
+"name": "BauskasDzive.lv",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSkM3TWs4UmdKMjdwMlB2R1h6LXZWQ2tLOTh4N3NSQjFnZ2tzT0FHSk02dmNpclMxd1R"
+},
+{
+"name": "Farmacija-mic",
+"chars": 209,
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0JFa3AzZXMxS1pnTjdubnlqdDR2ZTJEMzUxMUlnX0J5aTU3TGJhRzBKM3RZaWRUQzB"
+},
+{
+"name": "eDruva.lv",
+"chars": 111,
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qb0ZlSzNLdHk5OW1QaW1uX2VLVTJZM21LbWpWZmJaUU91MjdtN29ZZlBhRWRNeVN4UzI"
+},
+{
+"name": "Kodols",
+"chars": 267,
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQkIya2wwT0VyeFdCeUNpRVVoYU5rR3MyQjFQY3lLcE0xTG5hSnB3WmFhcWRKbHlaVFV"
 },
 {
 "name": "Sortir à Paris",
 "chars": 205,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWZpRmtmcDYtaFdtSVVXb0dRZkk2YV9zNkhDQTFVZWt0VEg4eklocGJuNEVrQUFleEl"
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVDRXZzMzTlRkbW5Gc0hadkJ3R1R0aXhrQ21TUHFNbXA5eFY2NkRmc1ZSdzRObzJBMzU"
 },
 {
-"name": "Sortir à Paris",
-"chars": 269,
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObnVia3duRmhpWDRNREY3MFhkUTJDekdwenZ2cnlicFlDU3pBLWc4d0R5cGhkRjJGemt"
-},
-{
-"name": "Sortir à Paris",
-"chars": 197,
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3RVZ3hWN2lCZEhkWVY4V1ZuOTI4NmlXSl9UNU9PeGphdWpZeUw4MUltMGxoQUJmMjR"
-},
-{
-"name": "Sortir à Paris",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDU0TjVyTEljOXJsSlpwYTRTcGl4Y3h3V1NpaVJCNUVJelhSZG9mR3Nta012ekxNQXV"
-},
-{
-"name": "Sortir à Paris",
-"chars": 199,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV24xbUQ3dm9jNkJkTEJsU2M0WDdDS045YWFwLUgtS0xyVFhMczR5aTdsY2NtbXRERVZ"
-},
-{
-"name": "Sortir à Paris",
-"chars": 219,
-"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZW1KRHpuZFYzcUdtWDIxZk15OXNsandrQWZBZVpGTUh4dUFaQWtiYU5sMnVNd0l1Yzc"
-},
-{
-"name": "Sortir à Paris",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0NZa2Y3a0xtT0NkMTVRbnYteVJaZXdkNUh0bVFqbzFPaXlwVzVRcGhhMjJiUDdFM3l"
-},
-{
-"name": "Sortir à Paris",
-"chars": 257,
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmNSMnNBR0ZNVlBVNlBpQk9EdUY1dDBnYVpBdXRiUG5FLU92UW1wejlUOF9IZ3JQN29"
-},
-{
-"name": "Sortir à Paris",
+"name": "tv3.lv",
 "chars": 229,
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWVBdGt4ekF5R2t0TEthZnJscEtEdDJuWDVVaUhWWjZkdGx0UzBBUHdSWDYxVTl4WEl"
-},
-{
-"name": "Rīgas valstspilsētas pašvaldība",
-"chars": 215,
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDBDZS1xZzhFWTJsMkFzZmFYVE1PYmFkTTVoc3NGOTRoVEVVUnBkc0FRcDdWSEZmNE0"
-},
-{
-"name": "ZiemelLatvija.lv",
-"chars": 159,
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDRXYUp3NjFqenJNYXpuQWtXY2s1ejZYUGdZVElVZG8wOVVTUGNic1FRUTVqcEx4WHN"
-},
-{
-"name": "Sortir à Paris",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSV8tR3RjSC0wMUphY3d4UXFkS19IeURGeWdfLW14SGE1Y2h0MDdfZEtlSUhTVXZuSEp"
-},
-{
-"name": "Sortir à Paris",
-"chars": 287,
-"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWFIxaWdhZHFfaDVtQ1N6dDZXa2lIVmpjUlc1a0M5R09WWkZISm9yc1dTemhOenVUd08"
-},
-{
-"name": "Sortir à Paris",
-"chars": 263,
-"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVDlLa3RLM1dSdl9vWmtmQnlvWVJScWVhd1h3blRLVXdLZ1RNbGJDc1VDVUVMQTdnbHJ"
-},
-{
-"name": "Sortir à Paris",
-"chars": 275,
-"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcG95UWw2RHc0R251bDhZSEZBeW5OMWo0UzRnZDBkV3hEdWwtc3hoeTFUeUk0MnN2ZlZ"
-},
-{
-"name": "Sortir à Paris",
-"chars": 225,
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdUJKcDlXbGUxVXlPRTlKT0VEQXBJMXlMaUlSVWk5UHNfdlBlbXJ0TjlRaUZvSU1TU2U"
-},
-{
-"name": "Sortir à Paris",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdTdKcDRwNndEZ0dWdkN5QTZUTGpIUHlpX1dRYk5kUXNxZGQzakN0N2ZXZlNKM2VTMXV"
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUpNNjhHMnQwandtbFVVamduQUxuSGhnelBJOW95b001WXpfeS04NDRDTHIwMzhFNzE"
 },
 {
 "name": "Sortir à Paris",
 "chars": 207,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUlY1ME5YdjB6Z010RFFiTE0ybkM2YWVQaUZqbmJiTThSZXlVREluTHh3WWM3cDcxLXV"
-},
-{
-"name": "Sortir à Paris",
-"chars": 231,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZlVfZjR1OHZXNXM0dUJzLTl1c05CSGpUSUVnemN3N09kRlJiVXhxSlhOWEIyY2hlU25"
-},
-{
-"name": "Sortir à Paris",
-"chars": 285,
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUnVBTG9oVHNyT2duYllGRDVKMU9QdHBvRDh3LVdxZGV3M0MzRVdDR29hWGFNbXA3M19"
-},
-{
-"name": "Sortir à Paris",
-"chars": 209,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0ZTM0hjZXhpUW9FZ3VKSWhFS3V1NjZxcllWTVZORkdKT3JWZW0xeDR0M25IT3JRVGl"
-},
-{
-"name": "LV portāls",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlhVZWx3ZnRpZFVXRExiRWdTU1dMRXhXcHJaY1lQWWpsTXpMSkRtNmw1Qk9zblh0cWJ"
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd0hadW1IQWM1a2d5S0ViYnBuVDJHMFp5RVZ1RFd4Q0dKQ3M4c0g2RTdSYnRhcTFnUGF"
 },
 {
 "name": "Jauns.lv",
-"chars": 151,
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTZhZUM3d0gySFE4M3hYSHRncjAweVkyNmQ2SF94LWxMUTc1RXRaSTNmcFRINGxpLTV"
-},
-{
-"name": "ZiemelLatvija.lv",
-"chars": 291,
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZUV1NjltUVNSSTBlcGRnRVVZR0Q5NTlJVE5JUGRvTFdnZ2hfUmpSa0U2RTJrb1dnelJ"
-},
-{
-"name": "VisitVentspils",
-"chars": 115,
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55aWo5LVM2dC1PcXNUaEwzRDJvX0pLUTZqSkp3UERudGU2VEpyM2tWNldUcTM5S1lxOXp"
-},
-{
-"name": "Ogres novada pašvaldība",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0lmdy1DM0IxNzJGVTdzVkV1d0JrU3BXbW5pd200X3I1c08wNFNDcU1lUC0yNmdqSTJ"
-},
-{
-"name": "Rīgas valstspilsētas pašvaldība",
-"chars": 261,
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEo0eGJKOFZoUXl2UHl2NXNxTTRvT0x4MEVLVVRoQ0xzeEtqMVdzTUxLWjRRZkJZX04"
-},
-{
-"name": "DELFI",
-"chars": 153,
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS3VFYVp2bTBWTUtqNHdGRlBOVWF2QWlzWkVHZ1dnMDZtbFkwMzJ2NkhxTS1JQ0M0NV9"
-},
-{
-"name": "Press.lv",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUxlSHA3OEIzRzY1QmtXbkxPWWMtMURnb2tpM3ZWQkJ2YnRIRUpPWGJMdEVOZjdVWkc"
-},
-{
-"name": "LV portāls",
-"chars": 249,
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3p4WG1QNDlPM214ZE9fR1EzdEJqRXhURGVvYmlhX3VzZTdWUC1aMmRUVENCZDJXNjZ"
-},
-{
-"name": "Radio1.lv",
-"chars": 253,
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2tnWXJRcWJUdG9sSm9zSzFGYjU4UjQ0WHROcW54TGh4MlVkRTBsbTNDV0JkUzZRZmV"
-},
-{
-"name": "Lasi.lv",
-"chars": 183,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTB1NU9uVzhORWNJdjhTWXgzQlF3SzJ6NTkyaUVrY05CLUI5bkFld0dKZUlWYjVReWR"
-},
-{
-"name": "Sortir à Paris",
-"chars": 265,
-"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbmR1MkFzRTlGM0lTREFmWlUzYVVERUNKNFp1MDVQVFUzNHpmWWl2cWNnSnVWWEJMeE0"
-},
-{
-"name": "LV portāls",
-"chars": 171,
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHFBd09JNmV2ZF9FVkcyY2ZyQjJLVl82ejA0SjViY3h0dDZIb28zbFBvbnpYdzhRNG0"
-},
-{
-"name": "Lasi.lv",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUndjay0zN21CZllZalF6MXdGZjVZSTdfWFJ3MHlsNE8xRGR2UmlKSWZsYnZWUWFoWTl"
-},
-{
-"name": "VisitVentspils",
 "chars": 191,
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSDE4OUtxVVhCM3dueVNsYlppbDJtUzZ2V0RPdnpQQTFkcU9uaXk4RzYyaHFvWGRxTzh"
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDJoUDZBZkhEaEVVeUc4N3VYbktLV2dTNzlmRlEzLWVLa2FsZ2VMQW9MRklhbGdiLTN"
 },
 {
 "name": "Sortir à Paris",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdnlOM1JPOFVRdm9pRmZfazd1SUVqNnV6Z25vVXlWbm5uWURBZnZ4bWo2cjlOVVNNNUZ"
+"chars": 215,
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU5LcU9GRjFQdzVlS0NVQ2VBSV9TQUpZNnQ3RzJQS3J6dEpOczlEU1lSVkZmZk05OTF"
 },
 {
 "name": "Sortir à Paris",
-"chars": 269,
-"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdW01ZzR3bllTUXEyUFp3Tnl0XzI2enF3dXFHSWFTa1lSWUl4eHcwVjJhdFRfS2prTk9"
-},
-{
-"name": "Sortir à Paris",
-"chars": 195,
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONEZMZnUwbU15b3lqRjhPbV8yT29wRElEUUVIWlpHWDQ1ak5Dd1BvRmdERW0zN0praTg"
-},
-{
-"name": "Sortir à Paris",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQmtjSkMxejVjSVowU2dQa1R0NnlFSDBIOGNzUTd1R0FhOTRRbE5nV05RN3VkUjVPQXp"
-},
-{
-"name": "Sortir à Paris",
-"chars": 241,
-"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeVFZYms4d0lMVEZ4RVNMWkg5MHVvWTVtdjBILVY0LWozdVY5YWF0STJsdTdNUGQ5eWt"
-},
-{
-"name": "Sortir à Paris",
-"chars": 273,
-"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQU9COWVjUnpTclhaMml4OXBBLTktQ1ptNFY2MEgyWk0xR3J2Q0FzWEZtWXNNQUNNdEV"
-},
-{
-"name": "Sortir à Paris",
-"chars": 315,
-"link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNaGZEZ0tUeVFnelNUWkYxeHlDaFJocDR0Tk1CamZEclZSMmdYVlBPdU9pUXlFSGpuZTh"
+"chars": 181,
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREU1MXpfU3QtTkM0MFQ4RkFnNEVHRXd3VkFyTS11dGlwWDFQdnB6OFNuZHZkWk5DUE1"
 },
 {
 "name": "Sortir à Paris",
 "chars": 293,
-"link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQano3Tk9EVXk2WXJ1ejFNbVdibHcxY3hiSWUzWkpzQWU1SEdweXNXZkx4NElDend0V2h"
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMG5JT1RhdDdqak9zcmFwS2lVYlplYW9IQjdpQ1hEd2F6LS01c2RzXzg3aFB3eW1qMVh"
 },
 {
-"name": "Sortir à Paris",
+"name": "Jelgava",
 "chars": 185,
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnlmdEl4UHhZOWFtMHhIaDBQZnN6a0hBblV2QWJqbW9fZlVWLThlcGpvLU1odGZPRW9"
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWZzSmE0c0JMaUZKNjNQZ3JidnV6cUFpT21nNi1IbF9Ia0FrR04wTHk2V2czSWJDSTQ"
+},
+{
+"name": "ReTV",
+"chars": 155,
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVoxT3VKOU1qZXdvWkJiZUxlYTRJUTlMd2JTSm9GNzJqSkZDV3EzVkxpMmNaZHByUjl"
 },
 {
 "name": "Sortir à Paris",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRzJTaGJMZ3RRcWFQem52ckVQUmQ1WWNvaHlSQ3gtX2NNN2l3SzJiUmxEZHBIZWxNNkZ"
+"chars": 221,
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdEpQRndQQVhyaHMxR0lMaFYyUFVHYkhCSmV5Y3FIaGE2azdQRVQtbFdfN0VoaGhuTHZ"
 },
 {
 "name": "Sortir à Paris",
-"chars": 205,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUERMckdGVHE2WmNkb2xjbTJHUmxhelRGM0F1eTE4N0d2ZnBINGFGd1B1Vk0tMVFUSkp"
+"chars": 289,
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2lsWDk1cFZyZERrb2Y1emNXS1hYS3F1c3lTMTNteGZaWVVLaTJpZ0NvWWZfRmlYZVQ"
+},
+{
+"name": "Neatkarīgās Tukuma Ziņas",
+"chars": 171,
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xdXpFSjhyQVhyZTJTOUU4X2ZJbWQ1MWhva2VjY04zVmpKOEJZN2RXVF9VSW8yU0R5dUJ"
+},
+{
+"name": "DELFI",
+"chars": 151,
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlZRLU44VnZlNWpQWGgxVWMwekU1dWsxWEhsN0JaWEZtZ3B5Um1WNjdoU2R4eTl4dTV"
+},
+{
+"name": "NRA",
+"chars": 211,
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0NUNGRJYnM1QUVUVUpSazZUTlo1R3ZLUTVhRkFvQ3I5OGoyS05JVnhsbzcteU9leHQ"
+},
+{
+"name": "Diena",
+"chars": 107,
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBORmJxRTBkRnNFSkpSLUhZNkpqclFhRHZhbW8zNTlDX21icm9lczluQVJ5WkZpWFBQcC1"
+},
+{
+"name": "Jauns.lv",
+"chars": 309,
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYXROMHpYUFBnejVjZ1hMVHVVdmVXcS01NzFMd2RaRmFJcEs5T2k3RmMyOWFtYm9ZQ1V"
+},
+{
+"name": "DELFI",
+"chars": 191,
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUktalFqd2hHd21mSmlHa2UyUUxOQURIb1pnVzFOQS1IWm40UGhZcy1Ga0NFRW4yZnR"
+},
+{
+"name": "Sortir à Paris",
+"chars": 237,
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTS0zUU9Ycmo4TzBVSVdLZG9IZ2RKMHFZYncyNm9lRTRDeVlIb3JyZ1dHVHd5WENjbWN"
+},
+{
+"name": "LA.LV",
+"chars": 249,
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHpRNHJnQ3U0ZmJKNk1NY0c4eXRLVFc5MDdJdUhlMTZaXzBFZ0diQWJVeTRIUmtVRnN"
+},
+{
+"name": "LA.LV",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2hUWU1WTmlhVU02N1RWTFo2U040ZHc4RHkxbWpvRXRSYmI5S3dPVHVIamczQVg4Znd"
+},
+{
+"name": "Sortir à Paris",
+"chars": 243,
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaFhfNEg1aERXdWpZelJvbmlqZURVT25rLU90SFpLN2dYSFJzUUZOVHpMeU1fMU9KblA"
+},
+{
+"name": "Sortir à Paris",
+"chars": 257,
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHpXNG5fMjVHR1JNRFpvMzVibU5mZzIyZG5LZDNDMDR1dFYwMVhacFh3a3ZNT2F2STd"
+},
+{
+"name": "Sortir à Paris",
+"chars": 241,
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlRyNFhLeTM2Y0tWczZCSmotdmxQaFZ5OWRyU0s5TmN0U3BIbUQtQXNOR1B3M3Nid1V"
+},
+{
+"name": "Sortir à Paris",
+"chars": 199,
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY3NUSEVIdllwT0VZUWgwUlpldzZrWHgxM0ZsY3JBVmNuVmhMNzJqeFBmaUoxNkZzb1V"
+},
+{
+"name": "Sortir à Paris",
+"chars": 195,
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUXk5Q0I5Nk9XS3ljZE9qQmFvTFozclV1TElHaUpTZmdGMFkzbklNTkpzLWVRVWRGWTM"
+},
+{
+"name": "Sortir à Paris",
+"chars": 289,
+"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPN2NnTi1Da3p0NHd2dE9jTHFoc0dJYXRMclpVRXNXenNITlE1OEZLN3BhWTk2LVQ4OV9"
+},
+{
+"name": "Sortir à Paris",
+"chars": 229,
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaUVuSHNNMERWNHZleXJDZ2poREFRdzJBQy11UEpJN1hoVkZERzcxNjRKdjNkTWswUlk"
+},
+{
+"name": "Sortir à Paris",
+"chars": 305,
+"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbi16X2lFMGlQRjNYcXpyMDdIUTJ0TFB2N3d3MlI0d0kxSGVYZHo0bWZtUFgzdWlMNWJ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 269,
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOVNBeUJEMURBVHZpY2piakx3WTZzOVpnc1Fic1lCQmJhMUYyeVlWOWFuVFd4azNsOFV"
+},
+{
+"name": "Sortir à Paris",
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTHJhMXd4YkZBOE5FZ3JSZ1ZJZ2p3eU04V08tSHYyR01aTHE1YkJlTk1MSXh1dGtDTjd"
+},
+{
+"name": "Sortir à Paris",
+"chars": 165,
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUE5zQ2ExME84X2g2YXVyX21nc3FxZlRuckdQbHNIZTJ6XzR2VWV0MUpUalFoSlVrRGJ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 233,
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2x1ZzN1NjllaGNGQVdaamxZa1MwanNFUHVrWHdGUmhNU3VQY21YQmFqV3ZhMkpwUnN"
+},
+{
+"name": "Sortir à Paris",
+"chars": 211,
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSnptS3hfak84dm52WUpJd3FwTkpOZGVjUlVHRnlJaFdvYzNOcDNRNFZ2dEdOa18xejR"
+},
+{
+"name": "Sortir à Paris",
+"chars": 281,
+"link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOb1Z0M09EZmF6dGRqN0FSTGhyc21jRktId0RhLXkwMGE5aDlIbmk1djA0ZFRXWWVIMFl"
+},
+{
+"name": "Sortir à Paris",
+"chars": 309,
+"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYnRWaWtlakdMNjE1Uzl5OVJ2QjhYdmEzLVVreEdWakpGRU5tcUZUelVtdmE3SHduSmV"
+},
+{
+"name": "Sortir à Paris",
+"chars": 213,
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ0k0Y1ZBdS1NaEN5eTZZZWs1YS1EbEwyZTF6YWNwNHo5WTBqMGpJWEFpMUxQQUVaaHJ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkRObHJWOGx2Y0NUSEVSWHRqZUVMNEVJMmZROEdoQm1fWWVfR2ZtZWI0aE1USkdmX0R"
+},
+{
+"name": "Sortir à Paris",
+"chars": 267,
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeHJOSTc3SUZ0dW9RckZLdEFMclRlZllXWGh1bTVfQ1ZBVWswWXFuVDc3OC1rTzF4V2t"
+},
+{
+"name": "Ventspils",
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPajBjckNpQllLbGtWZW5wU2YxeVNxZzhJYkp2OE5kYVVqWThTM016OHcwUENRWG1sTFl"
+},
+{
+"name": "Kodols",
+"chars": 189,
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWFUbzk1bVRjSUhLNHRQUi1VczI5T1k4SGFpaWhPZllNcW1TSzJhTFpZdXA1d3ZROFI"
+},
+{
+"name": "m.travelnews.lv",
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSTNrOUNYNWJoQWFKWnpVVmlBeWtmdmVxWk9yS09MZUVEXzVXeVI3WU9CN0xiTU4zeWN"
+},
+{
+"name": "Ventspils",
+"chars": 225,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbktsdktUdG5KM0huUlRiUGpOd29TVlQ2azRrb3NFblZWb09oTC1QcDE4RmwxZ0tlbDF"
+},
+{
+"name": "Sortir à Paris",
+"chars": 239,
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHZiU1B4UWZxX1MtZEV0UXYxbFlZeFE4ZEZ6Z0xjMnNrM0dPUUNpZ2NzeW0tMjgySU5"
+},
+{
+"name": "Sortir à Paris",
+"chars": 251,
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOTlyM0gwVGxHeXVQZ2dkZ05ad2E5dU52LTMwdThQS0owVEhxbnJPTWV2ZkZwbnRpRXY"
+},
+{
+"name": "Sortir à Paris",
+"chars": 233,
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQS09qREl6cF9HMDNmSE9iRFRNOEZDUHdJLXRKSzV3ZGk4dVI4cExQM2xBMnRtUzEwVnB"
 },
 {
 "name": "Sortir à Paris",
 "chars": 261,
-"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMmgzOWM1SVlHV2hieHF2bnVlRVNCaHRtOTd5STBGSThiRTVaRzhBOXdRanhYa1Z2Vnh"
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTXRuTGhaUDBVYjJDY3J1VnVGeERFWEFfQlBsSS15MF9Ibm1rRWFsYTNzNXJOWVVBMnJ"
 },
 {
-"name": "BauskasDzive.lv",
-"chars": 215,
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnpEanBvUXpza0szS3R4VW9WLXo2cS1lX2ZONW82Mk1oUGxBUm9CZG15NEU2S2xxd1R"
+"name": "Sortir à Paris",
+"chars": 203,
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFlXamhYLWxwb09mOVRILWowcE5UdWcyckJSMFVpR29DVWFhQ1V6TDd4R0hnUkhRcjV"
+},
+{
+"name": "Sortir à Paris",
+"chars": 207,
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNnV4VDZNWThpWlVJU0ZxVVdiNEZFYnQtM0pHT2FwWWV2UTNFcUVrVl9xclpxOEJ0YWI"
+},
+{
+"name": "Sortir à Paris",
+"chars": 293,
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUdybDVpLVdyVmRSNDVESDk5R283RzdfcWFLSmxiSkN5bUhFUFNPVk85dTNId2Y2d3J"
+},
+{
+"name": "Daugavpils.lv",
+"chars": 121,
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GVTV6MnlBbGRHZFI2R0oxWEJFNGNtT3VvZjg0YWVkUUZQRFBHMHhyOHNtSFgwMEZONk5"
+},
+{
+"name": "Jūrmalas valstspilsētas pašvaldība",
+"chars": 223,
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFAzU2tJcFloRkkyNUw3NWVhNU5ReWFPNVEySHNWc1pmbUVBWVkzbENESklBdm1EcV9"
+},
+{
+"name": "Ventspils",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGtzQlg1Qm1PM2ZRWllmVXA2NmN0TU93OVBSR3F1elZqcEpvQWhsSktMRm5rZDNjb2l"
+},
+{
+"name": "LA.LV",
+"chars": 199,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUdOSE5Wc0liSGxFeDhBREtHNEUyaW5SY0Nfa0JDSWhhVzlhVldBX0pUX3U3NkVGQnh"
+},
+{
+"name": "Lasi.lv",
+"chars": 179,
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnFGOWJOLWtCWDBPWmxtWUFGeUVuQlgwZ3ZEQUNSbzJibklaNjFicjExem91RVJGVmc"
+},
+{
+"name": "Ventas Balss",
+"chars": 177,
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BbDlJb1RVSDhlMnNCV0VObFFnMDVfOTZMS0h6SUkwNFhWT1VCQmtlazZyQ25abTFPRFZ"
+},
+{
+"name": "ZiemelLatvija.lv",
+"chars": 171,
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnZDZnAyTDduUzhHSVlvVjNRbXE4S0ZEYUtFaTZtNGNoaVQ2QjBSTkVpTVJtaXhDMUh"
+},
+{
+"name": "tv3.lv",
+"chars": 189,
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX2ZrSUJFbXFjNHBUNk5EVTBUVHQ4cW1IdXFIbGVEaVU3VGZiSHQtMGxHbnU1Smh1TUt"
+},
+{
+"name": "Jauns.lv",
+"chars": 193,
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFFyczJKWmdYQloweGZxTFpNbGdxTkhTQThobE50eWpOQl9kQXpUci1TZFpIbDBpbWJ"
+},
+{
+"name": "LV portāls",
+"chars": 173,
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDBpa251aGxjUmVTT3d4YmhXaXhWUFdVMEVaUTJ4VEp4OHY4RU9mak1LNDh5R2NKLUt"
+},
+{
+"name": "NRA",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONC1SZUx6dndlVjg1emNEUUIxeXAzNnRYUjAyOXNVLTZuY0E4T1VsWEF4N3h0TGltYjF"
+},
+{
+"name": "Sejas.lv",
+"chars": 247,
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONktUcGxkZG9xay1yZVQxVGtaSVdzdVZPREpmSjNHN3JLUThQUVBkR0RGVWxIb3ZyZEx"
+},
+{
+"name": "ReKurZeme.lv",
+"chars": 267,
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQmhBQlFvUFltUEZMUkkyczRZaG1PM1hhczNKSFVlWkF1MWdVMTZyWW45dS00eVlwVUJ"
+},
+{
+"name": "Kodols",
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1RvS0ZQSlVHaDFKMXZERlJ1a2pCU0tRSDVhVnJnXzhoSVdjclNIeVlaZTk1eVlPcGN"
+},
+{
+"name": "Latviesi.com",
+"chars": 291,
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWE1VeHlONEdESU9oOVJ1dU1TaGYwdEJuSFhfVmcyNzVtUXN0S0hmVG5iRnZUZl9ST0h"
+},
+{
+"name": "Sortir à Paris",
+"chars": 245,
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlBQdVBQb2swekZObXV5eFBZdXpZV2RhSVBncmdSM2I5QW5aaGYyT2MtTmxfSHU4cEZ"
 },
 {
 "name": "Lasi.lv",
 "chars": 65,
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0dtWmh2alE4dzItM2dSVlJuTEd2UlZ1bDJKdjlXbGlzMndOaGtrcEpnTTh2SU8tNkR"
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmxTVEVnc05WMWd2Y3pHa2thdXEwYTRCS0pQT2EyanpGY3E5MFRDWF9ZS3lhT1BldU9"
+},
+{
+"name": "ZiemelLatvija.lv",
+"chars": 185,
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzJaRVBOYmw5V1p2SzI0MFJjVEVEUHFTRHhoNFlydGFfYU9Xb3ZGLUZNZWdDbkgyTkF"
+},
+{
+"name": "Jauns.lv",
+"chars": 241,
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeXZOdHc3cmJ6YklMdmo4MXY4d1RUMVFsd09aZ1JIbzVmbHZwaXNuM2dCTDdLdDFfWll"
+},
+{
+"name": "Lasi.lv",
+"chars": 145,
+"link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ2xzNm8wYjFYR2Q1cUdlYi1QNUQ4eHh4OGZsZkJFQTBVVk5YZ1FsVldxSVItdXNqTHM"
+},
+{
+"name": "irLiepāja",
+"chars": 189,
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmhYVkZ6XzNoV18tV2pubmk4RDY4RDVFT0tqV1JQRlE3dC0yTnZRQmtqWDhuanh2WWs"
+},
+{
+"name": "Santa.lv",
+"chars": 221,
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaloyVXFaakg2TWFEVC1tSFdPemFESXhkN0dtVVA2ZWQwb0F2ZU43U0kzYXBTbWIwTXJ"
+},
+{
+"name": "Kodols",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1pEV0ZwVmpYczdwSThPMmdXZ2dsejVPS3lIbU52S3FaNU4xdXFVT2NYZ0ZqdUFLcHo"
 },
 {
 "name": "Sortir à Paris",
-"chars": 199,
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbHV6UGtWdU16cUNWd2lZQ29qSXo3a2NudklmWXVtWVM1NTJHOXJ3ZzdLWWhfMDV0R2p"
+"chars": 227,
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVXZ6WE9FOHY5RzJnYUVOd3RMN05LR0NSUk9mcHRPNjZETk1SWlJQTnVHSW00NXRkUlp"
 },
 {
 "name": "Sortir à Paris",
-"chars": 257,
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVdiYzVOT1lsVEpSdDJJR3pMbmFvYW16WDNJcGVoUjNWdUVoNXBsQ1pWclozS21wemh"
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaUpRRU5SXzdqTjBGY0d5NFo2OWx1d1ZQRUZGNEdLWTAzLUdwTGh0bzlxSDBiN250Smd"
+},
+{
+"name": "Sortir à Paris",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRXhfX0hVY09abHhucUNMbVdSWm9WTU5MSW1YYVpPTHBWQkQ5ME82ZDZSNlhBTnNReXM"
+},
+{
+"name": "Sortir à Paris",
+"chars": 207,
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRUNQaG44bWt0aGpLRnRRdDlrT1dFbnVZelJ5MURWYXlLMlFwMVdSTUdfS1BINm9Jb0F"
 },
 {
 "name": "BauskasDzive.lv",
-"chars": 199,
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjE0bl9mZk1HSEtSRVNfRnF0ODJ0cV82ZXR0emVvbE9TYnVNRkVsR1ZwN0laUm81alB"
+"chars": 177,
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjJoQnJVdHZOV21adUE0bm5WOW4xOWxEMURkczZUS0ZFRlBLQTFVOXp0dUJwaUpCY1k"
 },
 {
-"name": "Aluksniesiem.lv",
-"chars": 185,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazk1M0lPRURjZXo4cV9kTC1qc3VjX09HX01RNlNGSnlRUllBMmlTcUtka29hSll6YjV"
-},
-{
-"name": "DELFI",
-"chars": 215,
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUFdfUnl4Y00tUlo3dU8xd1FmNlFmai0tSHVCMnpXb29uQlpfOWlVZThqVVNWTF9DRS1"
-},
-{
-"name": "LV portāls",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGV3RVFkTlVGSEVRQnh4dk9lbWtacmpXcHl5RGJlSkFGYW5xei05QkE0VzlOM1U1SzR"
-},
-{
-"name": "LA.LV",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2w5WGwwMXNsX0ZYSm5teWdIT3hRSVI1ckdXRDU4TWdIa2tMajV6ZWo4bVpNMlpwaDQ"
+"name": "Ventspils",
+"chars": 209,
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzBVVl9EM0FpY1J6Sm9KQUM3bkhGMXVPb0hjZmo2R3BwNFJNUjlJRktDVE9hUm1JTDZ"
 },
 {
 "name": "ReKurZeme.lv",
-"chars": 225,
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ040LUxZOUMycTZHcFFCZWR0aFo4aUVaYlBXMWFKTjNJQWdVN3ctbC1nLTVyVzcxUjB"
+"chars": 127,
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNE4zOHZoSUw5Ti13Q3pDRWNyYnJwNmk2cUh1V3B0TFVtRGZaaTFReFVmMnBhWlVnMWE"
 },
 {
-"name": "OgreNet",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVZGRmM2THdLVzJUQUhMLWJLU0doU2htckNJMXBvcnF0MVFobnNBQkRfOEJHX3dDZWV"
+"name": "BauskasDzive.lv",
+"chars": 327,
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTm51QV9hZi1HZnB3a3V4U05ncHY2TGt4dXVQWDJYS3pMOG51YUNxd2VSUU1KV2VXT0l"
+},
+{
+"name": "irLiepāja",
+"chars": 173,
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTW9WVFEwMFpSMkM3Y0ZQelZVOGQzV2VOcWhncWJJbk9QdndzTGpkSUxzMXFCcUpUQWp"
+},
+{
+"name": "ReKurZeme.lv",
+"chars": 109,
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZY1NRNkVkNnhBNkZtNzlleFQyVFd6TTVPUjI3cThDeE1nU2FaMUZtcHBoTU9rTmtYUXB"
+},
+{
+"name": "Jauns.lv",
+"chars": 163,
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjRfOVZnb19LbnpRX1d0OEpWUkF4czVENklkbVloa2NHZUhtenFkRURCXzFIZmZzS3Q"
+},
+{
+"name": "VisitVentspils",
+"chars": 205,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1VqRElSSXRVVjRKMEpBNFhHNUNwY2xILUVZaXZjcU53Y2Z5VjRhb1YtWWhUT2E3c2V"
 },
 {
 "name": "Sortir à Paris",
 "chars": 249,
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1NUb0lfMkZhYjJadW9iN2xrb0t4MGIybGZxU01tNDQxcWwzQ05wUHhMc2pQUVZlbDN"
+"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc1dxQjFrUW1xVG00aWZtYWJ4ZGtTelZNZjQxQ1BjZ3BCSGxEU18xc2dmMTJXMExwVWp"
 },
 {
-"name": "ZiemelLatvija.lv",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2pnRTJFNjY1VU1uRlZOUU05SGNZc2ZMVDVYTi1XMGFmMGlxTHJOQ3dQNkVDaU1wMHd"
+"name": "VisitVentspils",
+"chars": 111,
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYkUtNVY3bi1uRWVQM1pPTWVPdlNrdmpZTXNsdC13Qnp5amtuQ1ZGV21Za0xYUGt4T2t"
 },
 {
-"name": "Neatkarīgās Tukuma Ziņas",
-"chars": 173,
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3Nsb2ZDTGs0YjZLZG5KM19DalJJWFRlUEs3NjdDRmNHN2FUMVZTVzZEeHNuY1hqZWR"
-},
-{
-"name": "OgreNet",
-"chars": 107,
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VGVjVWZWZXNfcU1BZERfR3BEVWxLeWZfWkM2RE5uVWtHOW9nN0NpbnlxTHZuVWlaSEd"
-},
-{
-"name": "ZiemelLatvija.lv",
-"chars": 129,
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZXBJRVQwZGw4eDZlUmVLUXRONERiV09Qalh3RzdmTjN4S3BQVElGY1BLa0puNnZCb3o"
-},
-{
-"name": "Sortir à Paris",
-"chars": 189,
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa0U3VGNvNXpwLUJZc0hERjloMlYzS0tadnI2bTNDd1BkUnU5SHpaRk1NMndETUpaTzN"
-},
-{
-"name": "Sortir à Paris",
-"chars": 199,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc2NqZ3VkVnlYMzl1ckw2UzBlSFZxTVdULVcyZ3c2TUU4SVk0WXBmU1dFWE9QWm1xSzc"
-},
-{
-"name": "Sortir à Paris",
-"chars": 253,
-"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPczdqbFg5eG1xOWhYN25WVl9zaGM4OERXTGtISHNaX3RWSmpLQWxWYmpzUlkwUFkyeXh"
-},
-{
-"name": "Sortir à Paris",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObjJBNldDLThYSGVVb3JoeGlHc0hfUVJuSk5YcGNTMHRlWUtMVjM3WV9EOW9ZaDJuTWt"
-},
-{
-"name": "Sortir à Paris",
-"chars": 269,
-"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNT2xDc1U5OEF2NFlOQ2dPM3JEcnRLc2k5aVpFSy1fOFBEVDF1NU4ycHRYeVlHZWVYQ0J"
+"name": "irLiepāja",
+"chars": 167,
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXotczhwOHpnTVV0T3RJaUpjQXlsM1NKdTQxcEN0OWtUZXFFM0tfNjRVaFo2cTlOTUt"
 },
 {
 "name": "Sortir à Paris",
 "chars": 231,
-"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX3hJWUlZNGF5ZmJGUXJFOUJxRkdOZW90Ym90aTZfb2VBd1hjU3hBMWtNZ3hCQXlHeVB"
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcHdHTU04WkFRVUtfSHhGR3A2S1VqQzFUVFdCcl9SX3lYRW10aU9mM1I5SGZXeWQ0UUQ"
 },
 {
-"name": "Rīgas valstspilsētas pašvaldība",
-"chars": 195,
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGZvbkVhZkJWb1hyWTdWTFFMcWhwRVhLMG1MNGZmMVNXVktZcFVmWU5FRXNoeWZDeS1"
+"name": "irLiepāja",
+"chars": 221,
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnVEWWtBMHUxUUpHdUpONHFHZk83bmoxaTc4U0hOOTZ5a1UtdWFkMmdkSEFxVXdwQVR"
 },
 {
-"name": "Daugavpils.lv",
-"chars": 233,
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE0zT25pdjNMaU5ha2dndnQ0OEFXZ01YVzBBZ204eDBqejQ0clkwekJ0Y241TUdPcUJ"
+"name": "Sortir à Paris",
+"chars": 297,
+"link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQSXoySDlxTjJpRDYtWC1SOEVrVzh1NE9VVFdVYVdtYlNkdXNzaXpkazF2dTBWMEthM1Z"
+},
+{
+"name": "Sortir à Paris",
+"chars": 251,
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM2wzdkpyQVJZcjZXS0ZvOEhKSE9BM0R2RUR0ckIydXBUZFpvYXlWblBzdTZ0c09abHR"
+},
+{
+"name": "Kultūras ministrija",
+"chars": 179,
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmFHZFpMTnVvVHJsLWVlc0JuZEloSXBmbWdJY0VCUHczbm5OWTBtTG9ZaTBzdnlVVXh"
+},
+{
+"name": "Ogres novada pašvaldība",
+"chars": 245,
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHZkUzFJNVNqUG4yeHUweVBLX3Jtak5NU29ITnRrcVUyeTM3NnFsZHFORWVwVDQyVWh"
 },
 {
 "name": "LSM",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3ZqaklHWHJHdGNJOFVFYUFRWUdtbnU5WWVIMXdaODZfbmUtN1F4aXd5dzI0RVpuV3A"
+"chars": 235,
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYmpVR083MVFtSFdLazNscDVKNzRTQjVzTXc3T3k2SzVWTGM5MXlLMTBWbE5PMWdVWXR"
 },
 {
-"name": "DELFI",
-"chars": 133,
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3Q2RlExRjQ0RVRwN0NDODR0OVhhVGM1aEhMbFoyZ3Z1NXJXazIyN0RxVWVWX2JZWkR"
+"name": "liepajniekiem.lv",
+"chars": 245,
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON25MNFpGOVhjZll6bmlEODNYUmN1Q2h3Njd6cWUwTkdHVEF6U0E0YklVcGxsZVhrWUF"
 },
 {
-"name": "Diena",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkcwNDl4OXlLNzJLZTNDMi1GeDFXMjFCTzVVQmNscEpndXlZenVUWmt5Z0o2SFI1d05"
+"name": "tv3.lv",
+"chars": 185,
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlVxVU1ZQXMyOE5QZ2E1WnF0Ni0xSzVNYkhJR01vUlBpemJMRVZxMEluRWlreUhvRXN"
+},
+{
+"name": "Sortir à Paris",
+"chars": 255,
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSzhEU24wUzRWS1RjVnVMY0txS1h2a1lDSlV4VVRIYkQ5ZVBwTG1zX2ZSLU1KQS10N2x"
 },
 {
 "name": "Jauns.lv",
-"chars": 173,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb09GUXpSczNKQjUyZm1teC1Cd3JzZlpobjlibFZISzlzNjZtMVRoSVYwRWxrVXA5THZ"
+"chars": 265,
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSm5GS3hTS1N4bkRlTnZVQzkzMmZYUS00N2RrLXVVenFvd2p6cDJUZlFmSGRKNGIwZmh"
 },
 {
-"name": "Travelnews.lv",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXQVhvVXJJNlN2V2kwaUh0Sk1BemQyUXVkcmlnMi1HV0tqamV3SXBuR2dvNXZLZDlwMmh"
+"name": "Ogres novada pašvaldība",
+"chars": 187,
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZW4tQ1IxUFdxek5mYjdkaks1cnNIejBVelRobVFoMkdSQzk5MzJIb3RXQ1l1YzJwaWZ"
 },
 {
-"name": "LSM",
-"chars": 233,
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYV9SMVl4REdCdzdsWXU1Nm93eEtmX3N5RUpnVl9ISm9Ec0JXcVM4RWcwNTFpSjNONl9"
-},
-{
-"name": "Diena",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0RlaGQ5dzBTOTBFaEF5ZVdvQ2V2SURlTkRrak9jeno0TEhfdkw0SXRlSTR2LUNoYmw"
-},
-{
-"name": "DELFI",
-"chars": 177,
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0NkYTFrQTJGNUp6cXZoQ2Q1NmIyU0FTa09CNnFUbXVodkV3ZHFwTVRCV3NWWDU4aWt"
+"name": "Kultūras ministrija",
+"chars": 247,
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEItc1JfQ3JxZDRrY1A5dkJHbW9xenkyRzZoY2g4bll2YlFmWTdyS05nUS1iakxfMGt"
 },
 {
 "name": "LSM",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdFUwdFlkRThkRFdFRjRjYk85RV9LOEFOWlgwTGJwSGhhdzJ1OXprT0N4dFVscngzakR"
-},
-{
-"name": "LSM",
-"chars": 237,
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmJ1ZXBMZzNjeENKWVBJUWVLZ1ZCSndXUm9IRlF2ZzdiS01xYTgtX0oyZENTNHcwWk1"
-},
-{
-"name": "LSM",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWpzX1BweFNMSlI5MjZSRVBKR2dWUDVUYS1PeDdNZnZsU1dsamgydlhNRWpRZmFVNmh"
-},
-{
-"name": "LSM",
-"chars": 169,
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JiOG5MZlJlRnFYX2JSQU9teF9fdFZCaUdUVy0wclNGVkxkSG1WZWJwWlJXbWFWOFJ"
-},
-{
-"name": "LSM",
-"chars": 253,
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHFuOEg2TEUzcWtwZjU3UXkyZkVIYllZeFA0MlctZmhyWTRFcUJSOFFsR3JTT1JJQlp"
-},
-{
-"name": "LSM",
-"chars": 161,
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2ExcGh2Z0J1SXlHVG5hSmo1clBoQjhfX2d5OWN5S3hveHFuMWFHb3lBVjNFUWVMN0J"
+"chars": 239,
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb0lTSTJjVzdFSUx6UG9XbE9GaUFDVmF5Q3gwcFhXV0pHUm42SDhLSU05YlRHcHJod1N"
 },
 {
 "name": "Sortir à Paris",
+"chars": 191,
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHZ3M3R4d3llaWthNmgyMWRVY24zX3V5bU1YRmxTaklkaGdPTGs2dXdJT0tYN3pxUE9"
+},
+{
+"name": "LSM",
 "chars": 225,
-"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPc0RnXzBpcGRZRmROSDBYUXFpNXIzZ0RRR1dnTGJWaUZqc0gya3JtUUt6M0JGOGxHQ2F"
-},
-{
-"name": "LSM",
-"chars": 193,
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa01NM0JlUWJpWGpMQzFNWHluUk9OY3NHZkljUkhwVDJMbHV6UTViX1U3eDlaOWlKUVF"
-},
-{
-"name": "LSM",
-"chars": 221,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnM2eUYzVHJKdmM4dWcyenRUVjZGVXo1OF9qZ2hxcDZsQko5WndvblI4QTROWFVibUt"
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMDRDZGYzcVhOeW9oVVpCaVA5ZkpYM1hGYXF1azNQYkQxLU91bkNZSl9xOWJSbXVYM09"
 },
 {
 "name": "Sortir à Paris",
-"chars": 215,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRzlOcVVuXzNlQXV0WEZmU2ZOc3lpeDJETEkxZ2RDV2NqME9HYnFFZnUyYmRlYzJyWFl"
-},
-{
-"name": "LSM",
-"chars": 181,
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1BKOEhZTGVoQnphc0dCVmZrdnhLb0p2dGs1cjBvSnJiTmJ5ZjY1bkM1N2cwUEZFVlh"
-},
-{
-"name": "DELFI",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdVE2Mks5aU5qREhmUE1tZ3E5d1UtdktOa0R6UjJMbVhjT1I1d2x0VlV4Q1lPUkQ5aFR"
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVllVWTlvdEJvRllmT3BzLWdROEg4b2lZV2tocjJGNmZMalBvVlJKUG1ZcFRQVVFQQlZ"
 },
 {
 "name": "Sortir à Paris",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRlRubnp2anVaY3RoemxobnUwb2NnOUdfX1lOSnRFZ1hnemp2ZXRSdjdJWW5KVFVyOVp"
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSERCZjJtODdxM0prcjZMdlVQQW5UMEo0Z0lWcllDQ3ZVVmdMV0tQcTlsSEMxOFpUV0l"
+},
+{
+"name": "LSM",
+"chars": 137,
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OHZkUWlFc2k4cTdSVGpJbjRxdHN2bjVQLXN2TXRSbFU3MkdxdlU4ZlZZbEVtRFczeDJ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 245,
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcW5MQUlXV3F4S2R0X1BxNUVFSmtkTWZqWmhXazVaQWFxaWxxUW1rUDhMY2RmUjhudWh"
+},
+{
+"name": "Sortir à Paris",
+"chars": 229,
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtGWFhOcWFyREZyeUIwSlRZSE85UlNXUmRSZ0gweDd2Nm5fTmtDdWlXekFFQlRTbnQ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 179,
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUjFQamhGY2hCazhvRzNQZFZkV01ya1dLakI2em9QajBVUmE4Z3ZEalUxS2d6UjVmVEx"
+},
+{
+"name": "Sortir à Paris",
+"chars": 157,
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVV82a2MwUTNCTFgxeTEwSkdUQUFxX3YxaEVKYkRMMWV6bVRRTUZQYXdTMVpTdXJ2eHZ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 227,
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnlMN255SVpUOW5YbTNtUk52ZDVycmlSYTZISktMNHpWS3Nlci1rMnY5bS1aVFhqTlp"
 },
 {
 "name": "Sortir à Paris",
 "chars": 209,
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVlRxenkzU21lZmV3SjNiUDZjOXc5bWdDR0F4dEt6N3FqMGFyeXQyX3lpckFVZHU1Tll"
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRGVMRHZZNDhqWXVZWHB0cUFGc2p1YnhZSWVCT1RBVGlsa1Y3NDl6a0xsRTAzaWI5XzA"
 },
 {
-"name": "LSM",
-"chars": 147,
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbW1JTHltbWs1VmVLRnNCVGMtVURKUWhudl9Sa3BVT2lnWno5V28wczRiLUlabDA4S1d"
+"name": "Sortir à Paris",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1czdE1TODEzYjVjel82dGxjMmRidDBXWDFtb05LT1o0NjI3S0s3X3dlMUdLWTZUYmh"
 },
 {
 "name": "Sortir à Paris",
 "chars": 263,
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPaWJONk5nZ09mdEZpZHZQeVdrVUZWampxQm1ST2c1anlTQjNYZFBkRlRJbDVDbE1BWnh"
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU1F2ZHhSZl92U0xXY043TVc1M3V6UmN3SGR0VWtUSDdMd21peDUzZ3JvQ2Y0bmZ0eUN"
 },
 {
 "name": "Sortir à Paris",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWUhnNmRFOU12cEIzdlNiLUJOcU10SDBxT3BWT2JRYk5Gd2I1aXpPOTJuY3RlaG5hMnp"
-},
-{
-"name": "LSM",
-"chars": 179,
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUNnWVZnOVBfbENrVml6T2ZlRGRsZFNmS2ZabFBETjBOOGZhTjhVNzZ3aXFkRVhydTU"
-},
-{
-"name": "Sortir à Paris",
-"chars": 269,
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONWhld3Z6VXNTYTRkR2dEcTI2VThRWDFiR2lqTzd1VEdFNDFFcDZNUzJVU2VTM041Y3R"
-},
-{
-"name": "Sortir à Paris",
-"chars": 271,
-"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPSlN5S2FCbEQzYTd4RjliZFpqNG5jYU4zWWl4T0JtWXNXYnIxY3ZkUGZtVzlzdkQ4bUZ"
-},
-{
-"name": "Sortir à Paris",
-"chars": 343,
-"link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUWxmMFFzUTdVa2pZX2ZwaGt0SGpwYVlzNUxSWThfdXdNc1ZESHlzRWVuTXFtaFJFeDd"
-},
-{
-"name": "Sortir à Paris",
-"chars": 333,
-"link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPYWxPdXB3NjZuVXpvak1UclJPMDliOEZQcUtfcXI1UnhEc0FvdnAxcXY4RncxdkZ1a2Z"
-},
-{
-"name": "Sortir à Paris",
-"chars": 293,
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd1BNalh6SlBfSFo3TDctc002Tk9YaFJacnFSVWdsY282bzQ4VUZyVkY1NjAzak9iZm9"
-},
-{
-"name": "LSM",
-"chars": 119,
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WaFFaTGtyMTMtdkoxd25tN2NyS1M1eG5jVDhkN0dpQUxzeVk0ZG03SWlRNHdSeHB1VTl"
-},
-{
-"name": "ZiemelLatvija.lv",
-"chars": 119,
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3d2tLTWxqSVlucTFWNjFzdFd3UldrREptWHJpa1dldk1WbEMyVDhSYnk5Njctam5ZV0l"
-},
-{
-"name": "tv3.lv",
 "chars": 257,
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeXF0ajBNbmVsSTh2YnB2Tm1oSGZkbW4zVUZLQTJwRTlHMWZBMnNOQTdRS0VRT0cxZ3F"
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTdkRTJiT2s3UUZCMXNmSGtiZ05fTGVHamhBeHNmendUcGJta2h0ZnFBeWdDSWxWeWF"
 },
 {
-"name": "LA.LV",
-"chars": 293,
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1JjZzNBWV9ZTjdMYmk1dlJ5UzdHcjdaUmYtQXl1YmlqaWc2R2FOY1NyZWZNUG9jcjZ"
+"name": "Sortir à Paris",
+"chars": 233,
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaWNrd0FVdFFfYWp2UjkzTkduc3BiZkd0bm1IYlpEamM1TWlOZEp5dW80dnA0VVk0NDJ"
+},
+{
+"name": "Sortir à Paris",
+"chars": 239,
+"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVl9nVVJaeWZpZzVhbDhJbU9iSG1oNGZOcWNaY1phTm90VXBKblVtX1h5X193S1dKU3l"
+},
+{
+"name": "Jūrmalas valstspilsētas pašvaldība",
+"chars": 353,
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTlNrSkdPbWw3NThSSmk2UFF1VEtSZ25kS2pnd2dDemdvdl9GS1dsNTIxX3pYcGFaR3d"
+},
+{
+"name": "1188.lv",
+"chars": 215,
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUW9VaFNWbWV0aV94MzN3dXpva2FkMk5nUExSVGdYS1ZoWkdUSzZwaXRrY19pQTdySVh"
 },
 {
 "name": "Jauns.lv",
-"chars": 249,
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZi1ickFrLUlweVVNbWFLS0hGRTJEOHhQd3U0YzkyQl9abzFPb0VnRGlrWlFWalo3MDd"
+"chars": 169,
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVF9LZ01fdTMyZWNoV3VodU5TdGh5aV91S3lsVU9QSTRkYzBXdEdFNFVsNngxdmp3Z3F"
 },
 {
 "name": "Sortir à Paris",
 "chars": 199,
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG1VMDgyU1E2ZlBkYllsNXlFbHJqdndYOHRIWjRsSm9iRGRDLUxrQzRSemFMM2FpeG1"
-},
-{
-"name": "Jauns.lv",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDlXNXhFcWxJTGt3aVF5V0NtZU9ZYVBOV2I5TGIybU1Ka3lqd0s3TWNIakZjVGNFZTU"
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcW9JT1YzWmtUZ2dPLXM2dmxFcXdBdUtSOE9QYm9HRVFpVG5oY01mblJiRGxVOXdVbjV"
 },
 {
 "name": "LA.LV",
-"chars": 141,
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05UlZWcWdqUkphQVN3eWJta2J5akctclZCaXBuR1pNQVIwVkYxbnk2M1NKQ0hPWjZiYU9"
-},
-{
-"name": "tv3.lv",
-"chars": 231,
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0ZuMWEyZEFSVGV2MU9WVEpuUFNoLWo3OGl3eUpZd1loa2RLaXA4NFpYcjF4SHk3eTl"
-},
-{
-"name": "Sortir à Paris",
-"chars": 149,
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWRia0s2VjhtMjB4SlZINXE5UnUtZWdTNHVnYjhsMkZXa2dmNGQ3dk5LbUdqSkRvWDQ"
-},
-{
-"name": "Jauns.lv",
-"chars": 193,
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFJOb0hrdUlzT05ZUy1XWE83Wmx2NTZtSUhnMWVta1MzWG9GMlFwcndaWG56SE1pa2l"
-},
-{
-"name": "tv3.lv",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMldRXzRmaUhUaUU1akxHVzZOekVvTlVZOTFkZmRJTTZMaVA2b1FhREpxTHVtRTlWRWx"
-},
-{
-"name": "Наш Ванкувер",
-"chars": 177,
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXRNY3JXRXZEdGtPSkJVSVpJMHBRczdYVnVYUnlqeDJVdk56VmUyZS1OSDYwQ20xN1Z"
+"chars": 293,
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlVLOTdub0hiVHZuQkh1TmZxSU42dlZ3MnFLZXhJdW9YM29HQno2UXFkUHhOWVUtY3F"
 },
 {
 "name": "Otkrito.lv",
-"chars": 221,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTjNnNmlyNE1EdVBfNGRIUEZ6UTJZQjhwWG9WOFVyVUw0RjhMaHRJbDROTFl1QlhBT21"
+"chars": 275,
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdW90TmhVMWhjQi1ldkNLNlJyeFFMNWFsZkFzZG1ZaWJvNjZzMm50ZHgySDNzeUc3LW9"
 },
 {
-"name": "ФОНТАНКА.ру",
-"chars": 139,
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd211bnFvRy15QlhBWmJhR3hKcTIzdzlaOXZCdWQ4Smlmc0JwdHZLZG41QndYOWY0WHV"
+"name": "Mixnews",
+"chars": 211,
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3h4LVRvLVRFU3pFT3RQUmdEX3pkRXFaN0hXX1NrRkNtMFJCTlVqSW1hZ01fNkxySUc"
 },
 {
 "name": "LSM",
-"chars": 189,
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWEg4SlFwVDd6Q2FqU2h3eEFvQVdUc0N5S3ItSmFfWDlpeDRtVUVnMEhyckJvRlotQTQ"
+"chars": 215,
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNlBpNXFMMXlMZmMyd0dFY3lpMmp3Q1g4elg1bi1mX3RuanZaZktnenJIaUtueEVBazV"
 },
 {
 "name": "DELFI",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaklYeVg1MFBqT0hxNlV3UHJ1bDZZTkFpZk11SWFiSkxJT1pBd0w2WUFCbk1Pdmg3RFg"
+"chars": 133,
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVU4dndNMTVFd0Z2eDRxQnY5aEJncEtnWXVfYnNtNVdGQWp3RUt5UjJMWGpVWFZyVnc"
 },
 {
-"name": "rus tvnet",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzZGcEZJT0VFbWVoVW83aTUyX3JycENwWUtWZzVIUU0tZzhwMmVyeXZoLTBZQkZIb2h"
+"name": "Grani.lv",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxb1dvaEJLVjZ0elZncFZWNkpfOFVMUTBjMWJLak1scU0taXFicElNbDc2eGFabHJ1ZXJ"
 },
 {
-"name": "BB.LV",
-"chars": 185,
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVQzT3FCZFY2cUVaaUxVS1VPT2JlRWdNTTdJc2NrMmRheFNVRHJLeUFQcm51bk4zYlh"
+"name": "LSM",
+"chars": 191,
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR1BEZl9qb3ljSlppcXAwbE9idS1OV3Q3ODJZTkc3cmx4SUctNVM5VW9SOVFYbW5JUXF"
 },
 {
 "name": "Otkrito.lv",
+"chars": 195,
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaklrempHblNKWFdHblgtXzR1MWFnc2RpUDZLVWtzNy1zSTJIZC1HaTNWZDgxT0J2UW9"
+},
+{
+"name": "LSM",
+"chars": 229,
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcGw5aHAtbWpTRllXMGhXUFBial9UTUtpaElXdzZxTmhWXzhxWklENW9pZWZXOUJHOWg"
+},
+{
+"name": "Otkrito.lv",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjJ6elNYWjJMQmp2SnlqVS1tQUFONzVkOHIxX0R3R3M3bE1kMDk4emRCdmJWaUpMSDV"
+},
+{
+"name": "LSM",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnc5V1NRVmhFeURfUktSY3FXcGswR1ozbmZjSFQ1MnZueDBlRzBlVHA5MHFaQkJPdDB"
+},
+{
+"name": "Otkrito.lv",
+"chars": 239,
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS2QzaTNZMVhPTGphVUhFamE3WlJtcmpSLWdiM3FZZWJKVGtmRzNjWlhrazFKbVhRUDU"
+},
+{
+"name": "LSM",
 "chars": 227,
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3lxWjAyYVRqZ3ZlVktiOERNZ1Radno4d1V0NzBkVWtaU3phUWtRRFM0cDVZMjd1amZ"
+"link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQajdHd2ZNeUdMc3RDa1UweXl4VGZMX1d6QWlFMnVzbm1rUlB1ejlRSFJKSkFibkRnazB"
 },
 {
-"name": "ФОНТАНКА.ру",
-"chars": 181,
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00emp4UjY2M1ZYcF9vcG02UVVYQ0VBZ3VUUjNBOUZ5S0FDcld5dzFnUXFmemRrLVRYZmd"
+"name": "Otkrito.lv",
+"chars": 199,
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVJjZG9qel9lcmRMazd4RUJrZmNmeW5JYnZuNWdNNTNicHp3aEI3ZVlBZGJzWEFUWW5"
 },
 {
-"name": "DELFI",
-"chars": 233,
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYjAxVHZjbjJlTy1nMmdKLWMzdldTVmVPMHBMU3FodnRLT0ZIdEE0eE1DSWZYdnoxaUt"
+"name": "LSM",
+"chars": 201,
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkt6eFE3RlBmTXQtT3lhbXpJTEFyZXpBM1NSNnVKdDlrXzNrOTBIeVBNREMxNldnV3Q"
 },
 {
-"name": "rus tvnet",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekJKMS0zYS11OUd5T2EyeHN0bmZLTEhnODVkUE05YkxJY0ZvUVdhSDhCU25CeGZPN0h"
+"name": "LSM",
+"chars": 209,
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYzBFdU1tcXlmUi1RbWV4QVQ2QzFCX1M3MkRMZUNrb0V5WUN2a0RrVXFta2VheFYxdUZ"
+},
+{
+"name": "LSM",
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1g1WWZSeElmYXc4SC1SQk9LLUpMa2JzZ0VOR3VxUVpWMGxjclFhejFXaGlzTkZBQlV"
+},
+{
+"name": "LSM",
+"chars": 217,
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWm1JS0htcFNtX08yakFPWDMxNWVISHJvczN2LXZtb0tzd01tUDl2WGtYbVY5TWRJYjl"
 },
 {
 "name": "LSM",
 "chars": 187,
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcnljUDBkcDdCMnNYdmR4VFFiVzNIV3p6TUhJMlpGV1RWaHQtSExRbUxpTTZHY21uNHZ"
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnlwSDE1LWp2SW5jbnB5cE5rUGt3SUxzU0MzRGhiYURrbjNlcDVYQlNIaVd4MjU1Q3V"
 },
 {
-"name": "BB.LV",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNUVtdG0tREhQLXlSandXM0ZSQWQ1VjN5c01qUlRjcmZyVUhNMEpHb1ZOTTFrNWV3TVZ"
+"name": "Mixnews",
+"chars": 247,
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZGRabXp5WWoxdk1lTlNGLXlVN3c4enR5dXZuVjlqdUEyc2NyUHBZY1dpR3ZVYkluMXh"
 },
 {
-"name": "Otkrito.lv",
-"chars": 219,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXdxWWFrNkI4bHRIQkdmMFhPbmNCMmVES1lKRlNGb1U0SGlpUWNURDFQZnVjM0J6RVB"
-},
-{
-"name": "LSM",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkpuZFp6SVZvWVM3N3Jmc3FEaFN3OFZHcmdkVklOX0xiUk9jOS0xWUFpdHJGRzVKTTN"
-},
-{
-"name": "Otkrito.lv",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzIzWTJRVnZNUy1PM3UxRGNCRVQtN2V4X1FvQXpfaWNGQklwMndCWFRzMlpjMzFRSDh"
-},
-{
-"name": "LSM",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTHNJRUpMM2g4MTc3cXRZLWtQaHM4bzY4MFU2d2tBNkphN2xWN3NyTXc0Q2xCd01tNmF"
-},
-{
-"name": "Otkrito.lv",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS2JFVU82Qy1GR01RbmF0Y1I5SXBMX2JkTHR6X1Y1S1MxWldYRVBxc1NKS3ZLdnRGZU1"
-},
-{
-"name": "Otkrito.lv",
-"chars": 209,
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNVQ3QUtsZFNyZmd0Tmw0bWdkTDVybW5uRmRnMGhCRXVhX1ZLMURETmRCTFg5UDRoQ2R"
-},
-{
-"name": "Otkrito.lv",
+"name": "Press.lv",
 "chars": 241,
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ18tVHBtcHhtaG9uZlY0Znl1ZmhjdUZfLVp4bjVBa3gwaE5BbXFUdGRTcHB1XzRjbW5"
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZ4bEFzV2l4Mjd2cXNSYl9uLTF3ZXZmVXFFam5EbTA4aGlRR2I2T1N0emJvV2VCNHY"
 },
 {
-"name": "Otkrito.lv",
-"chars": 147,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQklVbE1FeF9xQmlmcE9lbGNrTElHRWx2bENlaGNpT3lzcWY2bmRBV015OEh4N2FycHl"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 145,
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wWGZwRUZ3Z1kzbk5pWVpqZWVuRWtTd2M5RHdMUnR1b0hCaThQSDBPVndOVUV1enZWUEl"
 },
 {
-"name": "Otkrito.lv",
-"chars": 245,
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVjNlZElITUloazBsU2lrRjBLdlRSSHdvMlpVblh2SmtfYk4zVHRPei1aWU8zdjZDZUZ"
+"name": "Куда сходить в Москве",
+"chars": 155,
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lR25QWmxzdC1RenNDWE52YmtoWnlqNlZzd0ZESGlGVUpOajQ2Nzdybm1DZC1uZVVkcC1"
 },
 {
-"name": "LSM",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTV2RldteW1PSnhtcF9aa3BlX1FHWHlIYTVHa3JaTF9JWHFOZHhzdGRxWUVfY0JvQ0Z"
+"name": "TimeOut Москва",
+"chars": 313,
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdkI2ZFpneE1yWjIzS3ZWUE0yUXBRd3F4VUU1X0paUFI3SlQyTmlGMzh2WUpGS2ZBZUh"
 },
 {
-"name": "Otkrito.lv",
-"chars": 233,
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd3FKZVJ1Q29RdS1oRFJRNlR6a3l6ZV9wb2FYRWxJUkVsdF8zQ21KVklhSEpNdDFFY09"
+"name": "Анапа Регион",
+"chars": 215,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVS1MUzB2Y2c5dFBXc05CM0swdjhSYmlubmo3ZnRGb2t2SkdaZlF6NmlwUVVtdWVlZVV"
 },
 {
-"name": "Otkrito.lv",
-"chars": 267,
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMEM4WWxPVjBrWUlwbkVEdEpFQzVMTHBKSWdSekYxakROemhvQVdVRm5zTEpFa2k1V3h"
-},
-{
-"name": "noi.md",
-"chars": 205,
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTQtSTRDTEplbkJON3pUMm1FaURQYVhvcnNHcnVSXzNTYmNROGV4bVEzUENzRjZzZzV"
-},
-{
-"name": "Otkrito.lv",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUk16OHhaOTZYakJ2aHZNUld6cjBjQlA4RkdrZkVZcTRZQ1RFdEgtcl9lbWtBZGZ2eHJ"
-},
-{
-"name": "Otkrito.lv",
-"chars": 149,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbTdkRGt5ZnM5TGRKdUNVLWh6N1hCTFhid1UyVWhFMmppOUs1WkRuemJCNF9KSVNoUEJ"
-},
-{
-"name": "Otkrito.lv",
-"chars": 193,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc25fZnBnaVQ0bThtU2pONEVwSkdmaFQwZy1ORzRlMjZLTVViTkdRWEw2SkUwS2x6MFl"
-},
-{
-"name": "Otkrito.lv",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVNOVy11aDZKSVBpcVZoa3lHeXdaemUzTmNQWGg0LW5hUlhIWFFtU0pQOThFcXJ6LWJ"
-},
-{
-"name": "Otkrito.lv",
+"name": "RZN.info",
 "chars": 217,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmtzbkFuQ2xqTXpzYU05aFNTMHhPbGlxOTJhZVJkWlZkV3Q2djRQRjg4SE03X0tnV1N"
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2pabDRNcklNclBtdTVFM21EenVtWmk1OTFRZnMycUNqQ2pmZXhidFRpYzZ1aFZzdl9"
 },
 {
-"name": "Otkrito.lv",
-"chars": 157,
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3FQaUh3UFNCOUkyRW9LZlhjS2dMUmlwMXdUWnRCWFFpbUtBeE45Q2dzLUR3bXA1bnN"
+"name": "Блокнот Анапа",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFpMTl9MRUtDVGctbVNuSFRkQThqR25IUmtIdW9SVHVUbTdOSVZwVEV0Vm5NSnU4aTU"
 },
 {
-"name": "volganet.net",
-"chars": 153,
-"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TcXBEdnhWRVpUeFdGMTEtR0ItSlp1c3NBdzRfWmQ0TmZwS0h6N0FHcTVIaVNvOGVVLXd"
+"name": "anapa-official",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFhJSXg3bGR4c3FzY2psZlNXVzR6aGVubk5Mc2VNbnZxbGNVNHZILUNqYVZyNGp0bDh"
 },
 {
-"name": "Газета Тула",
-"chars": 163,
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ydUNOWFVyNERycUV6Z2dqY0IxaTFMb3hiWHpXSWxBM1U3WlJkUFpqR0w3aXZjTEV4and"
-},
-{
-"name": "Ogirk.ru",
-"chars": 147,
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOG1ibkRhUXVVR2ZuYWd6NDdkZzB0TUs1bGhFdkFGaVFrcnQ1Vm5oSTJsRmx2R250VVh"
-},
-{
-"name": "Волгоградская Правда",
-"chars": 185,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUVVdzZBNDFGa0xXWXJQS0dNLUhVQXVoU2x5b05rXzByZWo2OXlDaVdaMi0wamFZUE4"
-},
-{
-"name": "mos.ru",
-"chars": 197,
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYMUdqVk90bjI2X3hJWU15QVg2NEo1Z3ZmUF9WNWYzaUZoMnctTldqY00zSWVzVlRIT0h"
+"name": "Официальный сайт Мэра Москвы",
+"chars": 275,
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92TmFOVUlYRG5NbEdkOUFUc0hvUXRVWXZiVEJlTm81bzNaMmFfaU40a3RGa2RqVXpKM0N"
 },
 {
 "name": "НИА Самара",
@@ -6552,424 +6409,441 @@
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbjIxOWExeDVES1lzUmxsd29lOFdmTDdJemNUYklPcUVqVzVka3RXZnVEcVF5NHBpSDd"
 },
 {
-"name": "LipetskMedia",
-"chars": 153,
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnFmaHBjWnNYZGp4cUZpSnBZTDlyblpGQzBmNjB3OHE3b2Vid0lpWU9aai0tTW05MTU"
+"name": "MAX",
+"chars": 101,
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZnpYNmhTVGl3UWdjN1o5RTB1Q1RZQ05vUjlFcjBoa1pnN2h1SV9iQzZMREVVZXJUV3R"
 },
 {
-"name": "VK",
-"chars": 69,
-"link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE9BVDFvNmNjSzJJODNieGY0RnVqZmRtM21FNEFDZ0loR2tXc0Zua2xFV245bFR0aWc?oc="
-},
-{
-"name": "Администрация города Сочи -",
-"chars": 243,
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZMnVOeXFpQU81c0FXU3pxbVhyZHFfTnkzVFc0dlNBNnlDVVZvZjNTYkwyT2pzNG1JT1N"
-},
-{
-"name": "ТРК «Братск",
-"chars": 271,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWpuNEVoYldqZGc4SUxhUklhX0JNRnZRSHdyYmE2Uml6ZTFQaFE5NmItdEU3Mno5QTM"
-},
-{
-"name": "Официальный портал города Оренбурга",
-"chars": 233,
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HUWpZNGdUN0dXdnZOd3VwS1BuSlVYR3MtYnlSVVVBS1BsUlptS0JXTzF0blJRVlotTTl"
-},
-{
-"name": "Гатчина 47",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVU9TRzltRWVnYWpjUVc4a3FFU1dPSk42cEpqeHBvWHBxS1NpQUZMUG95Z1ZiZ3dkeFZ"
-},
-{
-"name": "Камчатка-информ",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ySEEwYUR1dHFMcVNmR1JOMmNySHJjX3ltWFpfOUxsTkt0dktjUWtIS1YtYXh1aGxzbDh"
-},
-{
-"name": "Твой Братск",
-"chars": 213,
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDlPOVJsZ3JGdHM4TjBfek4zSzBKcHpZdWQySzhKRUNGSDJLelpnV1VObzEyZmVpd0V"
-},
-{
-"name": "газеты «Выбор",
-"chars": 177,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWG1QbUhRMWxWcmVSR2FOdHVXc3JDMEtBZmgyYV9TWjlJdlFiV3BiZWxPeDM3Rk16ZW4"
-},
-{
-"name": "mos.ru",
-"chars": 241,
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2MVk0d3AyakZjeEdMcFhmSThXZC1wR2tzMWlial9STExZQ1daWndYekNwYnpDYWdoX2V"
-},
-{
-"name": "Волгоградская Правда",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3hYVGNSMmxfbnI0UjVVZTN0dVhITGxmSVF4eVBjUGtLVkVMTmNVSXhzOHBpakVzMmN"
-},
-{
-"name": "Официальный портал города Оренбурга",
-"chars": 237,
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IR2tIYlpXNnJWNHBiT2EtYzNKanRsRWxvaWFYS0lkWmxvMjkzNDNPcVdMRkg3VWpveVV"
-},
-{
-"name": "mos.ru",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nWThzRThDMmNxTlZxYjU0YTZ0ajRxcHlsenQ3aktsUjFabEI5TUVZMVh6SGQ0VU5uRm8"
-},
-{
-"name": "Волгоградская Правда",
-"chars": 183,
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1h3NmVTWlRCajAxa0ZVSmNWVmh0clB3cUp2WjM4ZE1MVV9rSENRRGZxb3hYb2MtRXZ"
-},
-{
-"name": "Pchela.News",
-"chars": 221,
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1WDlCOFdLWEE4d01rVTNrNXNKVkd6RldmWUt4dFlCMElsSzFsWnJaNkotc29CNldfOHB"
-},
-{
-"name": "Газета Тула",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IaUhOaWx5R2VPTUkxdENLSHN2aVM0LWFpdENCaENhdk5GZnlSemctdHRpTFUwUkExcjl"
-},
-{
-"name": "PenzaNews",
-"chars": 161,
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYRFpvWmFSa096QzYzUEZTNnppRWdXRU0tR3RMUFJZdnZFbl9iVkloYmh1SXdqcWNvQ3p"
-},
-{
-"name": "Новости города Шахты",
-"chars": 219,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTl3Z0wxQVl3eVlRZmJYTTViVExwU2dKVFpBOENiU1J2RktzLXRVV3EzeUd1VVhzb2c"
-},
-{
-"name": "Pchela.News",
-"chars": 237,
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFWTU1T3lhYUd3akVxb01BNFNMbkQ5LS15QWhBNkNkSkNLNkdlUHlXa1lKTnRTUjFOeWJ"
-},
-{
-"name": "TimeOut Москва",
-"chars": 333,
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWhjbGpoRmg0RmZKanpYWUN3Rl9WZFY2V3JPNWM3UWlxbllaeENaNWItNlE0aXVwV2g"
-},
-{
-"name": "ИА Хакасия",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVZEUXRkaGdlczZ6c0dGTWQ2bXpnX3c4dGJQdlRKdG84WlEtSTh6QWlBcHhTbE1SZTZ"
-},
-{
-"name": "Газета Тула",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wTGo5OGZ0OHdLU0RLWDQxQ3VTWXRwWVRCQWJ6NlYzN2M5aEFwdnhwWmthY0gxRDFWX3R"
-},
-{
-"name": "Волгоградская Правда",
-"chars": 211,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1Vma1hTNTA0ell3TEdpcThKaldPZWFTVFNEbkpkWm1BUUtSS0k5V2NMTjFHMUNUdk1"
-},
-{
-"name": "Волжская правда",
-"chars": 191,
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzFxUUhtajdGQzU1bVk4a2Fqd3V4UERGX3pXQXRiSjhDOFVOdXcwamZ4VFU1YUwzM2J"
-},
-{
-"name": "KUDA-SPB",
-"chars": 177,
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjJUOWdGWnRHeVQtVnJsdldIdEFRQVZSYkNFZUZXQXR6NWplaml1NDdndU95N1V2V1U"
-},
-{
-"name": "Культура Петербурга",
-"chars": 229,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUThyMWw3V09YU05PX181cktsTy1tZ3hXYTZnenV6dUd4UnA0azc1ZFVTbVdDNkMyZ1h"
-},
-{
-"name": "OSD.RU",
-"chars": 145,
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZLVF1WS1Lc01tNW5ZempRSEo5aVdkbm9nQkJlZHU3V1lHMTZwSEN3THh2WE9UUWNhT2F"
-},
-{
-"name": "Министерство иностранных дел Российской ",
-"chars": 341,
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0NKRm1wUnQ4Qm9aM2l5RDRNdGdfT25ud1pfQjlrSnlpTGJlczBWanNWSTZoa1NYVER"
-},
-{
-"name": "Звездный Бульвар",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm5kRlVxMEpjZG9qTWNlYmFMUG1IV042R1EzekMyLTJVZmktSWxHcWQ5VEpzV2k4T1p"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 163,
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GR2FYazNDU0ViMzZTY21PZzRvYW95a0FET2RtRmNPdks2dWNFSTFZeVQ4cjhaZG14TTB"
 },
 {
 "name": "Куда сходить в Москве",
-"chars": 125,
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvTEpzZktwUFFxeWhaYWJROU5DRmkxRFJ3NnlBYVJpSnhWWDk3TXBjZ3BUR1FuYjhvMmJ"
-},
-{
-"name": "mos.ru",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QS3NTOTNVSnBKcnM2RGVYR2JzZjQ3U3ZWS1RwUV91ekhVbWJBMW5GTEhxU3gxNHN6N2x"
-},
-{
-"name": "Музей-заповедник «Казанский Кремль",
-"chars": 267,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVpBajNxSDljLU1JMkszWGtocmJYVTdjdGNIMVhKYlpIVkNsc3RwS1hPZ3JiN3dUR1V"
-},
-{
-"name": "Ykt.Ru",
-"chars": 167,
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0l3SUczSHp2ZHJCMU9saEc2RzQzaklEeVBRSWR3NVI3ZDhzbGpkelAwT1ozaGJGSC1"
-},
-{
-"name": "Областная газета | Свердловская область",
-"chars": 263,
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEQklFQkZQcUFRbUFxLW1reFBRSkw3U1N0ejFQQURfWVQ3VjNyRl9FankzaTF2bUttNHl"
-},
-{
-"name": "Степные вести",
-"chars": 179,
-"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmU01ZX3pkSExDdEg1d20zZGRYNElRQW0wTjlsWGlGMkp1N2RGU25JczV6cEhVUXIyWlN"
-},
-{
-"name": "KUDA-SPB",
-"chars": 177,
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGEwRjJGQU40Q1p0SGJrcTJkaGFLUmtUMnhsODBGMXZmcHNlQnBGRTkzaG1yWURiWmF"
-},
-{
-"name": "Куда сходить в Москве",
-"chars": 171,
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtU2VoNURwWVhoRGlkMUZjdW1makx3VTk5TjJteWw5THk5MkhsWmZLc0NPbnFQdjhnLXZ"
-},
-{
-"name": "KUDA-SPB",
-"chars": 113,
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4SlpPMlhyMVptNlJOZ0xjSHVJeXM4eVNEd1lJTHI5eF84dDdxUmVkVVZZS3Iyem8wR2d"
-},
-{
-"name": "Куда сходить в Москве",
-"chars": 199,
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3lBQmw5bUNISmlOQ09UTWt4LUFJWFIyWGpKbHdJVnJiRmdWUHJSbDFZblFWQTdrdFl"
-},
-{
-"name": "KUDA-SPB",
-"chars": 209,
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3IzVTFWOHBVRGVWMHZ6bG1JbUJjaEZhbUE0Yl9SUFhSZUZsdVhob1lmZFF4cHBwcXl"
-},
-{
-"name": "Куда сходить в Москве",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTJnRS10UHJyOU45clRQQ0dVQ20xZnZ5akVtWW1VZkFUY2lJcjdCYkZPYWZscFozVzl"
-},
-{
-"name": "KUDA-SPB",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCOHpFaFN4aUhGZWx3TTJGZFlzZ1dNMUdmQmNaNGdTT1VtZXhrbDJERmRtbTNTR2NCTHd"
-},
-{
-"name": "Куда сходить в Москве",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tYlhrYzhSdTdZMmUzXzlwWVZueUxJOFAxanFOY0hqSDUtNW8zMTItSHNoR0FHMWdKeEV"
-},
-{
-"name": "Культура Петербурга",
-"chars": 231,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFlTQ09DNWVKXy10cHhVS0w0YldTdzhNY3Q0cG16M0g1Uzlocl9PcVBBeG5IWWpYNG5"
-},
-{
-"name": "KUDA-SPB",
 "chars": 175,
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUVrc0t5MnhBR2ktZjhjQVpCYVFSNXhZd3lwWWtVZkxtWExVUGwxTk42MFUzc3pFdlc"
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkVpZUtnQndKZkFvQkFIOVFBcWtjbTlNbElqVkpHc05KZkF5Rno1WXdRbmI3c3RFUWt"
 },
 {
-"name": "KUDA-SPB",
-"chars": 141,
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wcWJzUi1MX3R3SGhJZEw5Q2ZBdjJZbGNqR3NhYWVsUW9HdG5iZUNzaXJuQlYyaTBsSWd"
+"name": "Анапа Регион",
+"chars": 249,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG9aYUU3aGZ4TmpzWHJad2YzdHNnQzJQVFZrUzllUk5wUW9lOHhfLTBpbmctUjVlekM"
 },
 {
-"name": "KUDA-SPB",
-"chars": 107,
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOWhXZjNyOVozakhYSXZNQk4yZ2JjUC1rV29mS0k5TXdIRnlvOFpHR2Q1QWRLdHNOMVR"
+"name": "Официальный сайт Мэра Москвы",
+"chars": 231,
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PODB1ZGJuOWh1NUI4Q1VuaXhlbXVlTTkyUEZkZ3N0Qm1VSTU3LV9rYmVZQXB6YXZVWWh"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 187,
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53WURBcHFRcFdvTFM5TlQwYTB2YXloR29vY0Izb1FBLVRpUVRUMHM0SG9pMlF4a1dxb1h"
+},
+{
+"name": "Анапа Регион",
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVG9RSjN0emVWTTBFamtnak5wdm1qYUhLcDlnU1MzZmk5bW1JMzl2ckI0bWJOTUdUdzI"
 },
 {
 "name": "Куда сходить в Москве",
-"chars": 197,
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGtUc09DNEFMSGhvLVc5YjlGRFpNRTFweWlBaU9UaUF6bWlqVzVCVGJGa2FLUzdCMEx"
+"chars": 141,
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rMVBMbmsyLXpib19nczNCMU5nendvay1aNFZZak9DMnlZWklGd1F4aEJTeFZXdlNwM25"
 },
 {
-"name": "Газета «Новгород",
-"chars": 231,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1Z2aENtUnZYOHJnSFZPRUdUcnZxVU5RdVRHVmlrdnZIUUpJTFhhZ3ZzY3habUxtbXV"
+"name": "Анапа Регион",
+"chars": 213,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGJ4eVZGTkhnWjhpYlk0N19RRms3bVdYcVhjdVVMRDBlb21XMFZZVHJMM0tXZk5pZnp"
 },
 {
-"name": "KUDA-SPB",
-"chars": 161,
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXREa2tXVzhPWTVibkJKV0s1cExDblhaYzhObVl1Zk5ZMzJPbWw1d2lUMVZJYUFvQXR"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 163,
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GOU93NFoxSENxWS1DRWEwOWpwSUxISzV6eXZiQjIyaFR6MFlFT0RrRTRXajEteTZRYUs"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 141,
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91eFJudlJTSDNndXFHWDRUSGpHdkFnME11eWNaVVgtcVRUczROeXBIdHoyNElZUXk4UHA"
+},
+{
+"name": "Кубань 24",
+"chars": 147,
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ob0xja0xhTG9WVDFKZHZrZldZd0prcDdPTFIyRl9JNUJIc3hpakZtOVYwbFRQZjBCX0l"
+},
+{
+"name": "Коммуна",
+"chars": 277,
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHE1cVpFdUJXaldmc0lsZjJJbDVEa3c3aU84dFBQTFBDYlViUWZlQVhzRnBsTjNvdkU"
 },
 {
 "name": "Куда сходить в Москве",
 "chars": 169,
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52Z1FCZDJydW4xMnVIZ2FRTWJGNTRIdXBYZTI0c1RBaWZWZjVWM3ppNUZGWHpmWDA5MGJ"
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BSm9lbi12cnctR1RYSk11T2FqTG1ud2dmWFVVbzA2YlBvUWozUzc1VVczdF9BcnN3dk5"
 },
 {
-"name": "Культура Петербурга",
-"chars": 255,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0NpMFBPUDFoR0RZdVZzVVN6dEUyV0MxQUhGR0hFaWFWWkZyVXdyQll4T0VUN1lZVlF"
+"name": "ФОНД РУССКИЙ МИР",
+"chars": 131,
+"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TRHlQYm5QYU9tcXdoUWlQMEpTcExOQmhZUWFCeFlYRGE5cGhIVllEQnpOVHNOZ092U2p"
 },
 {
-"name": "Enter",
+"name": "MAX",
+"chars": 97,
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ja0JscmRFYWFaTEp2U0E1eU5xS3ZsVzNnR1pwcXRXSk1uUHMyd0ZKamJuaGdLWURzUTF"
+},
+{
+"name": "MAX",
+"chars": 63,
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FWkZVempNMVVlU1FFcDlma2dxX2NzZVkwbS1DMnQ0a0h3ZXFJbVhYZFFKR1J3NGNyenN"
+},
+{
+"name": "Анапа Регион",
+"chars": 189,
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEYxc2s4bWo4N2RLRTZOSTBZajk0SlJvekxzSE5vbjZDMEVKcWVrbEJDMEpMSF9kM0h"
+},
+{
+"name": "Дон24",
+"chars": 195,
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1lpdkZJaXNDQ3pmM3J4Y0Y2Mlg5aGw5QTFrd0ZZMHRjOUVtWEx0cmF4YVFVZ291UEV"
+},
+{
+"name": "Кубань 24",
 "chars": 181,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWxuclVPbmxnaUVIeHpqWGRzSVJ0d1MzUWgwdUpxTlZ6ZFA0NDVUcTBESzR1Qm1NNlY"
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS1g5dW1ERTlMMElJOWVjOVF5aEQ3a2psTjZfY0lrLWRqbFlXQkdWN3JQU0lnOVVKUk9"
 },
 {
-"name": "Uglich-online",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEdLRmJyeWtRZTVlQUw0YUVlUnpoMWZaVGt0ZEVlY0NHOXZyX0RDYTJ3VDRJVWJWTER"
+"name": "НИА-Байкал",
+"chars": 159,
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzSW9aSEd6WkpMNmZDS3VCN2FaLW0wN1BNT1p0VWJjcUJLNVFBay14SGxsX0c1ZWVpWG5"
 },
 {
-"name": "TVCenter.ru",
+"name": "Куда сходить в Москве",
+"chars": 151,
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmbFVkMlFSRVVKTTJLWGxLdkRzakphWV9Wd2F5WnR5UjI1TW9JNGRIdXhTRHNybjFGNk1"
+},
+{
+"name": "mos.ru",
+"chars": 221,
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WRllQNjkzeGVFZHZRX2syUE5VOW9tTEZfWGpCSzJTRW5Kd0ZQdlpDS2FTM2tkQUNCNEZ"
+},
+{
+"name": "Клопс - новости Калининград",
+"chars": 291,
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcG9FbnE5dm51RDVZMlZVdW52dF9LN2JreHFOX3RZVmh6Q2s3VU92TkNXQ0wzdkRzVkN"
+},
+{
+"name": "Официальный сайт ВДНХ",
 "chars": 263,
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkJNZWRzQzFNTjRodnlhVGt5cFlSaXVUTG5xRkp4MFRrcXZpTnRMVE0wQVJGTHNlS2d"
+"link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBRVTBFVlVpajFFZFRlLTdxS1p4WHBhNTNfZ0hUQ0RmaEhLZmdRTExJdkhVQ09sWmZJRVJ"
 },
 {
-"name": "Grani.lv",
+"name": "Волга Ньюс",
+"chars": 263,
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xb0hoVUlFdmhlT01QOXotMFFWVkxWei02Y05KS0dPLTZGQk9ZcW9MbC1HaHNyVzR4REZ"
+},
+{
+"name": "Театр To Go",
+"chars": 205,
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbHhjTEwyUWNKVjhnWmV0SHlHbnoyZlk0YUwtSDVCM3A3SzUtMldnM1lWWS1hVW5UU3B"
+},
+{
+"name": "Байкал Медиа Консалтинг",
+"chars": 227,
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CeXZjUnZkaHBJZFVRdlNBdGg2LUlHd2FMV05KLWp2NDJIR21jVGRhVDhpa1k1aTY5Ni1"
+},
+{
+"name": "Санкт-Петербург.ру",
 "chars": 197,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkFvdXJEanl1YUFORzR1ZzRJWmpJMWNQUlU5TFdOa0hxTXZFVVZsYmNMQ3p0NzNfOWJ"
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybi1RYVh1TnhQS2RkdDgxZnRuZVFvTnZLYUhqU3Fnam1KQTBBNHExQ211dHo2Q3FfYk9"
 },
 {
-"name": "Национальные проекты России",
-"chars": 223,
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPXzRhbjllVDlXS2Q1OUFjU0dYRHJtcklXcGJPUXlILUIxS2VJcm14LU1XYkhINjJTSWh"
+"name": "Newslab",
+"chars": 251,
+"link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1lRjhTdjdfYy00a3piV2ZFbDBPNGdQOGxOUmt2OGZldDZqTi1PVzE5Z3Foei15UDFjZ2R"
 },
 {
-"name": "Качканарский рабочий",
-"chars": 217,
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0EweFhLMlZpU09nOXpCMGczZUNLU1Q4em9VWGZBYi1HWjBaSHpZb3J4eU1VeG5QLS1"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 147,
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0YUZaRUhNcVl0MTU2SzVLa2QtVzc4d1EzMDRMNkdZNnF3emxROVg1Z253RzBvV09QTzR"
+},
+{
+"name": "Газета «Новгород",
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSEhJVVh0M3B1LUtqVk9LUnQ2MVBKR09XN19qMnpwQWlpVzZGMXh4Ung3Ty1kdmlSWEp"
+},
+{
+"name": "Счастливые родители",
+"chars": 185,
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3lHYU9JVGdQY3ZfRmwzVUlmWDFzejZmMUpNTExxVTBOa1RYZjhUTW5VeTRmUTZ0bUh"
+},
+{
+"name": "Кубань 24",
+"chars": 165,
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlk3aEpmYnpqeGJCTlRUQWp3RkVBd1ZzMktzeTVMSXFPRDZ4LVZrMDRqbGg4MDlNbHV"
+},
+{
+"name": "Официальный сайт Мэра Москвы",
+"chars": 295,
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBES1oxZ0ZwMDJsc2NaQVlaVHk0ajUxZ01aNzFuU1pRTW05TFhTWUh3Zl94YWw5UG16Sjd"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 207,
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUpsYzVvVThWdzNqM1AxLUN4TU1ZNVJmc3AzWk5zRXZ6V2k2QkdGNzBzbk9iZW0tMTB"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 153,
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOWhXZjNyOVozakhYSXZNQk4yZ2JjUC1rV29mS0k5TXdIRnlvOFpHR2Q1QWRLdHNOMVR"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 169,
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbUlQTVF2Yk9YSTZIcllGbXpEVTdkU2lIbHJoRzdhUXdtcGNuR09qTmRpQ0NLUW42eUN"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 151,
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTFU0TmF0cldXdWd5Z1hQOTJlcmNyODRlT3RKOE8wYkNkbjFOZWhtRjlDN3Zzb3V1VUJ"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 121,
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6NlQ3dWdqcVJMZ0NvT2RPS2pETWlDSWszU25aRDZXX1pwcHRQaGR3UUtXV2lab1JRSnR"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 171,
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTEotTXpESFFIdERQa2xKcHBneEE1VG1aOU5ocUZQU2lwS29sWmpDSmRJeG13dVNfMVJ"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 175,
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbXdsVXdpVXpOTmc3WnpOdzJxYWcyNUJ1YTRZVVl2djFOMTZlRVVtVm8yc1FZTExOS1h"
+},
+{
+"name": "Красноярский рабочий",
+"chars": 213,
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wV0NjV045a1hZM1dfZnR3RUJKTlREb2ZQVXRBOGU5Tmp3aC1pNnNGbkcyZWdrclhLcjd"
+},
+{
+"name": "Газета «Культура",
+"chars": 261,
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUYzUTRsYkQ4bjl5b2pYVjg1YjV4SWFzbEtLWjQzZTlvbmhqY3NuRDFleUFzTVg0Q0I"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 151,
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SYWllQVRSYXFEdTdpcnNDYVF0ZjhzMjFSUmdXckg4d2MxZjJCeTY1YkpyQVdBX1Y0QWs"
+},
+{
+"name": "Новгородские ведомости",
+"chars": 235,
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WME5PTVBzNnh0dm82VWo2aHEyeXprOVVMSnhmUzVyVFhESDFuX29CSDNUQVBZc0lUSWh"
+},
+{
+"name": "URA.RU",
+"chars": 267,
+"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXRjIxb2Q5U1MwQUh5M2lxdFFIV1BzamhyOXVCejR6dTRtQ2swQXlsYmJqWVQwUUFlN05"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 139,
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjQVZJQ2dTTUd4QmZxeldmTUpZNHEyWWZ4YU5BZEF5dWs0bFlQdkxnRVVVQVRER05kdGd"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 207,
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXREa2tXVzhPWTVibkJKV0s1cExDblhaYzhObVl1Zk5ZMzJPbWw1d2lUMVZJYUFvQXR"
+},
+{
+"name": "https://novostitambova.ru/",
+"chars": 235,
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5naUo3eXNnOU1CaWJSQnBKTHZXR3ctT3RBd2lzZWlQLWtjVHphMm1mU1ZTV0xPZ3Q2SmQ"
+},
+{
+"name": "Куда сходить в Москве",
+"chars": 141,
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQjF5bnBDVk5Bb0RZYnAzSTMxZ3hQVHFzNVBOSS1hSHRCWFBja1RmbEJiMWNrT3pBeVF"
 },
 {
 "name": "LSM",
-"chars": 237,
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPME9uNTlab0liNnR2MnFjRkZPSTFncEk2cWhqbzg0Qkk1U29aM3A1eVZxQzBQcmt1QmM"
-},
-{
-"name": "Вестник Кавказа",
-"chars": 151,
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDBrZlFMVUpqSmI0b2VRR1ZZeVJLYkNDVFA1OWtFVDRrUlFWV0FCa0RUTzVxdjBuOF9"
-},
-{
-"name": "Лениногорские вести",
 "chars": 219,
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSEs4SXQyc2FQdXJlczM4ZnJnX0FmU2Y1SFBHOEN0YWZjMHhfbER4WVNBY1hVaUs3Ump"
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOU5UNnlsWG1Edk5rb3ZkbWZWbVBab3JsZU9uYTFxdDRxTVZDZXNBNHJPNkJLdXhfVXV"
 },
 {
-"name": "НТР 24",
-"chars": 159,
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTFUTnNuYmpvTmRnbi1tSWJMZ3BhYlQ0ZlFkVEp6RjFtazc1QzIzNVJNU1NZTmpvZ3l"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 133,
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Lb09ZSmRBdDJkS3pCdzZjRzlJQzRfUHFNT3p6YjlZbUVaNUh1dlFiaUFmZGc3ZDZiOHE"
 },
 {
-"name": "Челны-ТВ",
-"chars": 201,
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3Z4M1RVN3NKaDRWcUY5WFdDbFVTSVZ0LUc0azl5S0pWOVpUaWFqZGhvVURUenY5ZEx"
+"name": "Наш Ванкувер",
+"chars": 177,
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQm9Fd2tPdzZXYXdITVZDLUVWd2ZVM1dVUjE5RElmR2tpbnhsenpaTEkySU1ELXdsb1M"
 },
 {
-"name": "Ютазинская новь",
-"chars": 207,
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjZFUnJfM0xTajJrUTdxeEhwR0RZUG5iT3Q0eEhLQVBPOEdZeU14ZkgwV3ZVT2RhYWU"
+"name": "Blizko.by",
+"chars": 241,
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXNXZUx3dWxhVWRvTUxKLTllTWg2MDktU1AzNkprUlQ1eVJLd2t4Ym00a21Da1FlRUV"
+},
+{
+"name": "LSM",
+"chars": 211,
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZU9DY1V4Rm0tXzRFbHVUT1FDM0pVZ0w5SGttVWJSSlQ1ODhzak4yX0FtaVlqY0VKQVc"
+},
+{
+"name": "חדשות באר שבע והנגב",
+"chars": 275,
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rRm0yUGN1QllDbTJIOU1CN0w0b0RIS2twUS14ekF2b01DemljclJIN3FBS3VNakFFcXR"
+},
+{
+"name": "Otkrito.lv",
+"chars": 247,
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbi0yVnZUQTVrdG5GSDNfUTlJeUZ2ODlBdDNvNnh6eFZybUx1Z0tSeU5XeU9taDFlaUZ"
+},
+{
+"name": "Gorod.lv: Новости Даугавпилса",
+"chars": 289,
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODEtZ2ZiUVZ5X2dMNFhmSkR2dkhETzZ0djNOaEhEOFRyXzB5eEF3a1E1X3ExczhvbWl"
+},
+{
+"name": "телепорт.рф",
+"chars": 219,
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHpjWko3eDFENlhJVGpOTVZjb3p6aUxzdmdoQk40eEQ2Wm1kU3V1NVRqUDdJVFdCUU1"
+},
+{
+"name": "Нож — Интеллектуальный журнал о культуре",
+"chars": 281,
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkp2Njktc2pyOVFRenpXdTVBQWR5TnA1NjZEaFctWkozbm1jMnlTWEw4NlRVUXNtUll"
+},
+{
+"name": "barnaul-altai.ru",
+"chars": 183,
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRFhfQmE0YTVhOTJRTnhDcFFMVmJVU0txSTVrSlBaajMtZWRfNDEya29kME5mbnhCX3c"
+},
+{
+"name": "Национальные проекты России",
+"chars": 227,
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWThoWFA2QnBMcnRWaVlndVRCc0NCdTMtV2tueV9HSWZCZzJ3R2Q1X2htc0hta2xjQzQ"
+},
+{
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 251,
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVJyanVjQ3R4bHkzWXAxczNmZjBjVEp6OERPUy1KSzlrcDVZdUl4Zl9NWUlyUWdqTFl"
+},
+{
+"name": "Ассоциация Туроператоров",
+"chars": 161,
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQblBiNXZCZzdFSU43bjE2SlQ0elpxbEtLdUl4UV9LRTdDcjNNMGFTaF9Cc3U0bXdBVjI"
+},
+{
+"name": "Телекомпания ТВ-21",
+"chars": 151,
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3F5WmwwYlZLLVVBZ2NvVXJXM1BIYzdrbldEcmd6bHdiUTBYR0hLSjc5X3djT2s0YVl"
 },
 {
 "name": "Sortir à Paris",
-"chars": 207,
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVVd0YVVpVFdtU1c3S3VCNnhVRTM4ZVZhZUxuSmRDZ3B5N05tblcxQWJjbkJtNGRtZnp"
+"chars": 197,
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS3JJc1FEaG9SUmx6dW5ZNEQ4Q2NfMzFDQVA3VjBNOFQtV1BDblBaOVl0NEFzQWlYeEt"
 },
 {
-"name": "rus tvnet",
-"chars": 165,
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHpzTURFVWlwN3JWaGZKNjBkX0F3MGlyMk5xbC1kbHRHSWVRYWptSU1IV1BwVWs2Y0Z"
+"name": "Vietnam.vn",
+"chars": 139,
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UkwzU1NpRVdxWUZxbEJfaFpKTV9vQzFocGpub1V2YU9zNFlwNDliWmZRdnJlMGJ6WW9"
 },
 {
-"name": "Grani.lv",
-"chars": 155,
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmVhZ2o4TFRwbEtncll5dVRjcUNrYnR6NTlUTm9qMFBQRV9TVk5DV0NiLTktakY3WWd"
-},
-{
-"name": "Otkrito.lv",
-"chars": 179,
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnA3Q08wWU9TV3lGendjUWRyclFRRTNTU2J2NkF2Z3h5VjJJYXdDdVUwRGNoZElEM3d"
+"name": "Куда сходить в Санкт-Петербурге",
+"chars": 243,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2VoSTBBR0t3S19nXzNlcElfV2psVHYtc3JyZ1Jjekw0MEZfYllVTUhjQURpb0swU3l"
 },
 {
 "name": "Otkrito.lv",
-"chars": 239,
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDhOb3NUYXdSSGpWMDM3WkJEaDhnbXdZelhoSHJGOURvOGxZTXd0WkF4ZTlwLWJtVmd"
+"chars": 249,
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnN0VWZuVHlGYkRGLU5nY3FOYUVNbGRIeHNhc2JibU53YmQ1ZUdmeUlfRFFDMTU1QW5"
 },
 {
-"name": "Otkrito.lv",
-"chars": 63,
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGxPa2kzRmUxc1phTk16Y2t1R25xQ1dnXzBRSzIzclVRWko2U2s0MGZLSGh2MWpEU3g"
+"name": "Sortir à Paris",
+"chars": 181,
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFdzbWk5STZUeTJNdloxZk1FREdVV25LbEx6UW1jeTU0YmUwU2pwSk9wSEpMUl9uckZ"
+},
+{
+"name": "Vietnam.vn",
+"chars": 215,
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVER5cGF5QlE5dkdxd2RFQ2V1QmI5dmJCOGNXTDlhdHpCTDJmb3RyeW5paTVsb2hMX2d"
+},
+{
+"name": "Vietnam.vn",
+"chars": 313,
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzJ6Um9WRl9IT1BGN3RMTTVwRTMzZ0hTYU9qblE5LVg1UWNnZFkwM2FnXzF6WHlWaS1"
 },
 {
 "name": "prospect.com.ru",
-"chars": 173,
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHI2b29oaVBNaDItQTJiMmdQRTBseEo3SGpneVI0aW02N09ESWk1MzVYbXpQZ1JWd3l"
+"chars": 225,
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUFZSXI2TTNzT1luaWhpemlLeEtZY3d0amJra2tNSHRaWmIxQlRzaUQ1a1ExX29iU3R"
 }
 ],
 "found": [
 {
-"title": "Зимнее солнцестояние: вечер полена",
-"date": "2026-12-19",
-"fit": "yes",
-"source": "kusmillal.ee",
-"sid": ""
-},
-{
-"title": "Вместе в свете Рождества",
-"date": "2026-12-19",
+"title": "Празднование зимнего солнцестояния на Ратушной площади",
+"date": "2026-12-21",
 "fit": "maybe",
-"source": "www.bilesuparadize.lv",
+"source": "sodiena.lv",
 "sid": ""
 },
 {
-"title": "Рождественская ярмарка с концертом в Ропажи",
-"date": "2026-12-13",
+"title": "Зимнее солнцестояние: вечер поленьев в музее",
+"date": "2026-12-19",
 "fit": "yes",
-"source": "jauns.lv",
+"source": "www.kidgo.lv",
 "sid": ""
 },
 {
-"title": "Рождественская ярмарка в Старой Риге",
-"date": "2026-12-10",
+"title": "Детское мероприятие «Вместе в рождественском свете»",
+"date": "2026-12-19",
 "fit": "yes",
-"source": "delfi.lv",
+"source": "kodols.lv",
 "sid": ""
 },
 {
-"title": "Рождественская ярмарка на Кипсале",
-"date": "2026-12-11",
+"title": "Латышская Рождественская ночь поленьев в Старой Риге",
+"date": "2026-12-21",
+"fit": "maybe",
+"source": "kscur.com",
+"sid": ""
+},
+{
+"title": "Зимнее солнцестояние с вытягиванием бревна",
+"date": "2026-12-19",
 "fit": "yes",
-"source": "delfi.lv",
+"source": "sodiena.lv",
 "sid": ""
 },
 {
-"title": "Vecrīgas Ziemassvētku tirdziņš",
-"date": "2026-12-10",
-"fit": "yes",
-"source": "lsm.lv",
-"sid": ""
-},
-{
-"title": "Gaismas festivāls Jūrmalā",
-"date": "2026-12-10",
-"fit": "yes",
-"source": "jauns.lv",
-"sid": ""
-},
-{
-"title": "Vecrīgas Ziemassvētku tirdziņš",
-"date": "2026-12-10",
+"title": "Рождественская страна в поместье Пакроя",
+"date": "2026-12-18",
 "fit": "yes",
 "source": "la.lv",
 "sid": ""
 },
 {
-"title": "Затонувшие замки",
+"title": "Выставка «Затонувшие замки»",
 "date": "2026-12-16",
-"fit": "yes",
+"fit": "maybe",
 "source": "rus.lsm.lv",
+"sid": "",
+"dropped": "вне дат"
+},
+{
+"title": "Рижская рождественская ярмарка на Домской площади",
+"date": "2026-11-27",
+"fit": "yes",
+"source": "la.lv",
 "sid": ""
+},
+{
+"title": "Счастливчики. Виктор Эглитис и Хильда Вика. Аншлав и Видвуд",
+"date": "2026-12-11",
+"fit": "maybe",
+"source": "rus.lsm.lv",
+"sid": "",
+"dropped": "вне дат"
 },
 {
 "title": "Рождественский художественный проект в Zuzeum",
@@ -6979,219 +6853,134 @@
 "sid": ""
 },
 {
-"title": "Ziemassvētku gospelis. Gaismas atgriešanās",
+"title": "Eglītes gājiens. Jaungada spēle",
+"date": "2026-12-28",
+"fit": "maybe",
+"source": "ticketshop.lv",
+"sid": "https://ticketshop.lv/lv"
+},
+{
+"title": "Eglītes gājiens. Jaungada spēle",
+"date": "2026-12-29",
+"fit": "maybe",
+"source": "ticketshop.lv",
+"sid": "https://ticketshop.lv/lv"
+},
+{
+"title": "Eglītes gājiens. Jaungada spēle",
+"date": "2026-12-29",
+"fit": "maybe",
+"source": "ticketshop.lv",
+"sid": "https://ticketshop.lv/lv"
+},
+{
+"title": "Рождественская арт-ярмарка",
 "date": "2026-12-19",
 "fit": "maybe",
-"source": "jauns.lv",
-"sid": ""
+"source": "rus.jauns.lv",
+"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Liels un mazs 22. dzimšanas dienas svinības",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "lsm.lv",
-"sid": ""
-},
-{
-"title": "Вецриги рождественская ярмарка",
-"date": "2026-11-29",
-"fit": "yes",
-"source": "la.lv",
-"sid": ""
-},
-{
-"title": "Домик Деда Мороза в Дзинтарском лесопарке",
-"date": "2026-12-05",
-"fit": "yes",
-"source": "delfi.lv",
-"sid": "",
-"dropped": "вне дат"
-},
-{
-"title": "Премьера анимации «Привет, Земной шар!»",
-"date": "2026-12-12",
-"fit": "maybe",
-"source": "lsm.lv",
-"sid": "https://www.lsm.lv/vecaki-un-berni/kultura-berniem/"
-},
-{
-"title": "День рождения издательства «Большой и маленький»",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "lsm.lv",
-"sid": "https://www.lsm.lv/vecaki-un-berni/kultura-berniem/"
-},
-{
-"title": "Рождественская ярмарка в Кипсале",
-"date": "2026-12-11",
+"title": "Рождественская ярмарка домашних производителей в Валке и Валге",
+"date": "2026-12-18",
 "fit": "yes",
 "source": "rus.jauns.lv",
 "sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Рождественская ярмарка на автовокзале",
-"date": "2026-12-10",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Ярмарка винтажных и дизайнерских изделий",
-"date": "2026-12-12",
+"title": "Рождественский экспресс",
+"date": "2026-12-18",
 "fit": "maybe",
 "source": "rus.jauns.lv",
 "sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Ярмарка искусства в Zuzeum",
-"date": "2026-12-13",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка в квартале Калнциема",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка на Домской площади",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Выставка-ярмарка студентов Латвийской художественной академии",
-"date": "2026-12-12",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка на вилле фон Стрицкого",
-"date": "2026-12-13",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Уличный концерт Sunny Groove Dixie и гнома Шмаукстиньша",
-"date": "2026-12-13",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка на улице Ригас",
+"title": "Рождественский экспресс",
 "date": "2026-12-19",
 "fit": "yes",
 "source": "rus.jauns.lv",
 "sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Nāc sūnās! — выставка о мхах",
-"date": "2026-12-10",
+"title": "Рождественский экспресс",
+"date": "2026-12-20",
 "fit": "yes",
 "source": "rus.jauns.lv",
 "sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Рождественская ярмарка в квартале Калнциема",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка в квартале Калнциема",
-"date": "2026-12-19",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественская ярмарка на Рижском автовокзале",
-"date": "2026-12-10",
-"fit": "yes",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Парк света «Зиемельблазма»",
-"date": "2026-12-10",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Рождественские гуляния с протаскиванием бревна",
-"date": "2026-12-19",
-"fit": "yes",
-"source": "mammamuntetiem.lv",
-"sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
-},
-{
-"title": "Световая инсталляция «Небесный концертный зал»",
-"date": "2026-12-10",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Световая инсталляция «Встреча на закате»",
-"date": "2026-12-10",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Зимний световой сад «Сны»",
-"date": "2026-12-12",
-"fit": "maybe",
-"source": "rus.jauns.lv",
-"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
-},
-{
-"title": "Световые проекции в районах Юрмалы",
+"title": "Рождественский экспресс",
 "date": "2026-12-21",
 "fit": "maybe",
 "source": "rus.jauns.lv",
 "sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
 },
 {
-"title": "Рождественские представления в Рижском цирке",
+"title": "Рождественский экспресс",
+"date": "2026-12-22",
+"fit": "maybe",
+"source": "rus.jauns.lv",
+"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
+},
+{
+"title": "Приключения в бывшей Елгавской тюрьме",
+"date": "2026-12-17",
+"fit": "maybe",
+"source": "rus.jauns.lv",
+"sid": "https://rus.jauns.lv/category/afisha/afisha-latvii"
+},
+{
+"title": "Зимние ночи в Рижском зоопарке",
 "date": "2026-12-18",
 "fit": "maybe",
 "source": "mammamuntetiem.lv",
 "sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
 },
 {
-"title": "Мастерская росписи плиток «Белая зима»",
-"date": "2026-12-11",
+"title": "Зимнее солнцестояние в саду Малой гильдии",
+"date": "2026-12-20",
+"fit": "yes",
+"source": "mammamuntetiem.lv",
+"sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
+},
+{
+"title": "Вечер бревна в Старой Риге",
+"date": "2026-12-21",
 "fit": "maybe",
 "source": "mammamuntetiem.lv",
 "sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
 },
 {
-"title": "Концерт «Ziemassvētku zvaigzni meklējot»",
-"date": "2026-12-12",
-"fit": "maybe",
+"title": "Рождественская страна в усадьбе Пакройя",
+"date": "2026-12-18",
+"fit": "yes",
 "source": "mammamuntetiem.lv",
 "sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
 },
 {
-"title": "Домик Деда Мороза в Дзинтари",
-"date": "2026-12-05",
-"fit": "maybe",
+"title": "Рождественские гуляния с бревном в музее",
+"date": "2026-12-19",
+"fit": "yes",
+"source": "mammamuntetiem.lv",
+"sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
+},
+{
+"title": "Рождественский ужин в цирке",
+"date": "2026-12-18",
+"fit": "yes",
+"source": "mammamuntetiem.lv",
+"sid": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/"
+},
+{
+"title": "Домик Санта-Клауса в Дзинтаруском лесопарке",
+"date": "2026-12-17",
+"fit": "yes",
 "source": "sejas.tvnet.lv",
 "sid": "https://sejas.tvnet.lv/section/4224/kulturas-un-izklaides-notikumi"
 },
 {
-"title": "Рижская рождественская ярмарка в Старом городе",
-"date": "2026-11-27",
+"title": "Фестиваль света Gaismas festivāls в Юрмале",
+"date": "2026-12-17",
 "fit": "yes",
 "source": "sejas.tvnet.lv",
 "sid": "https://sejas.tvnet.lv/section/4224/kulturas-un-izklaides-notikumi"
@@ -7204,60 +6993,60 @@
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
-"title": "Рождественская мастерская в Музее фарфора",
-"date": "2026-12-01",
+"title": "Рождественская мастерская по украшениям в Музее фарфора",
+"date": "2026-12-17",
 "fit": "maybe",
 "source": "kaskurkad.lv",
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
-"title": "Рождественское приключение в музее модерна",
-"date": "2026-12-11",
+"title": "Рождественское приключение в музее «Центр модерна»",
+"date": "2026-12-17",
 "fit": "maybe",
 "source": "kaskurkad.lv",
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
-"title": "Праздничная творческая мастерская «Белая зима»",
-"date": "2026-12-11",
+"title": "Творческая мастерская «Белая зима» в Музее фарфора",
+"date": "2026-12-18",
 "fit": "maybe",
 "source": "kaskurkad.lv",
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
 "title": "Творческая мастерская «Улыбка сфинкса Альберта»",
-"date": "2026-12-12",
+"date": "2026-12-19",
 "fit": "maybe",
 "source": "kaskurkad.lv",
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
-"title": "Праздничное мероприятие для детей «Рождественское приключение»",
+"title": "Рождественский праздник для детей в Центре модерна",
 "date": "2026-12-20",
 "fit": "maybe",
 "source": "kaskurkad.lv",
 "sid": "https://www.kaskurkad.lv/viss/riga/jebkad"
 },
 {
-"title": "Izstāde “Jesena porcelāns”",
-"date": "2026-12-11",
+"title": "Блюкис-вечер на Ратушной площади",
+"date": "2026-12-21",
 "fit": "maybe",
 "source": "kultura.riga.lv",
 "sid": "https://kultura.riga.lv/"
 },
 {
-"title": "Jauktais koris “Skaņupe” Ziemassvētku koncerts “Tuvu, tuvu”",
-"date": "2026-12-19",
-"fit": "maybe",
-"source": "kultura.riga.lv",
-"sid": "https://kultura.riga.lv/"
-},
-{
-"title": "Lielākais Gaismas Festivāls. Maģija Botāniskajā dārzā",
-"date": "2026-11-06",
+"title": "Большой фестиваль света «Магия» в Ботаническом саду",
+"date": "2026-12-17",
 "fit": "maybe",
 "source": "bilesuserviss.lv",
 "sid": "https://www.bilesuserviss.lv/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-18",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
 },
 {
 "title": "Рождественский пир в цирке",
@@ -7267,35 +7056,77 @@
 "sid": "https://cirks.lv/kalendars/"
 },
 {
-"title": "Рождество и тащение рождественского бревна",
+"title": "Рождественский пир в цирке",
+"date": "2026-12-20",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-20",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-22",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-23",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-27",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Рождественский пир в цирке",
+"date": "2026-12-27",
+"fit": "maybe",
+"source": "cirks.lv",
+"sid": "https://cirks.lv/kalendars/"
+},
+{
+"title": "Ziemassvētki un bluķa vilkšana",
 "date": "2026-12-19",
 "fit": "yes",
 "source": "lebm.gov.lv",
 "sid": "https://www.lebm.gov.lv/lv"
 },
 {
-"title": "Выставка «Pinumu un puzuru izstāde»",
+"title": "Pinumi un puzuri",
 "date": "2026-11-13",
-"fit": "maybe",
+"fit": "yes",
 "source": "lebm.gov.lv",
 "sid": "https://www.lebm.gov.lv/lv"
 },
 {
-"title": "Заходи в мир мхов",
+"title": "Nāc sūnās!",
 "date": "2026-12-10",
 "fit": "yes",
 "source": "dabasmuzejs.gov.lv",
 "sid": "https://www.dabasmuzejs.gov.lv/"
 },
 {
-"title": "Фотовыставка Юлии Зандерсоне «Жизнь в дикой природе»",
+"title": "Dzīve savvaļā",
 "date": "2026-11-12",
 "fit": "yes",
 "source": "dabasmuzejs.gov.lv",
 "sid": "https://www.dabasmuzejs.gov.lv/"
 },
 {
-"title": "Медальная выставка «Природа искусства»",
+"title": "Mākslas daba",
 "date": "2026-10-07",
 "fit": "maybe",
 "source": "dabasmuzejs.gov.lv",
@@ -7303,119 +7134,66 @@
 },
 {
 "title": "Публичный каток на Эспланаде",
-"date": "2026-12-10",
+"date": "2026-12-07",
 "fit": "maybe",
 "source": "riga.lv",
 "sid": "https://www.riga.lv/lv/jaunumi"
 },
 {
-"title": "Рождественский базар в Рудбаржах",
-"date": "2026-12-10",
+"title": "Mazuļu skoliņa",
+"date": "2026-12-23",
 "fit": "yes",
-"source": "kalendars.kuldigasnovads.lv",
-"sid": "https://kalendars.kuldigasnovads.lv/"
-},
-{
-"title": "Kuldīgas Vakara tirgus",
-"date": "2026-12-11",
-"fit": "maybe",
-"source": "kalendars.kuldigasnovads.lv",
-"sid": "https://kalendars.kuldigasnovads.lv/"
-},
-{
-"title": "Рождественская мастерская: пряничные сердечки (2–3 года)",
-"date": "2026-12-13",
-"fit": "maybe",
 "source": "maminuklubs.lv",
 "sid": "https://maminuklubs.lv/vecaku-skola/"
 },
 {
-"title": "Рождественская мастерская: пряничные сердечки (3–4 года)",
-"date": "2026-12-13",
-"fit": "maybe",
+"title": "Mazuļu skoliņa",
+"date": "2026-12-30",
+"fit": "yes",
 "source": "maminuklubs.lv",
 "sid": "https://maminuklubs.lv/vecaku-skola/"
 },
 {
-"title": "Открытие Рождества с Toys Planet",
-"date": "2026-12-12",
-"fit": "yes",
-"source": "akropoleriga.lv",
-"sid": "https://akropoleriga.lv/pasakumi/"
-},
-{
-"title": "Встреча с Рождественским дедушкой",
-"date": "2026-12-11",
-"fit": "yes",
-"source": "akropoleriga.lv",
-"sid": "https://akropoleriga.lv/pasakumi/"
-},
-{
-"title": "Рождественские творческие мастерские",
-"date": "2026-12-05",
-"fit": "maybe",
-"source": "akropoleriga.lv",
-"sid": "https://akropoleriga.lv/pasakumi/"
-},
-{
-"title": "Рождественский рынок",
+"title": "Ziemassvētku tirdziņš",
 "date": "2026-11-27",
 "fit": "yes",
 "source": "akropoleriga.lv",
 "sid": "https://akropoleriga.lv/pasakumi/"
 },
 {
-"title": "Дирижирование рождественским хором пингвинов",
+"title": "Ziemassvētku radošās darbnīcas",
+"date": "2026-12-05",
+"fit": "maybe",
+"source": "akropoleriga.lv",
+"sid": "https://akropoleriga.lv/pasakumi/"
+},
+{
+"title": "Satiec Ziemassvētku vecīti",
+"date": "2026-12-11",
+"fit": "maybe",
+"source": "akropoleriga.lv",
+"sid": "https://akropoleriga.lv/pasakumi/"
+},
+{
+"title": "Diriģē Ziemassvētku pingvīnu kori",
 "date": "2026-12-01",
 "fit": "maybe",
 "source": "akropoleriga.lv",
 "sid": "https://akropoleriga.lv/pasakumi/"
 },
 {
-"title": "Звонок Рождественскому дедушке",
+"title": "Piezvani Ziemassvētku vecītim",
 "date": "2026-12-07",
-"fit": "yes",
+"fit": "maybe",
 "source": "akropolealfa.lv",
 "sid": "https://akropolealfa.lv/pasakumi/"
 },
 {
-"title": "Рождественская ярмарка",
-"date": "2026-12-12",
+"title": "Рождественская ярмарка Baltic Expo",
+"date": "2026-12-17",
 "fit": "yes",
-"source": "Aluksniesiem.lv",
+"source": "Jauns.lv",
 "sid": ""
-},
-{
-"title": "Общественный каток на Эспланаде",
-"date": "2026-12-07",
-"fit": "maybe",
-"source": "Otkrito.lv",
-"sid": "",
-"dropped": "вне дат"
-},
-{
-"title": "Рождественская ярмарка на Домской площади",
-"date": "2026-12-06",
-"fit": "yes",
-"source": "LSM",
-"sid": "",
-"dropped": "вне дат"
-},
-{
-"title": "Выставка LEGO Brick Universe",
-"date": "2026-12-09",
-"fit": "yes",
-"source": "DELFI",
-"sid": "",
-"dropped": "вне дат"
-},
-{
-"title": "Дед Мороз в Юрмале",
-"date": "2026-12-06",
-"fit": "maybe",
-"source": "Otkrito.lv",
-"sid": "",
-"dropped": "вне дат"
 }
 ]
 },
@@ -7423,7 +7201,7 @@
 "bot_admin": false,
 "health": {
 "https://www.kaskurkad.lv/bernu-pasakumi/visur/jebkad": {
-"bad": 2,
+"bad": 3,
 "why": "нет событий"
 },
 "https://www.kaskurkad.lv/viss/riga/jebkad": {
@@ -7431,7 +7209,7 @@
 "why": ""
 },
 "https://www.kaskurkad.lv/viss/riga/jebkad/bezmaksas": {
-"bad": 1,
+"bad": 2,
 "why": "нет событий"
 },
 "https://kultura.riga.lv/": {
@@ -7443,11 +7221,11 @@
 "why": ""
 },
 "https://rigazoo.lv/jaunumi/": {
-"bad": 10,
+"bad": 11,
 "why": "не открывается"
 },
 "https://www.visitjurmala.lv/lv/pasakumi/": {
-"bad": 10,
+"bad": 11,
 "why": "нет событий"
 },
 "https://cirks.lv/kalendars/": {
@@ -7467,19 +7245,19 @@
 "why": ""
 },
 "https://tmr.gov.lv/lv/notikumu-kalendars": {
-"bad": 3,
+"bad": 4,
 "why": "нет событий"
 },
 "https://www.cesupils.lv/": {
-"bad": 10,
+"bad": 11,
 "why": "нет событий"
 },
 "https://kalendars.kuldigasnovads.lv/": {
-"bad": 0,
-"why": ""
+"bad": 1,
+"why": "нет событий"
 },
 "https://www.visittukums.lv/lv/Pasakumi": {
-"bad": 1,
+"bad": 2,
 "why": "нет событий"
 },
 "https://maminuklubs.lv/vecaku-skola/": {
@@ -7487,11 +7265,11 @@
 "why": ""
 },
 "https://maminklub.lv/": {
-"bad": 1,
+"bad": 2,
 "why": "нет событий"
 },
 "https://www.rigaplaza.lv/notikumi": {
-"bad": 8,
+"bad": 9,
 "why": "нет событий"
 },
 "https://akropoleriga.lv/pasakumi/": {
@@ -7503,16 +7281,16 @@
 "why": ""
 },
 "https://www.origo.lv/events/": {
-"bad": 7,
+"bad": 8,
 "why": "нет событий"
 },
 "https://www.galleriariga.lv/jaunumi/": {
-"bad": 10,
+"bad": 11,
 "why": "не открывается"
 },
 "https://www.lsm.lv/vecaki-un-berni/kultura-berniem/": {
-"bad": 0,
-"why": ""
+"bad": 1,
+"why": "не открывается"
 },
 "https://rus.jauns.lv/category/afisha/afisha-latvii": {
 "bad": 0,
@@ -7527,27 +7305,27 @@
 "why": ""
 },
 "https://maminklub.lv/mk/": {
-"bad": 10,
+"bad": 11,
 "why": "нет событий"
 },
 "https://maminuklubs.lv/sieviesu-klubs/": {
-"bad": 10,
+"bad": 11,
 "why": "нет событий"
 },
 "https://ticketshop.lv/lv": {
-"bad": 3,
-"why": "нет событий"
+"bad": 0,
+"why": ""
 },
 "https://ticketshop.lv/lv/categories/1": {
-"bad": 8,
+"bad": 9,
 "why": "нет событий"
 },
 "https://ticketshop.lv/lv/categories/3": {
-"bad": 8,
+"bad": 9,
 "why": "нет событий"
 }
 },
-"health_date": "2026-12-10",
+"health_date": "2026-12-17",
 "cards": {
 "197": {
 "t": "Рижский книжный фестиваль «Осень 2026»",
@@ -9018,267 +8796,464 @@
 "l": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latvii",
 "s": "Товары латвийских ремесленников и домашних производителей: деревянные игрушки, носки, украшения, свечи, мёд и деликатесы. Ярмарка продлится до 3 января 2027 года.",
 "p": ""
+},
+"374": {
+"t": "Рождественская ярмарка Baltic Expo",
+"a": "рождественская ярмарка на Кипсале",
+"c": "folk",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-17",
+"d2": "2026-12-17",
+"time": "",
+"v": "Ķīpsala",
+"l": "https://jauns.lv/raksts/zinas/742269-foto-kipsala-sacies-ziemassvetku-tirdzins-baltic-expo",
+"s": "На Кипсале открылась рождественская ярмарка «Baltic Expo». Программа и время работы в источнике не указаны.",
+"p": ""
+},
+"375": {
+"t": "Рождественская ярмарка домашних производителей в Валке и Валге",
+"a": "Рождественская ярмарка с катанием на санях",
+"c": "folk",
+"city": "Валка",
+"dg": "2026-12-17",
+"d1": "2026-12-18",
+"d2": "2026-12-18",
+"time": "16:00",
+"v": "центральная площадь",
+"l": "https://rus.jauns.lv/article/afisha/742494-kak-v-zimnei-skazke-na-granice-latvii-i-estonii-mozno-budet-besplatno-prokatitsia-na-konnyx-saniax",
+"s": "Ярмарка домашних производителей из Латвии и Эстонии с подарками, горячим чаем и имбирными пряниками. С 17:00 до 19:00 можно бесплатно прокатиться на конных санях.",
+"p": ""
+},
+"377": {
+"t": "Зимнее солнцестояние с вытягиванием бревна",
+"a": "традиционный зимний праздник с ремёслами",
+"c": "folk",
+"city": "Вентспилс",
+"dg": "2026-12-17",
+"d1": "2026-12-19",
+"d2": "2026-12-19",
+"time": "10:00",
+"v": "Ventspils library",
+"l": "https://sodiena.lv/en/events/ziemas-saulgriezu-svinibas-ar-tradicionalo-bluka-vilksanu-7c27b1",
+"s": "Празднование зимнего солнцестояния с традиционным вытягиванием бревна на площади Мельницы в 12:00.",
+"p": ""
+},
+"378": {
+"t": "Зимнее солнцестояние: вечер поленьев в музее",
+"a": "традиционный праздник в музее под открытым небом",
+"c": "folk",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-19",
+"d2": "2026-12-19",
+"time": "11:00",
+"v": "The Ethnographic Open-Air Museum of Latvia",
+"l": "https://www.kidgo.lv/events/bluka-vilksana-1793877295889-2",
+"s": "Праздник зимнего солнцестояния в Этнографическом музее под открытым небом, программа начинается в 11:00.",
+"p": ""
+},
+"379": {
+"t": "Рождественский экспресс",
+"a": "Бесплатный рождественский праздник с Дедом Морозом",
+"c": "folk",
+"city": "Вецумниеки",
+"dg": "2026-12-17",
+"d1": "2026-12-19",
+"d2": "2026-12-19",
+"time": "16:00",
+"v": "возле Народного дома",
+"l": "https://rus.jauns.lv/article/afisha/742295-riga-vpervye-na-marsrute-rozdestvenskogo-ekspressa-gde-i-kogda-detei-zdut-besplatnye-razvleceniia-i-podarki",
+"s": "Праздничная программа под открытым небом: игры, встречи со сказочными персонажами и Дедом Морозом, музыка и сладкие подарки. Длится около полутора часов.",
+"p": "бесплатно"
+},
+"380": {
+"t": "Зимнее солнцестояние в саду Малой гильдии",
+"a": "фольклорный праздник солнцестояния, бесплатно",
+"c": "folk",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-20",
+"d2": "2026-12-20",
+"time": "12:00",
+"v": "Mazās ģildes dārzs",
+"l": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67147/bluki-vecriga-vares-vilkt-pat-divreiz",
+"s": "Фольклорная группа «Vilcenes» приглашает отметить зимнее солнцестояние: песни, традиционные игры и угощения. Вход бесплатный.",
+"p": "бесплатно"
+},
+"381": {
+"t": "Рождественский экспресс",
+"a": "Бесплатный рождественский праздник с Дедом Морозом",
+"c": "folk",
+"city": "Иецава",
+"dg": "2026-12-17",
+"d1": "2026-12-20",
+"d2": "2026-12-20",
+"time": "16:00",
+"v": "возле Дома культуры",
+"l": "https://rus.jauns.lv/article/afisha/742295-riga-vpervye-na-marsrute-rozdestvenskogo-ekspressa-gde-i-kogda-detei-zdut-besplatnye-razvleceniia-i-podarki",
+"s": "Праздничная программа под открытым небом: игры, встречи со сказочными персонажами и Дедом Морозом, музыка и сладкие подарки. Длится около полутора часов.",
+"p": "бесплатно"
+},
+"383": {
+"t": "Mazuļu skoliņa",
+"a": "занятие «мама + малыш» с педагогом",
+"c": "mom",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-23",
+"d2": "2026-12-23",
+"time": "11:00",
+"v": "",
+"l": "https://maminuklubs.lv/vecaku-skola/mazulu-skolina-14260/",
+"s": "Занятие для мам с малышами длительностью один час; ведёт педагог Кития Келлия Шталтмане.",
+"p": "€20"
+},
+"385": {
+"t": "Mazuļu skoliņa",
+"a": "занятие «мама + малыш» с педагогом",
+"c": "mom",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-30",
+"d2": "2026-12-30",
+"time": "11:00",
+"v": "",
+"l": "https://maminuklubs.lv/vecaku-skola/schedule/25964/",
+"s": "Занятие для мам с малышами длительностью один час; ведёт педагог Кития Келлия Шталтмане.",
+"p": "€20"
+},
+"387": {
+"t": "Dzīve savvaļā",
+"a": "Фотовыставка диких животных Юлии Зандерсоне",
+"c": "exhibition",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-11-12",
+"d2": "2027-03-14",
+"time": "",
+"v": "Latvijas Nacionālais dabas muzejs",
+"l": "https://www.dabasmuzejs.gov.lv/lv/aktualitates/julijas-zandersones-fotoizstade-dzive-savvala",
+"s": "Фотографии диких животных, выставка открыта с 12 ноября по 14 марта.",
+"p": ""
+},
+"388": {
+"t": "Рижская рождественская ярмарка на Домской площади",
+"a": "Рождественская ярмарка с ремёслами и концертами",
+"c": "folk",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-11-27",
+"d2": "2027-01-03",
+"time": "",
+"v": "Doma laukums",
+"l": "https://www.la.lv/rigas-ziemassvetku-tirdzina-apmekletaji-dusmigi-par-tadu-naudu-pat-vacu-pensionars-nepirktu",
+"s": "Ярмарка латвийских мастеров и небольших производителей с подарками, изделиями, едой и напитками. Есть концерты и активности для семей. Работает с 27 ноября по 3 января.",
+"p": ""
+},
+"389": {
+"t": "Рождественская ярмарка",
+"a": "рождественская ярмарка в торговом центре",
+"c": "folk",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-11-27",
+"d2": "2026-12-28",
+"time": "",
+"v": "Akropole Riga",
+"l": "https://akropoleriga.lv/pasakumi/",
+"s": "Рождественская ярмарка в торговом центре Akropole Riga. Работает до 28 декабря.",
+"p": ""
+},
+"390": {
+"t": "Nāc sūnās!",
+"a": "Выставка о мхах в природном музее",
+"c": "exhibition",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-10",
+"d2": "2027-04-25",
+"time": "",
+"v": "Latvijas Nacionālais dabas muzejs",
+"l": "https://www.dabasmuzejs.gov.lv/lv/aktualitates/izstade-nac-sunas",
+"s": "Посетители смогут узнать о вечнозелёных мхах; выставка открыта с 10 декабря.",
+"p": ""
+},
+"391": {
+"t": "Фестиваль света в Юрмале",
+"a": "фестиваль света под открытым небом",
+"c": "city",
+"city": "Юрмала",
+"dg": "2026-12-17",
+"d1": "2026-12-17",
+"d2": "2027-01-10",
+"time": "",
+"v": "",
+"l": "https://sejas.tvnet.lv/8596234/foto-jurmala-ieradies-ziemassvetku-vecitis-dzintaru-mezaparka-atklats-svetku-namins",
+"s": "Световые инсталляции, видеопроекции, лазерные шоу, новогодняя прогулка с ёлочками и мероприятия для всей семьи. Работает до 10 января.",
+"p": ""
+},
+"392": {
+"t": "Домик Санта-Клауса в лесопарке Дзинтари",
+"a": "сезонный праздник с Дедом Морозом и ярмаркой",
+"c": "folk",
+"city": "Юрмала",
+"dg": "2026-12-17",
+"d1": "2026-12-17",
+"d2": "2027-01-03",
+"time": "16:00",
+"v": "Dzintaru mežaparks",
+"l": "https://sejas.tvnet.lv/8596234/foto-jurmala-ieradies-ziemassvetku-vecitis-dzintaru-mezaparka-atklats-svetku-namins",
+"s": "Встречи с Санта-Клаусом и рождественскими эльфами, творческие мастерские, игры, концерты и свёртки. В выходные работает с 16:00 до 21:00, в будние дни с 18:00 до 21:00, закрыт 24, 25 и 31 декабря и 1 января.",
+"p": ""
+},
+"393": {
+"t": "Рождественская страна в поместье Пакруойис",
+"a": "новогодний фестиваль в усадьбе",
+"c": "castle",
+"city": "Пакруойис",
+"dg": "2026-12-17",
+"d1": "2026-12-18",
+"d2": "2027-01-03",
+"time": "",
+"v": "Pakrojas muiža",
+"l": "https://www.lsm.lv/raksts/kultura/muzika/04.12.2026-starp-ziemassvetkiem-un-liviem-koncertu-ieteikumi-skanigakai-nedelas-nogalei.a674753/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"s": "Рождественская страна в усадьбе: ледовые шоу, домики гномов, почта Деда Мороза, карусель, встречи с Дедами Морозами из разных стран; вечером работают световые и лазерные шоу.",
+"p": ""
+},
+"394": {
+"t": "Рождественский ужин в цирке",
+"a": "семейное цирковое шоу с акробатами",
+"c": "family",
+"city": "Рига",
+"dg": "2026-12-17",
+"d1": "2026-12-18",
+"d2": "2027-01-10",
+"time": "18:30",
+"v": "Rīgas cirks",
+"l": "https://cirks.lv/biletes/ziemassvetku-dzires-cirka/",
+"s": "Семейное цирковое шоу о рождественском застолье с акробатами, жонглёрами и клоуном. Показы проходят с 18 декабря по 10 января.",
+"p": ""
 }
 },
 "digest_events": {
-"date": "2026-12-10",
+"date": "2026-12-17",
 "events": [
 {
-"title": "Рождественский рынок",
+"title": "Dzīve savvaļā",
+"about": "Фотовыставка диких животных Юлии Зандерсоне",
+"cat": "exhibition",
+"venue": "Latvijas Nacionālais dabas muzejs",
+"city": "Рига",
+"link": "https://www.dabasmuzejs.gov.lv/lv/aktualitates/julijas-zandersones-fotoizstade-dzive-savvala",
+"summary": "Фотографии диких животных, выставка открыта с 12 ноября по 14 марта.",
+"d1": "2026-11-12",
+"d2": "2027-03-14",
+"drive": 0
+},
+{
+"title": "Рижская рождественская ярмарка на Домской площади",
+"about": "Рождественская ярмарка с ремёслами и концертами",
+"cat": "folk",
+"venue": "Doma laukums",
+"city": "Рига",
+"link": "https://www.la.lv/rigas-ziemassvetku-tirdzina-apmekletaji-dusmigi-par-tadu-naudu-pat-vacu-pensionars-nepirktu",
+"summary": "Ярмарка латвийских мастеров и небольших производителей с подарками, изделиями, едой и напитками. Есть концерты и активности для семей. Работает с 27 ноября по 3 января.",
+"d1": "2026-11-27",
+"d2": "2027-01-03",
+"drive": 0
+},
+{
+"title": "Рождественская ярмарка",
 "about": "рождественская ярмарка в торговом центре",
 "cat": "folk",
 "venue": "Akropole Riga",
 "city": "Рига",
-"link": "https://akropoleriga.lv/notikumu/ziemassvetku-tirdzins/",
+"link": "https://akropoleriga.lv/pasakumi/",
+"summary": "Рождественская ярмарка в торговом центре Akropole Riga. Работает до 28 декабря.",
 "d1": "2026-11-27",
 "d2": "2026-12-28",
 "drive": 0
 },
 {
-"title": "Рождественский художественный проект в Zuzeum",
-"about": "художественный проект, рождественская почта",
+"title": "Nāc sūnās!",
+"about": "Выставка о мхах в природном музее",
 "cat": "exhibition",
-"venue": "Zuzeum",
+"venue": "Latvijas Nacionālais dabas muzejs",
 "city": "Рига",
-"link": "https://bb.lv/statja/kultura/2026/12/04/v-rige-poiavitsia-neobycnaia-rozdestvenskaia-pocta-poslaniia-mozno-budet-otpravit-iz-prianicnogo-domika?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"summary": "Праздничный художественный проект по детским воспоминаниям и рукописным открыткам. Посетители могут написать открытку и отправить её из почтового ящика в форме пряничного домика.",
-"d1": "2026-12-07",
-"d2": "2026-12-30",
-"drive": 0
-},
-{
-"title": "Звонок Рождественскому дедушке",
-"about": "звонок от Рождественского дедушки в торговом центре",
-"cat": "mall",
-"venue": "Akropole Alfa",
-"city": "Рига",
-"link": "https://akropolealfa.lv/notikumu/piezvani-ziemassvetku-vecitim/",
-"d1": "2026-12-07",
-"d2": "2026-12-17",
-"drive": 0
-},
-{
-"title": "Фестиваль света в Юрмале",
-"about": "световой фестиваль с дневной программой",
-"cat": "city",
-"venue": "Jomas iela",
-"city": "Юрмала",
-"link": "https://jauns.lv/raksts/zinas/740171-foto-jurmala-partop-ziemas-pasaka-iedegta-pilsetas-vesture-augstaka-ziemassvetku-egle",
-"summary": "Днём на улице Йомас работают рождественский базар и творческие мастерские, звучат концерты. С наступлением темноты показываются световые проекции. Фестиваль продлится до 10 января 2027 года.",
-"d1": "2026-12-10",
-"d2": "2027-01-10",
-"drive": 35
-},
-{
-"title": "Рождественский базар в Рудбаржах",
-"about": "рождественская ярмарка",
-"cat": "folk",
-"venue": "Rudbāržu kultūras nams",
-"city": "Кулдига",
-"link": "https://kalendars.kuldigasnovads.lv/event/ziemassvetku-tirdzins-5/",
-"summary": "Ярмарка проходит с 7 по 11 декабря 2026 года.",
-"d1": "2026-12-10",
-"d2": "2026-12-11",
-"drive": 135
-},
-{
-"title": "Nāc sūnās! — выставка о мхах",
-"about": "Выставка о мире мхов в музее природы",
-"cat": "exhibition",
-"time": "10:00",
-"venue": "Латвийский национальный музей природы",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/740985-udivitelnyi-mir-mxov-v-latviiskom-muzee-prirody-otkroetsia-novaia-vystavka",
-"price": "Дети до 4 лет бесплатно; взрослые 4 евро",
-"summary": "Выставка о строении мхов, местах их произрастания и роли в природе. Посетители могут заглянуть за кулисы работы бриолога и увидеть фотографии мхов.",
+"link": "https://www.dabasmuzejs.gov.lv/lv/aktualitates/izstade-nac-sunas",
+"summary": "Посетители смогут узнать о вечнозелёных мхах; выставка открыта с 10 декабря.",
 "d1": "2026-12-10",
 "d2": "2027-04-25",
 "drive": 0
 },
 {
-"title": "Рождественская ярмарка на автовокзале",
-"about": "рождественская ярмарка ремесленников и домашних производителей",
-"cat": "folk",
-"time": "12:00",
-"venue": "Рижский международный автовокзал",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latvii",
-"free": true,
-"summary": "Ярмарка работает в здании Рижского международного автовокзала на первом этаже. Состав торговцев и ассортимент товаров регулярно меняются.",
-"d1": "2026-12-10",
-"d2": "2026-12-20",
-"drive": 0
-},
-{
-"title": "Встреча с Рождественским дедушкой",
-"about": "встреча с Рождественским дедушкой в торговом центре",
-"cat": "mall",
-"venue": "Akropole Riga",
-"city": "Рига",
-"link": "https://akropoleriga.lv/notikumu/satiec-ziemassvetku-veciti/",
-"d1": "2026-12-11",
-"d2": "2026-12-23",
-"drive": 0
-},
-{
-"title": "Рождественская ярмарка на Кипсале",
-"about": "трёхдневная ярмарка с более чем 400 продавцами",
-"cat": "folk",
-"time": "12:00",
-"venue": "Starptautiskais izstāžu centrs Ķīpsalā, Ķīpsalas iela 8",
-"city": "Рига",
-"link": "https://www.delfi.lv/life/56010800/notikumi/120145035/svetku-burvibai-ir-adrese-viena-karte-apkopoti-ziemassvetku-pasakumi-visa-latvija",
-"free": true,
-"summary": "Трёхдневная ярмарка с более чем 400 продавцами, вход бесплатный. Пт 12:00–20:00, сб 9:00–20:00, вс 9:00–19:00.",
-"d1": "2026-12-11",
-"d2": "2026-12-13",
-"drive": 0
-},
-{
-"title": "22-й день рождения издательства «Liels un mazs»",
-"about": "семейный праздник издательства в галерее",
-"cat": "family",
-"venue": "galerija “Istaba”",
-"city": "Рига",
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/kultura-berniem/02.12.2026-izradei-kaka-un-pavasaris-tapusi-ipasa-versija-istabas-ziemassvetku-programmai.a674328/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"free": true,
-"summary": "Празднование 22-летия издательства «Liels un mazs»: угощение украинским борщом, встреча с Pūkainītis и совместная творческая мастерская с иллюстратором Элиной Браслиной.",
-"d1": "2026-12-12",
-"d2": "2026-12-12",
-"drive": 0
-},
-{
-"title": "Рождественская ярмарка",
-"about": "рождественская ярмарка в выходные",
-"cat": "folk",
-"city": "Алуксне",
-"link": "https://aluksniesiem.lv/sabiedriba/aluksne-jau-saja-nedelas-nogale-notiks-ziemassvetku-tirdzins/",
-"d1": "2026-12-12",
-"d2": "2026-12-13",
-"drive": 175
-},
-{
-"title": "Рождественская ярмарка в квартале Калнциема",
-"about": "рождественская ярмарка ремесленников и фермеров",
-"cat": "folk",
-"time": "10:00",
-"venue": "квартал Калнциема",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latvii",
-"free": true,
-"summary": "Ярмарка ремесленников, фермеров и домашних производителей среди отреставрированных деревянных домов XIX века. Есть выставка современной керамики. Вход бесплатный.",
-"d1": "2026-12-12",
-"d2": "2026-12-12",
-"drive": 0
-},
-{
-"title": "Рождественская ярмарка на Домской площади",
-"about": "рождественская ярмарка в Старой Риге",
-"cat": "folk",
-"time": "10:00",
-"venue": "Домская площадь",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latvii",
-"summary": "Товары латвийских ремесленников и домашних производителей: деревянные игрушки, носки, украшения, свечи, мёд и деликатесы. Ярмарка продлится до 3 января 2027 года.",
-"d1": "2026-12-12",
-"d2": "2027-01-03",
-"drive": 0
-},
-{
-"title": "Рождественская ярмарка с концертом в Ропажи",
-"about": "ярмарка мастеров, концерт, детские мастерские",
-"cat": "folk",
-"time": "10:00",
-"venue": "Ropažu Kultūras centrs",
-"city": "Ропажи",
-"link": "https://jauns.lv/raksts/zinas/740787-ropazos-norisinasies-ziemassvetku-tirdzins-ar-svetku-koncertu-un-aktivitatem-visai-gimenei",
-"free": true,
-"summary": "Ярмарка местных ремесленников и производителей, праздничный концерт, творческие мастерские для детей и встреча с Санта-Клаусом. Программа 10:00–14:00.",
-"d1": "2026-12-13",
-"d2": "2026-12-13",
+"title": "Фестиваль света в Юрмале",
+"about": "фестиваль света под открытым небом",
+"cat": "city",
+"city": "Юрмала",
+"link": "https://sejas.tvnet.lv/8596234/foto-jurmala-ieradies-ziemassvetku-vecitis-dzintaru-mezaparka-atklats-svetku-namins",
+"summary": "Световые инсталляции, видеопроекции, лазерные шоу, новогодняя прогулка с ёлочками и мероприятия для всей семьи. Работает до 10 января.",
+"d1": "2026-12-17",
+"d2": "2027-01-10",
 "drive": 35
 },
 {
-"title": "Рождественская ярмарка на вилле фон Стрицкого",
-"about": "рождественская ярмарка на вилле",
+"title": "Рождественская ярмарка Baltic Expo",
+"about": "рождественская ярмарка на Кипсале",
 "cat": "folk",
-"time": "11:00",
-"venue": "вилла фон Стрицкого",
+"venue": "Ķīpsala",
 "city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741740-bolee-20-rozdestvenskix-iarmarok-za-odni-vyxodnye-vybiraem-kuda-poexat-v-latvii",
-"price": "€ 40",
-"age": "от 2 до 3 лет",
-"summary": "Ярмарка на вилле фон Стрицкого по адресу Аристида Бриана, 9.",
-"d1": "2026-12-13",
-"d2": "2026-12-13",
+"link": "https://jauns.lv/raksts/zinas/742269-foto-kipsala-sacies-ziemassvetku-tirdzins-baltic-expo",
+"summary": "На Кипсале открылась рождественская ярмарка «Baltic Expo». Программа и время работы в источнике не указаны.",
+"d1": "2026-12-17",
+"d2": "2026-12-17",
 "drive": 0
 },
 {
-"title": "Уличный концерт Sunny Groove Dixie и гнома Шмаукстиньша",
-"about": "праздничный уличный концерт, джаз и гном",
-"cat": "city",
-"time": "15:00",
-"venue": "парк Эбельмуйжас",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741415-kuda-sxodit-v-rige-v-trete-voskresene-adventa-programma-prazdnicnyx-meropriiatii",
-"summary": "В парке Эбельмуйжас музыканты Sunny Groove Dixie и гном Шмаукстиньш порадуют собравшихся и случайных прохожих.",
-"d1": "2026-12-13",
-"d2": "2026-12-13",
-"drive": 0,
-"tip": "Живая джазовая музыка в парке и сказочный гном — малышу будет что послушать и посмотреть, а потанцевать можно прямо на месте. Концерт в 15:00 в Риге, так что не придётся далеко ехать. Оденьте малыша теплее в слои, возьмите термос с тёплым питьём и сидушку для коляски."
+"title": "Домик Санта-Клауса в лесопарке Дзинтари",
+"about": "сезонный праздник с Дедом Морозом и ярмаркой",
+"cat": "folk",
+"time": "16:00",
+"venue": "Dzintaru mežaparks",
+"city": "Юрмала",
+"link": "https://sejas.tvnet.lv/8596234/foto-jurmala-ieradies-ziemassvetku-vecitis-dzintaru-mezaparka-atklats-svetku-namins",
+"summary": "Встречи с Санта-Клаусом и рождественскими эльфами, творческие мастерские, игры, концерты и свёртки. В выходные работает с 16:00 до 21:00, в будние дни с 18:00 до 21:00, закрыт 24, 25 и 31 декабря и 1 января.",
+"d1": "2026-12-17",
+"d2": "2027-01-03",
+"drive": 35
 },
 {
-"title": "Затонувшие замки",
-"about": "семейная выставка с аудиогидом",
-"cat": "exhibition",
-"venue": "Veldze",
+"title": "Рождественская страна в поместье Пакруойис",
+"about": "новогодний фестиваль в усадьбе",
+"cat": "castle",
+"venue": "Pakrojas muiža",
+"city": "Пакруойис",
+"link": "https://www.lsm.lv/raksts/kultura/muzika/04.12.2026-starp-ziemassvetkiem-un-liviem-koncertu-ieteikumi-skanigakai-nedelas-nogalei.a674753/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"summary": "Рождественская страна в усадьбе: ледовые шоу, домики гномов, почта Деда Мороза, карусель, встречи с Дедами Морозами из разных стран; вечером работают световые и лазерные шоу.",
+"d1": "2026-12-18",
+"d2": "2027-01-03",
+"tip": "В «Рождественской стране» малышу будет на что смотреть: карусель, домики гномов, ледовые шоу и огни. Приходите днём, пока малыш бодр и не хочет спать, а на вечерние световые и лазерные шоу лучше не оставаться: они громкие и яркие. Оденьте ребёнка теплее и возьмите комбинезон и сменные носочки: на улице +2…+4° и может быть сыро."
+},
+{
+"title": "Рождественская ярмарка домашних производителей в Валке и Валге",
+"about": "Рождественская ярмарка с катанием на санях",
+"cat": "folk",
+"time": "16:00",
+"venue": "центральная площадь",
+"city": "Валка",
+"link": "https://rus.jauns.lv/article/afisha/742494-kak-v-zimnei-skazke-na-granice-latvii-i-estonii-mozno-budet-besplatno-prokatitsia-na-konnyx-saniax",
+"summary": "Ярмарка домашних производителей из Латвии и Эстонии с подарками, горячим чаем и имбирными пряниками. С 17:00 до 19:00 можно бесплатно прокатиться на конных санях.",
+"d1": "2026-12-18",
+"d2": "2026-12-18",
+"drive": 140
+},
+{
+"title": "Рождественский ужин в цирке",
+"about": "семейное цирковое шоу с акробатами",
+"cat": "family",
+"time": "18:30",
+"venue": "Rīgas cirks",
 "city": "Рига",
-"link": "https://rus.lsm.lv/statja/kultura/kultura/09.12.2026-tri-pokoleniia-i-cetyrnadcat-zatonuvsix-zamkov-teatralnaia-truppa-kvadrifrons-priglasaet-na-semeinuiu-vystavku-s-istoriiami.a675405/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"summary": "Самостоятельный маршрут с аудиогидом по 14 помещениям подвалов бывшей фабрики Veldze: произведения искусства и истории о затонувших замках.",
-"d1": "2026-12-16",
-"d2": "2026-12-16",
+"link": "https://cirks.lv/biletes/ziemassvetku-dzires-cirka/",
+"summary": "Семейное цирковое шоу о рождественском застолье с акробатами, жонглёрами и клоуном. Показы проходят с 18 декабря по 10 января.",
+"d1": "2026-12-18",
+"d2": "2027-01-10",
 "drive": 0
 },
 {
-"title": "Рождественская ярмарка на Рижской улице",
-"about": "Рождественская ярмарка с деликатесами и подарками",
+"title": "Зимнее солнцестояние с вытягиванием бревна",
+"about": "традиционный зимний праздник с ремёслами",
 "cat": "folk",
 "time": "10:00",
-"venue": "улица Ригас",
-"city": "Даугавпилс",
-"link": "https://rus.jauns.lv/article/afisha/741084-daugavpils-gotovitsia-k-prazdnicnoi-iarmarke-i-otkrytiiu-elocnyx-bazarov",
-"summary": "Торговцы из разных регионов Латвии и зарубежья продают деликатесы, сувениры, украшения и работы ремесленников. Ярмарка работает с 10:00 до 16:00.",
+"venue": "Ventspils library",
+"city": "Вентспилс",
+"link": "https://sodiena.lv/en/events/ziemas-saulgriezu-svinibas-ar-tradicionalo-bluka-vilksanu-7c27b1",
+"summary": "Празднование зимнего солнцестояния с традиционным вытягиванием бревна на площади Мельницы в 12:00.",
 "d1": "2026-12-19",
 "d2": "2026-12-19",
-"drive": 180
+"drive": 150
 },
 {
-"title": "Рождественская ярмарка в квартале Калнциема",
-"about": "рождественская ярмарка с ремесленниками и угощениями",
-"cat": "folk",
-"time": "10:00",
-"venue": "квартал Калнциема",
-"city": "Рига",
-"link": "https://rus.jauns.lv/article/afisha/741117-ne-sidite-doma-v-etu-subbotu-13-interesnyx-meropriiatii-v-rige-i-drugix-gorodax-latvii",
-"free": true,
-"summary": "Изделия местных дизайнеров и ремесленников, праздничные угощения и глинтвейн во дворе деревянных домов XIX века.",
-"d1": "2026-12-19",
-"d2": "2026-12-19",
-"drive": 0
-},
-{
-"title": "Зимнее солнцестояние: вечер полена",
-"about": "праздник в музее под открытым небом",
+"title": "Зимнее солнцестояние: вечер поленьев в музее",
+"about": "традиционный праздник в музее под открытым небом",
 "cat": "folk",
 "time": "11:00",
 "venue": "The Ethnographic Open-Air Museum of Latvia",
 "city": "Рига",
-"link": "https://kusmillal.ee/e/08bd50a1-810c-49b5-95f9-815adb679254",
-"summary": "Праздник зимнего солнцестояния (вечер полена) в Этнографическом музее под открытым небом. Программа начинается в 11:00.",
+"link": "https://www.kidgo.lv/events/bluka-vilksana-1793877295889-2",
+"summary": "Праздник зимнего солнцестояния в Этнографическом музее под открытым небом, программа начинается в 11:00.",
 "d1": "2026-12-19",
 "d2": "2026-12-19",
+"drive": 0
+},
+{
+"title": "Рождественский экспресс",
+"about": "Бесплатный рождественский праздник с Дедом Морозом",
+"cat": "folk",
+"time": "16:00",
+"venue": "возле Народного дома",
+"city": "Вецумниеки",
+"link": "https://rus.jauns.lv/article/afisha/742295-riga-vpervye-na-marsrute-rozdestvenskogo-ekspressa-gde-i-kogda-detei-zdut-besplatnye-razvleceniia-i-podarki",
+"free": true,
+"summary": "Праздничная программа под открытым небом: игры, встречи со сказочными персонажами и Дедом Морозом, музыка и сладкие подарки. Длится около полутора часов.",
+"d1": "2026-12-19",
+"d2": "2026-12-19"
+},
+{
+"title": "Зимнее солнцестояние в саду Малой гильдии",
+"about": "фольклорный праздник солнцестояния, бесплатно",
+"cat": "folk",
+"time": "12:00",
+"venue": "Mazās ģildes dārzs",
+"city": "Рига",
+"link": "https://www.mammamuntetiem.lv/zinas/kur-sodien-atpusties/67147/bluki-vecriga-vares-vilkt-pat-divreiz",
+"free": true,
+"summary": "Фольклорная группа «Vilcenes» приглашает отметить зимнее солнцестояние: песни, традиционные игры и угощения. Вход бесплатный.",
+"d1": "2026-12-20",
+"d2": "2026-12-20",
+"drive": 0
+},
+{
+"title": "Рождественский экспресс",
+"about": "Бесплатный рождественский праздник с Дедом Морозом",
+"cat": "folk",
+"time": "16:00",
+"venue": "возле Дома культуры",
+"city": "Иецава",
+"link": "https://rus.jauns.lv/article/afisha/742295-riga-vpervye-na-marsrute-rozdestvenskogo-ekspressa-gde-i-kogda-detei-zdut-besplatnye-razvleceniia-i-podarki",
+"free": true,
+"summary": "Праздничная программа под открытым небом: игры, встречи со сказочными персонажами и Дедом Морозом, музыка и сладкие подарки. Длится около полутора часов.",
+"d1": "2026-12-20",
+"d2": "2026-12-20",
+"drive": 50
+},
+{
+"title": "Mazuļu skoliņa",
+"about": "занятие «мама + малыш» с педагогом",
+"cat": "mom",
+"time": "11:00",
+"city": "Рига",
+"link": "https://maminuklubs.lv/vecaku-skola/mazulu-skolina-14260/",
+"price": "€20",
+"summary": "Занятие для мам с малышами длительностью один час; ведёт педагог Кития Келлия Шталтмане.",
+"d1": "2026-12-23",
+"d2": "2026-12-23",
 "drive": 0,
-"tip": "Праздник под открытым небом в музее: простор, можно ходить и смотреть на старинные деревянные постройки и, возможно, на живой огонь. Приходите к началу в 11:00, пока малыш бодр, и берите тёплый комбинезон, запасные варежки и перекус. Дорога по Риге недлинная."
+"tip": "Часовое занятие «мама + малыш» подходит для возраста 1 год 4 месяца: музыка, движение и игры рядом с мамой. Всё проходит в помещении, так что дождь и +2…+4° не помешают. Возьмите сменную одежду и любимую игрушку, а место лучше забронировать заранее."
+},
+{
+"title": "Mazuļu skoliņa",
+"about": "занятие «мама + малыш» с педагогом",
+"cat": "mom",
+"time": "11:00",
+"city": "Рига",
+"link": "https://maminuklubs.lv/vecaku-skola/schedule/25964/",
+"price": "€20",
+"summary": "Занятие для мам с малышами длительностью один час; ведёт педагог Кития Келлия Шталтмане.",
+"d1": "2026-12-30",
+"d2": "2026-12-30",
+"drive": 0
 }
 ]
 },
@@ -10102,13 +10077,13 @@
 "https://rus.jauns.lv/article/novosti/742554-den-rozdeniia-zakoncilsia-v-bolnice-pod-rigoi-perevernulsia-avtomobil-molodoi-devuski"
 ],
 "tips_debug": {
-"date": "2026-12-10",
+"date": "2026-12-17",
 "tries": [
 {
 "model": "claude-sonnet-5-5",
 "objects": 2,
 "picked": 2,
-"answer": "[{\"week\":1,\"n\":16,\"why\":\"Живая джазовая музыка в парке и сказочный гном — малышу будет что послушать и посмотреть, а потанцевать можно прямо на месте. Концерт в 15:00 в Риге, так что не придётся далеко ехать. Оденьте малыша теплее в слои, возьмите термос с тёплым питьём и сидушку для коляски.\"},{\"week\":2,\"n\":20,\"why\":\"Праздник под открытым небом в музее: простор, можно ходить и смотреть на старинные деревянные постройки и, возможно, на живой огонь. Приходите к началу в 11:00, пока малыш бодр, и берите тёплый комбинезон, запасные варежки и перекус. Дорога по Риге недлинная.\"}]"
+"answer": "[{\"week\":1,\"n\":16,\"why\":\"Часовое занятие «мама + малыш» подходит возрасту 1 год 4 месяца: музыка, движение и игры рядом с мамой. Всё проходит в помещении, так что дождь и +2…+4° не помешают. Возьмите сменную одежду и любимую игрушку, а место лучше записать заранее.\"},{\"week\":2,\"n\":8,\"why\":\"В «Рождественской стране» малышу будет на что смотреть: карусель, домики гномов, ледовые шоу и огни. Приходите днём, пока малыш бодр и не хочет спать, а на вечерние световые и лазерные шоу лучше не оставаться: они громкие и яркие. Оденьте ребёнка теплее и возьмите комбинезон и сменные носочки: на улице +2…+4"
 }
 ]
 },
@@ -10568,6 +10543,12 @@
 "text": "Vairāk informācijas 30.12.26 20:00 JAUNGADA SVĒTKU KONCERTS AR ŅIKITU OSIPOVU! HAMLETS Izpārdots",
 "src": "https://ticketshop.lv/lv/categories/1",
 "seen": "2026-12-16"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108492",
+"text": "no 10,00 EUR 19.12.26 20:00 Alternatīvie pirmssvētki: ELĪZA DAINE | BĒDU BRĀĻI | DŪMU ZĀRKA ZĒNI 1983",
+"src": "https://ticketshop.lv/lv/categories/1",
+"seen": "2026-12-17"
 }
 ],
 "watch_errors": {},
