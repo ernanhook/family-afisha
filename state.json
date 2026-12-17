@@ -82,14 +82,6 @@
 },
 "portal_queue": [
 {
-"link": "https://rus.lsm.lv/statja/kultura/teatr/02.12.2026-nacionalnyi-teatr-priglasaet-na-novogodniuiu-koncertnuiu-postanovku-cvetok-paporotnika-zimnei-nociu.a674434/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Национальный театр приглашает на новогоднюю концертную постановку «Цветок папоротника зимней ночью»",
-"summary": "В Национальном театре готовится концертная постановка Papardes zieds ziemas naktī в режиссуре Марии Берзини: таинственность зимней ночи достигнет в ней кульминации в жизнерадостном праздничном торжестве — от рождественской тишины до радости встречи Нового года. Как сообщили в театре, концерт будет и",
-"pub": "2026-12-02",
-"source": "rus.lsm.lv",
-"score": 5
-},
-{
 "link": "https://jauns.lv/raksts/zinas/740910-ziemassvetku-klasika-jaunas-skanas-liepajas-lielaja-dzintara-koncertes-rolands-ce-alise-haijima-un-gospelkoris",
 "title": "Ziemassvētku klasika jaunās skaņās – Liepājas “Lielajā dzintarā” koncertēs rolands če, Alise Haijima un gospeļkoris",
 "summary": "Liepājas koncertzāles “Lielais dzintars” Lielajā zālē 19. decembrī plkst. 18.00 gaidāms svētku ieskaņas koncerts “Ziemassvētku gospelis. Gaismas atgriešanās”. Klausītājiem skaistākās Ziemassvētku melodijas ar gospeļmūzikas enerģiju dāvās Eiropas čempioni – Rīgas Doma kora skolas gospeļkoris diriģent",
@@ -4880,9 +4872,20 @@
 "pub": "2026-12-16",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://pmo.ee/8602739",
+"title": "Ieeja tikai brīvajiem: \"Singles Only\" Jaungada ballīte pulcēs simtiem brīvu cilvēku",
+"summary": "31. decembrī Rīgā, Tallinas kvartāla \"Angārā\" notiks \"Singles Only New Year’s Party\". Tā būs Jaungada sagaidīšana ar mūziku, dejām un labu kompāniju, tikai ar vienu atšķirību - visi pasākuma viesi ir brīvi un atvērti iepazīties ar citiem cilvēkiem.",
+"pub": "2026-12-16",
+"source": "tvnet.lv",
+"score": 4
 }
 ],
-"portal_errors": {},
+"portal_errors": {
+"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
+"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
+},
 "places_history": [
 [
 "2026-11-12",
@@ -10110,18 +10113,6 @@
 ]
 },
 "watch_queue": [
-{
-"link": "https://ticketshop.lv/lv/events/108493",
-"text": "no 13,00 EUR 17.02.27 19:30 HANGOVER IN MINSK (DSBM/POST BLACK), S.A.D., PRIESTROT Melnā Piektdiena",
-"src": "https://ticketshop.lv/lv",
-"seen": "2026-11-25"
-},
-{
-"link": "https://ticketshop.lv/lv/events/108492",
-"text": "no 10,00 EUR 19.12.26 20:00 Alternatīvie pirmssvētki: ELĪZA DAINE | BĒDU BRĀĻI | DŪMU ZĀRKA ZĒNI 1983",
-"src": "https://ticketshop.lv/lv",
-"seen": "2026-11-25"
-},
 {
 "link": "https://ticketshop.lv/lv/events/108499",
 "text": "no 7,00 EUR 04.12.26 22:00 Dance Party Nova Concert Hall",
