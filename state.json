@@ -92,38 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://pmo.ee/8595783",
-"title": "Februārī jau 15. reizi notiks festivāls \"Saxophonia\"",
-"summary": "No 2027. gada 10. līdz 21. februārim jau 15. reizi notiks starptautiskais saksofonmūzikas festivāls \"Saxophonia\". Septiņos festivāla koncertos varēs dzirdēt gan izcilus Latvijas mūziķus, gan saksofonistus no Čīles, Kanādas, Beļģijas un Francijas.",
-"pub": "2026-12-04",
-"source": "tvnet.lv",
-"score": 12
-},
-{
-"link": "https://pmo.ee/8594159",
-"title": "No našķiem līdz delikatesēm: ko atradīsi \"Baltic Expo\" Ziemassvētku tirdziņa \"Receptes.lv\" zonā",
-"summary": "No 11. līdz 13. decembrim Starptautiskajā izstāžu centrā Ķīpsalā norisināsies Baltijā lielākais Ziemassvētku tirdziņš \"Baltic EXPO\", kur īpaša vieta atvēlēta ēdienu tirgotājiem, kas pulcēti īpašā \"Receptes.lv\" zonā.",
-"pub": "2026-12-04",
-"source": "tvnet.lv",
-"score": 10
-},
-{
-"link": "https://pmo.ee/8595901",
-"title": "Трамп: Путин, скорее всего, не примет участия в саммите G20 во Флориде",
-"summary": "Ожидается, что российский диктатор Владимир Путин не примет участия в саммите G20, который пройдет в этом месяце в американском штате Флорида, заявил в пятницу, 4 декабря, президент США Дональд Трамп, отметив, что Москва направит представителя высокого ранга.",
-"pub": "2026-12-04",
-"source": "rus.tvnet.lv",
-"score": 4
-},
-{
-"link": "https://pmo.ee/8594162",
-"title": "На Эспланаде откроется общественный каток",
-"summary": "Общественный каток в парке Эспланада в Риге откроется в понедельник, 7 декабря, в 11:00, сообщили в Рижской думе.",
-"pub": "2026-12-04",
-"source": "rus.tvnet.lv",
-"score": 4
-},
-{
 "link": "https://pmo.ee/8595788",
 "title": "Россия нашла новую возможность вернуться в международный хоккей",
 "summary": "Россия сделала очередной шаг на пути к возвращению в международный хоккей - сборная страны заявлена на зимнюю Универсиаду, которая пройдет в январе в Китае.",
@@ -4890,6 +4858,38 @@
 "pub": "2026-12-17",
 "source": "la.lv",
 "score": 8
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/743042-foto-video-pauls-marhilevics-un-citas-muzikas-personibas-apmekle-latvijas-radio-bigbenda-60-gadu-jubileju",
+"title": "FOTO, VIDEO: Pauls, Marhilēvičs un citas mūzikas personības apmeklē Latvijas Radio Bigbenda 60 gadu jubileju",
+"summary": "Ceturtdienas vakarā Rīgas Kongresu namā ar vērienīgu koncertu savu 60 gadu jubileju atzīmēja Latvijas Radio bigbends.",
+"pub": "2026-12-17",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://www.apollo.lv/8603780/uzkrasot-lupas-un-pargulet-ar-viru-godigs-stasts-par-izdegsanu-ziemassvetkos",
+"title": "\"Uzkrāsot lūpas un pārgulēt ar vīru.\" Godīgs stāsts par izdegšanu Ziemassvētkos",
+"summary": "\"Man atstāstīja darba klačas par manu darba nespējas atvaļinājumu,\" saka Adriana. Dāmas darbā runājot: nojūdzās, nabadzīte – un tieši uz Ziemassvētkiem.",
+"pub": "2026-12-17",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://rus.tvnet.lv/8603330/pervyy-vizit-kulbergsa-v-teatr-chehova-deystvitelno-li-zriteli-zhdali-opazdyvayushchego-premera",
+"title": "Первый визит Кулбергса в Театр Чехова: действительно ли зрители ждали опаздывающего премьера?",
+"summary": "4 декабря на Большой сцене Рижского русского театра имени Михаила Чехова состоялась премьера спектакля \"Жизнь есть сон\" по мотивам одноименной пьесы Педро Кальдерона. Однако наибольшее внимание в публичном пространстве привлекла не сама постановка - некоторые СМИ со ссылкой на журнал Privātā Dzīve с",
+"pub": "2026-12-17",
+"source": "rus.tvnet.lv",
+"score": 6
+},
+{
+"link": "https://www.apollo.lv/8603454/uz-skatuves-atdzivosies-zakisu-pirtina-un-citas-iemilotas-latviesu-multfilmas",
+"title": "Uz skatuves atdzīvosies \"Zaķīšu pirtiņa\" un citas iemīļotas latviešu multfilmas",
+"summary": "20. un 21. decembrī Nacionālās Mākslu vidusskolas Emīla Dārziņa koncertzālē Rīgā būs skatāms Rīgas Doma meiteņu kora TIARA koncertuzvedums \"Gribas drusku pablēņoties\", kurā skanēs vairāku paaudžu iemīļotas latviešu animācijas filmu dziesmas.",
+"pub": "2026-12-17",
+"source": "apollo.lv",
+"score": 4
 }
 ],
 "portal_errors": {},
@@ -10088,12 +10088,6 @@
 ]
 },
 "watch_queue": [
-{
-"link": "https://ticketshop.lv/lv/events/108499",
-"text": "no 7,00 EUR 04.12.26 22:00 Dance Party Nova Concert Hall",
-"src": "https://ticketshop.lv/lv",
-"seen": "2026-11-26"
-},
 {
 "link": "https://ticketshop.lv/lv/events/108504",
 "text": "no 15,00 EUR 29.12.26 15:00 Eglītes gājiens. Jaungada spēle Art Ambar",
