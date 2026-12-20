@@ -92,14 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://www.la.lv/gribu-nocirst-meza-egliti-bet-prieksa-lvm-zime-vai-drikstu-cirst",
-"title": "Gribu nocirst mežā eglīti, bet priekšā LVM zīme. Vai drīkstu cirst?",
-"summary": "AS “Latvijas valsts meži” (LVM) apsaimniekotajās teritorijās katra ģimene arī šogad, gatavojoties gada nogales svētkiem, var nocirst vienu Ziemassvētku eglīti, liecina uzņēmuma publiskotā informācija. Kompānijā norāda, ka svētku eglīti var doties meklēt tikai LVM apsaimniekotajos mežos Latvijas teri",
-"pub": "2026-12-06",
-"source": "la.lv",
-"score": 8
-},
-{
 "link": "https://www.la.lv/fotovideo-aizlugsim-par-visiem-latvijas-muzikiem-kam-sovakar-beidzas-karjera-fani-sajusma-par-ozola-verienigo-koncertu",
 "title": "FOTO,VIDEO. “Aizlūgsim par visiem Latvijas mūziķiem, kam šovakar beidzās karjera!” Fani sajūsmā par Ozola vērienīgo koncertu",
 "summary": "Repera Ozola jeb Ģirta Rozentāla lielkoncerts, kas norisinājās sestdien, 5. decembrī, izraisījis plašas diskusijas sociālajos tīklos. Kamēr vieni apmeklētāji vēl ilgi pēc koncerta nespēj rimties sajūsmā un uzskata, ka mūziķis pacēlis Latvijas koncertu kvalitātes latiņu līdz grūti sasniedzamam augstu",
@@ -4890,6 +4882,14 @@
 "pub": "2026-12-19",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://rus.tvnet.lv/8604742/ishchi-sebya-na-foto-prazdnichnoe-nastroenie-uzhe-zdes-v-rige-vstretili-legendarnyy-gruzovik-coca-cola",
+"title": "ИЩИ СЕБЯ НА ФОТО ⟩ Праздничное настроение уже здесь! В Риге встретили легендарный грузовик Coca-Cola",
+"summary": "Уже третий год подряд в Ригу приезжает легендарный рождественский грузовик Coca-Cola. На этот раз окунуться в атмосферу Рождества можно было возле торгового центра Spice. Смотрите фотографии с мероприятия и ищите на них себя!",
+"pub": "2026-12-19",
+"source": "rus.tvnet.lv",
+"score": 4
 }
 ],
 "portal_errors": {
@@ -10527,6 +10527,12 @@
 "link": "https://ticketshop.lv/lv/events/108488",
 "text": "no 38,00 EUR 15.01.27 19:00 VECAIS JAUNAIS GADS AR VERONIKU PLOTŅIKOVU UN ŅIKITU OSIPOVU! HAMLETS",
 "src": "https://ticketshop.lv/lv/categories/1",
+"seen": "2026-12-20"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108430",
+"text": "no 25,00 EUR 12.02.27 20:00 NIRVANA TRIBUTE | RĪGA Ready Hall",
+"src": "https://ticketshop.lv/lv",
 "seen": "2026-12-20"
 }
 ],
