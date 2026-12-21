@@ -92,22 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://www.lsm.lv/raksts/zinas/latvija/08.12.2026-latvija-pastiprina-kontroli-uz-robezas-ar-krieviju-skenes-visus-auto.a675291/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Latvija pastiprina kontroli uz robežas ar Krieviju – skenēs visus auto",
-"summary": "Valdība pēc Iekšlietu ministrijas priekšlikuma ievieš pastiprinātus robežkontroles pasākumus uz Latvijas un Krievijas robežas, uzdodot atbildīgajiem dienestiem par prioritāti noteikt drošības kontroli, nevis transportlīdzekļu caurplūdes ātrumu, informēja ministrijā.",
-"pub": "2026-12-08",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/muzika/08.12.2026-reperim-finkim-bus-atputas-un-izklaides-komplekss.a675274/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Reperim Fiņķim būs «Atpūtas un izklaides komplekss»",
-"summary": "8. decembra \"Muzikālās bankas\" viesis bija reperis un dziesmu autors Fiņķis. Viņš gada izskaņā parūpējies par virkni jaunumu – gatavojot albumu \"Atpūtas un izklaides komplekss\" izdoti jau trīs singli, kā arī izziņots līdz šim vērienīgākais mākslinieka koncerts, kas norisināsies \"Xiaomi Arēnā\" 2027. ",
-"pub": "2026-12-08",
-"source": "lsm.lv",
-"score": 4
-},
-{
 "link": "https://www.lsm.lv/raksts/zinas/latvija/08.12.2026-kompensejamo-zalu-apmaksai-sogad-joprojam-trukst-22-miljonu-eiro.a675195/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "title": "Kompensējamo zāļu apmaksai šogad joprojām trūkst 22 miljonu eiro",
 "summary": "Kompensējamo medikamentu apmaksai šogad arī pēc papildu finansējuma novirzīšanas trūks 22,1 miljons eiro, liecina Veselības ministrijas (VM) aplēses. Valdība otrdien, 8. decembrī, atbalstīja 6,14 miljonu eiro pārdali veselības nozares budžetā, tostarp teju miljonu eiro novirzot kompensējamo zāļu apm",
@@ -4890,12 +4874,25 @@
 "pub": "2026-12-20",
 "source": "la.lv",
 "score": 12
+},
+{
+"link": "https://jauns.lv/raksts/zinas/743394-vienoti-sirsniba-labdaribas-akcija-engeli-par-latviju-saziedoti-726-996-eiro",
+"title": "Vienoti sirsnībā! Labdarības akcijā “Eņģeļi pār Latviju” saziedoti 726 996 eiro",
+"summary": "Sirsnīgi priekšnesumi, aizkustinoši bērnu stāsti un tūkstošiem cilvēku vēlme palīdzēt svētku laikā vienoja Latviju sirsnībā. Labdarības akcijas “Eņģeļi pār Latviju” svinīgajā koncertā tika izziņots, ka bērnu veselības atbalstam kopīgi saziedoti 726 996,40 eiro. Šie līdzekļi palīdzēs vismaz 300 bērni",
+"pub": "2026-12-20",
+"source": "jauns.lv",
+"score": 10
+},
+{
+"link": "https://jauns.lv/raksts/zinas/743377-tava-atvalinajuma-fotografija-var-palidzet-krapniekiem-iztuksot-bankas-kontu",
+"title": "Tava atvaļinājuma fotogrāfija var palīdzēt krāpniekiem iztukšot bankas kontu",
+"summary": "Tuvojoties svētku brīvdienām, daudzi plāno ceļojumus un gatavojas dalīties ar atpūtas fotogrāfijām sociālajos medijos. Taču nevainīgs attēls ar restorāna interjeru, viesnīcu vai kādu ievērojamu objektu var atklāt vairāk, nekā sākotnēji šķiet. Ar mākslīgā intelekta (MI) palīdzību krāpnieki spēj notei",
+"pub": "2026-12-20",
+"source": "jauns.lv",
+"score": 3
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
 [
 "2026-11-19",
@@ -10214,6 +10211,36 @@
 "text": "no 25,00 EUR 12.02.27 20:00 NIRVANA TRIBUTE | RĪGA Ready Hall",
 "src": "https://ticketshop.lv/lv",
 "seen": "2026-12-20"
+},
+{
+"link": "https://ticketshop.lv/lv/events/107522",
+"text": "no 55,00 EUR 29.01.27 19:00 The Rasmus | Riga Palladium",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-21"
+},
+{
+"link": "https://ticketshop.lv/lv/events/107074",
+"text": "no 40,00 EUR 01.03.27 19:00 WHITECHAPEL (USA) / SYLOSIS (UK) / 200 Stab Wounds (USA) / Tribal Gaze (Usa) READY koncertzāle",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-21"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108000",
+"text": "no 15,00 EUR 10.07.27 15:00 BALTIC INTERNATIONAL AIRSHOW 2027 - THE SOUND OF SPEED Spilve Airport",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-21"
+},
+{
+"link": "https://ticketshop.lv/lv/events/107405",
+"text": "no 55,00 EUR 17.04.27 16:00 Nurme Springs 2027 Craft Beer Festival Hanzas Perons",
+"src": "https://ticketshop.lv/lv/categories/3",
+"seen": "2026-12-21"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108223",
+"text": "no 50,00 EUR 04.06.27 15:00 Zobens un Lemess 2027 Bauskas Pilskalna Estrāde",
+"src": "https://ticketshop.lv/lv/categories/3",
+"seen": "2026-12-21"
 }
 ],
 "watch_errors": {},
