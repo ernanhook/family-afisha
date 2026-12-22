@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.5657167999999996,
-"calls": 107
+"cost": 0.5664575999999996,
+"calls": 108
 },
 "last_digest": "2026-12-17",
 "shown_ongoing": {
@@ -91,222 +91,6 @@
 "count": 18
 },
 "portal_queue": [
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/vesture/10.12.2026-slepenas-kazas-rupnicu-slava-un-kolhoza-ikdiena-izstade-apkopotas-padomju-laiku-atminas-latgale-un-selija.a675470/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Slepenas kāzas, rūpnīcu slava un kolhoza ikdiena: izstādē apkopotas padomju laiku atmiņas Latgalē un Sēlijā",
-"summary": "Kāds bija padomju laiks 60.–70. gados Latgalē un Sēlijā ne tikai avīžu virsrakstos, oficiālajos lēmumos un statistikas datos, bet cilvēku ikdienā, ģimenēs un atmiņās? Daugavpils Universitātes Mutvārdu vēstures centrs 23 gadu laikā apkopojis ap 1400 interviju, un daļa no šīm mutvārdu liecībām tagad p",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/teatr/10.12.2026-rozdestvo-prixodit-v-teatr-obzor-teatralnyx-novostei.a675528/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Рождество приходит в театр. Обзор театральных новостей",
-"summary": "Рождественский сезон и Новый год в некоторых театрах связаны с особыми постановками, которые идут только в праздничный период, поскольку их содержание напрямую связано с зимними праздниками. Например, Латвийский кукольный театр подготовил сразу две премьеры, которые можно увидеть фактически только в",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 10
-},
-{
-"link": "https://rus.lsm.lv/statja/krugozor/istorija/10.12.2026-tainye-svadby-slava-zavodov-i-kolxoznye-budni-v-latgalii-i-selii-sobrali-vospominaniia-o-sovetskom-vremeni.a675495/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Тайные свадьбы, слава заводов и колхозные будни: в Латгалии и Селии собрали воспоминания о советском времени",
-"summary": "Каким был советский период 1960–1970-х годов в Латгалии и Селии — не только в газетных заголовках, официальных документах и статистике, но и в повседневной жизни людей, их семьях и воспоминаниях? За 23 года Центр устной истории Даугавпилсского университета собрал около 1400 интервью. Часть этих свид",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 6
-},
-{
-"link": "https://jauns.lv/raksts/zinas/741900-taupibas-pasakumi-varetu-skart-ari-lielos-duzus-saeima-atbalsta-amatpersonu-algu-iesaldesanu",
-"title": "Taupības pasākumi varētu skart arī lielos dūžus: Saeima atbalsta amatpersonu algu iesaldēšanu",
-"summary": "Saeima ceturtdien pirmajā lasījumā atbalstīja likuma grozījumus, kas paredz arī 2027. gadā iesaldēt valsts un pašvaldību institūciju amatpersonu un darbinieku bāzes mēnešalgas, kā arī nepaaugstināt publiskā sektora kapitālsabiedrību valdes un padomes locekļu atalgojumu.",
-"pub": "2026-12-10",
-"source": "jauns.lv",
-"score": 2
-},
-{
-"link": "https://jauns.lv/raksts/izklaide/741883-latviesu-kino-noverte-ari-pasaule-rezisore-laila-pakalnina-spanija-sanem-prestizo-apbalvojumu-zelta-erglis",
-"title": "Latviešu kino novērtē arī pasaulē: režisore Laila Pakalniņa Spānijā saņem prestižo apbalvojumu \"Zelta ērglis\"",
-"summary": "Latviešu kinorežisore Laila Pakalniņa 38. Agilaras kinofestivālā Spānijā saņēmusi starptautisko apbalvojumu \"Zelta ērglis\".",
-"pub": "2026-12-10",
-"source": "jauns.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/741853-iz-kitaia-za-sest-dnei-iz-latvii-za-tri-nedeli-pokupateli-vozmushheny-dostavkoi-mestnyx-magazinov",
-"title": "Из Китая за шесть дней, из Латвии - за три недели: покупатели возмущены доставкой местных магазинов",
-"summary": "В преддверии Рождества многие жители Латвии стараются заранее заказывать подарки и другие товары, чтобы не столкнуться с задержками почтовых отправлений в праздничный период. Однако в социальных сетях разгорелась дискуссия о том, почему покупки из-за границы порой доставляют быстрее, чем товары, зак",
-"pub": "2026-12-10",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/741855-rizskii-grinc-vysel-na-oxotu-muzcina-s-noznicami-ukral-elku-priamo-u-vxoda-v-burgernuiu",
-"title": "Рижский Гринч вышел на охоту: мужчина с ножницами украл елку прямо у входа в бургерную",
-"summary": "Владельцы бургерной на улице Авоту в Риге решили создать особую праздничную атмосферу, украсив заведение как внутри, так и снаружи. Однако одному из прохожих рождественский декор, судя по всему, понравился настолько, что спустя всего три дня после установки он украл елку вместе с гирляндой, сообщает",
-"pub": "2026-12-10",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8590476",
-"title": "НАЙДИ СЕБЯ НА ФОТО ⟩ Смольянинов собрал полный зал: кто там был?",
-"summary": "9 декабря на сцене Digital Art House состоялась премьера мультимедийного спектакля \"Реки и улицы. Иосиф Бродский\", рожденного из истории любви Екатерины Ланской и Артура Смольянинова. Кто был на этом вечере, смотрите в нашем фотоотчете!",
-"pub": "2026-12-09",
-"source": "rus.tvnet.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8598942",
-"title": "Dombrava sniegs plašāku informāciju par situāciju saistībā ar Lietuvā aizturētajiem 120 migrantiem",
-"summary": "Iekšlietu ministrijā šodien plkst. 12 norisināsies preses konference, kurā iekšlietu ministrs Jānis Dombrava (NA) informēs par aktuālo situāciju saistībā ar trešdien Lietuvā aizturētajiem 120 migrantiem, aģentūru LETA informēja ministrijā.",
-"pub": "2026-12-10",
-"source": "apollo.lv",
-"score": 2
-},
-{
-"link": "https://pmo.ee/8598404",
-"title": "Tikšanās bez čata un kontaktinformācijas. Programmētājs Kristaps Roķis izstrādājis jaunu iepazīšanās lietotni",
-"summary": "Koncertzāle pilna cilvēku, mūzika skan, taču 23 gadus vecais programmētājs Kristaps Roķis pēkšņi saprot, ka jūtas viens. Viņš nav vienīgais, kurš pasākumu apmeklē bez kompānijas, kamēr kāds cits tajā pašā vakarā palicis mājās, jo nav ar ko iet. Tieši šī atziņa pamudināja viņu radīt iepazīšanās lieto",
-"pub": "2026-12-09",
-"source": "apollo.lv",
-"score": 4
-},
-{
-"link": "https://bb.lv/statja/kultura/2026/12/10/rozdestvenskii-master-klass-sostoitsia-v-letnem-dome-rainisa-i-aspazii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Рождественский мастер-класс состоится в летнем доме Райниса и Аспазии",
-"summary": "Рождественский мастер-класс «Рождественская суета в летнем домике Райниса и Аспазии» состоится 12 декабря в 11:00 в летнем домике Райниса и Аспазии в Юрмале.",
-"pub": "2026-12-10",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/10/k-veceru-rigu-nakroet-metel-latviiu-zdet-snegopad-i-silnyi-veter?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "К вечеру Ригу накроет метель: Латвию ждет снегопад и сильный ветер",
-"summary": "В четверг, 10 декабря, через Латвию пройдет зона снегопада, а ветер местами усилится до 17 метров в секунду. В Риге снег и метель ожидаются ближе к вечеру. При этом на западе Курземе будет значительно теплее, чем в остальных районах страны.",
-"pub": "2026-12-10",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/vacu-smaga-metala-legendas-accept-nakamvasar-koncertes-riga",
-"title": "Vācu smagā metāla leģendas „Accept” nākamvasar koncertēs Rīgā",
-"summary": "2027. gada 13. jūnijā koncertvietā „Wondersala” Rīgā uzstāsies vācu smagā metāla grupa „Accept” – viena no nozīmīgākajām Eiropas smagā metāla apvienībām, kurai bijusi būtiska loma šī mūzikas žanra attīstībā. Šogad grupa atzīmē savas darbības 50. gadadienu, izdodot īpašu jubilejas albumu, kura ieraks",
-"pub": "2026-12-10",
-"source": "la.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/foto-uz-vilnu-pec-svetku-sajutas-majup-ar-brinumiem-kabatas",
-"title": "FOTO. Uz Viļņu pēc svētku sajūtas, mājup – ar brīnumiem kabatās",
-"summary": "Kad pēdējo reizi ļāvi sev vienkārši baudīt Ziemassvētku gaidīšanas laiku? Bez steigas, domām par nepabeigtajiem darbiem, vēl nesarūpētajām dāvanām un pienākumiem, kuru decembrī, šķiet, kļūst tikai vairāk. Kad pēdējo reizi apstājies, lai papriecātos par izgaismotu pilsētas ieliņu, sasildītu nosalušās",
-"pub": "2026-12-10",
-"source": "la.lv",
-"score": 10
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/10.12.2026-artura-nigala-laikmetigas-dejas-izrade-kad-paradas-seja-mekle-fizisku-un-emocionalu-lidzsvaru.a675637/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Artūra Nīgaļa laikmetīgās dejas izrādē «Kad parādās seja» meklē fizisku un emocionālu līdzsvaru",
-"summary": "Vai attiecības ir iespējamas arī tad, ja starp cilvēkiem ir distance? Un kas notiek, kad divām būtnēm jāmācās sadzīvot apstākļos, kuros nav pat stabilas vietas, kur nostāties? \"Hanzas peronā\" pirmizrādi piedzīvojusi horeogrāfa Artūra Nīgaļa laikmetīgās dejas izrāde \"Kad parādās seja\". Tās centrā ir ",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 6
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/10.12.2026-katram-didzejam-pirmo-reizi-bus-sava-istabina-ielukojies-stikla-studija-labdaribas-maratona-dod-pieci-prieksvakara.a675581/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Katram dīdžejam pirmo reizi būs sava istabiņa. Ielūkojies stikla studijā labdarības maratona «Dod pieci!» priekšvakarā!",
-"summary": "Piektdien, 11. decembrī, sāksies labdarības maratons \"Dod pieci!\". No desmitiem rītā Āgenskalna tirgū darbosies ziedošanas punkts, kur par desmit eiro būs iespēja pašam izvēlēties gardu maltīti. 21.05 ar atklāšanas koncertu tiks dots starts darbam stikla studijā Doma laukumā. Bet vēl maratona priekš",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/10.12.2026-liepajnieces-darina-mikstas-mantinas-slimnicas-mazajiem-pacientiem.a675610/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Liepājnieces darina mīkstās mantiņas slimnīcas mazajiem pacientiem",
-"summary": "Iepriecināt katru bērnu, kurš atrodas slimnīcā, – tāds mērķis ir divām liepājniecēm, kuras šuj mīkstās rotaļlietas un nogādā tās Liepājas reģionālās slimnīcas \"Drosmes kastē\". Savā šūšanas darbnīcā viņas šogad darinājušas jau 160 dažādas mantas mazajiem pacientiem.",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/10.12.2026-laila-pakalnina-spanija-sanemusi-agilaras-isfilmu-festivala-starptautisko-goda-balvu.a675633/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Laila Pakalniņa Spānijā saņēmusi Agilaras īsfilmu festivāla starptautisko goda balvu",
-"summary": "Latviešu kinorežisore Laila Pakalniņa saņēmusi \"Zelta ērgļa\" apbalvojumu starptautiskajā 38. Agilaras īsfilmu kinofestivālā. Papildus īsfilmu godalgām, ko dažādās kategorijās piešķir festivāla žūrija, katru gadu Agilaras kinofestivālā pasniedz vairākus \"Zelta ērgļus\", kas tiek piešķirti izcilām kino",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 10
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/muzika/10.12.2026-grupa-juuly-kraj-nevis-davanas-bet-kopa-pavadito-laiku.a675564/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Grupa «JUULY» krāj nevis dāvanas, bet kopā pavadīto laiku",
-"summary": "10. decembra \"Muzikālās bankas\" viesi bija grupas \"JUULY\" dalībnieki – Kristers Ķeveris, Aivars Lietaunieks un Undis Sprūdžs. Grupa sagaida svētku laiku ar jaunu singlu \"Tavas minūtes krāt\" – dziesmu par tiem Ziemassvētkiem, kuros svarīgākais nav tas, kas atrodas zem eglītes, bet gan cilvēks, ar kur",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 4
-},
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/cilvekstasti/10.12.2026-kaut-mizot-kartupelus-bet-divata-interesantak-sirdslietu-arijs-ilgojas-pec-kopigas-ikdienas.a675097/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Kaut mizot kartupeļus, bet divatā interesantāk. «Sirdslietu» Ārijs ilgojas pēc kopīgas ikdienas",
-"summary": "Aiziet uz koncertu un vēlāk pārrunāt dzirdēto. Ziemā kopā paslēpot, vasarā izbraukt ar velosipēdiem. Kaut kopā mizot kartupeļus! Iztēlojoties dzīvi ar otru cilvēku, Ārijs lielākoties redz pavisam ikdienišķas lietas. Bijušais policijas iecirkņa inspektors prot parūpēties gan par sevi, gan savu dzīves",
-"pub": "2026-12-10",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/teatr/10.12.2026-artur-nigalis-v-spektakle-sovremennogo-tanca-kad-paradas-seja-ishhet-fiziceskoe-i-emocionalnoe-ravnovesie.a675644/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Артур Нигалис в спектакле современного танца Kad parādās seja ищет физическое и эмоциональное равновесие",
-"summary": "Возможны ли отношения, если между людьми есть дистанция? И что происходит, когда двум существам приходится учиться сосуществовать там, где нет даже надежного места, чтобы встать? На площадке Hanzas perons состоялась премьера спектакля современного танца хореографа Артура Нигалиса Kad parādās seja (К",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 4
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/kino/10.12.2026-laila-pakalninia-polucila-pocetnuiu-nagradu-ispanskogo-festivalia-korotkometraznogo-kino-aguilar-film-festival.a675634/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Лайла Пакалниня получила почетную награду испанского фестиваля короткометражного кино Aguilar Film Festival",
-"summary": "Латвийский кинорежиссер Лайла Пакалниня удостоена награды «Золотой орел» 38-го международного фестиваля короткометражного кино в Агилар-де-Кампоо. Помимо призов, которые жюри фестиваля присуждает короткометражным фильмам в разных категориях, здесь каждый год вручают несколько «Золотых орлов»: ими от",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 8
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/muzika/10.12.2026-gruppa-juuly-kopit-ne-podarki-a-vremia-provedennoe-vmeste.a675603/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Группа JUULY копит не подарки, а время, проведенное вместе",
-"summary": "10 декабря гостями передачи Muzikālā banka стали участники группы JUULY — Кристер Кеверис, Айвар Лиетауниекс и Ундис Спруджс. Праздничную пору группа встречает новым синглом Tavas minūtes krāt (Копить твои минуты) — песней о таком Рождестве, когда важнее всего не то, что лежит под елкой, а человек, ",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/kultura/10.12.2026-vmesto-rozdestvenskoi-iarmarki-zimniaia-ostanovka-viskali-priglasaet-v-masterskie-xudoznikov.a675427/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Вместо рождественской ярмарки — «Зимняя остановка»: Вискали приглашает в мастерские художников",
-"summary": "В субботу 12 декабря с 14:00 до 21:00 творческое пространство Вискали в Риге приглашает на Ziemas pietura («Зимняя остановка»), неспешный праздник накануне Рождества. В прежние годы в декабре здесь шумела ярмарка необычных вещей WISHKAĻI, а нынешний праздник задуман более спокойным и личным.",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 11
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/kultura/10.12.2026-skolnaia-sumka-latvii-predlagaet-podborku-kulturnyx-meropriiatii-dlia-sodeistviia-grazdanskomu-ucastiiu.a675559/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "«Школьная сумка Латвии» предлагает подборку культурных мероприятий для содействия гражданскому участию",
-"summary": "В рамках проекта Европейского социального фонда Plus (ESF+) «Культурные мероприятия как инструмент содействия гражданскому участию» подготовлена подборка из 69 культурных мероприятий, включенных в программу культурного образования Latvijas Skolas soma («Школьная сумка Латвии») и подходящих для детск",
-"pub": "2026-12-10",
-"source": "rus.lsm.lv",
-"score": 10
-},
-{
-"link": "https://jauns.lv/raksts/izklaide/742027-kamer-mes-skatamies-viens-pats-majas-zviedri-ziemassvetkus-nevar-iedomaties-bez-donalda-daka",
-"title": "Kamēr mēs skatāmies \"Viens pats mājās\", zviedri Ziemassvētkus nevar iedomāties bez Donalda Daka",
-"summary": "Daudziem Latvijas iedzīvotājiem Ziemassvētku gaidīšanas laiks nav iedomājams bez filmas \"Viens pats mājās\" un mazā Kevina Makalistera piedzīvojumiem. Taču citviet pasaulē par neatņemamu svētku sastāvdaļu kļuvušas pavisam citas filmas un televīzijas pārraides. Zviedrijā miljoniem cilvēku Ziemassvētku",
-"pub": "2026-12-10",
-"source": "jauns.lv",
-"score": 14
-},
-{
-"link": "https://jauns.lv/raksts/zinas/742023-foto-makslas-cienitaji-pulcejas-eglisu-dzimtas-stastam-veltitas-izstades-atklasana",
-"title": "FOTO: mākslas cienītāji pulcējas Eglīšu dzimtas stāstam veltītās izstādes atklāšanā",
-"summary": "Ceturtdien, 10. decembrī, Latvijas Nacionālajā mākslas muzejā (LNMM) pulcējās mākslas un literatūras cienītāji, lai piedalītos izstādes \"Laimīgie. Viktors Eglītis un Hilda Vīka. Anšlavs un Vidvuds\" atklāšanā. Ekspozīcija ļauj ielūkoties vienas no Latvijas kultūrvēsturē spilgtākajām dzimtām radošajā ",
-"pub": "2026-12-10",
-"source": "jauns.lv",
-"score": 6
-},
 {
 "link": "https://rus.jauns.lv/article/novosti/742001-video-18-mln-detalei-lego-v-rige-otkrylas-vystavka-kotoraia-udivit-daze-vzroslyx",
 "title": "ВИДЕО: 18 млн деталей LEGO - в Риге открылась выставка, которая удивит даже взрослых",
@@ -4890,6 +4674,222 @@
 "pub": "2026-12-21",
 "source": "la.lv",
 "score": 10
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/muzika/22.12.2026-mezaparka-lielaja-estrade-nakamgad-uzstasies-dziedataja-dzenifera-lopesa.a677224/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Mežaparka Lielajā estrādē nākamgad uzstāsies dziedātāja Dženifera Lopesa",
+"summary": "Nākamvasar Latvijā viesosies viena no vērienīgākajām 2027. gada popmūzikas koncertturnejām – 4. augustā \"Space Angel Summer Tour\" ietvaros Rīgā, Mežaparka Lielajā estrādē, uzstāsies Dženifera Lopesa. Amerikāņu superzvaigzne jaunajā koncertšovā izpildīs savas karjeras spožākās dziesmas, tostarp \"Let'",
+"pub": "2026-12-22",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/vide-un-dzivnieki/22.12.2026-cehija-svinetaju-sirdis-iekaro-skibas-un-greizas-ziemassvetku-eglites.a677222/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Čehijā svinētāju sirdis iekaro šķības un greizas Ziemassvētku eglītes",
+"summary": "Lielākā daļa cilvēku, gatavojoties Ziemassvētkiem, meklē skaistas un simetriskas eglītes. Taču Čehijā populāri kļūst dabai draudzīgie kociņi, kas pēc formas nav simetriski un perfekti.",
+"pub": "2026-12-22",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/virtuve/22.12.2026-recepsu-krajuma-rujienas-edienu-stasti-apkopots-vietejais-kulinarais-mantojums.a677220/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Recepšu krājumā «Rūjienas ēdienu stāsti» apkopots vietējais kulinārais mantojums",
+"summary": "Kulinārais mantojums ir ļoti būtiska mūsu kultūrvēsturiskā mantojuma daļa – ar šo domu nu jau vairākus gadus Rūjienas amatnieku biedrība \"Rūzele\" apkopo vietējās ēdienu receptes, un tagad, decembrī, klajā nācis jau otrais recepšu krājums \"Rūjienas ēdienu stāsti. 20 receptes\". Bet, lai šīs receptes n",
+"pub": "2026-12-22",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/celosana/22.12.2026-kura-latvijas-pasvaldiba-ienakusi-visistaka-ziemassvetku-sajuta-aizliegta-panemiena-vietvaru-sacensibas-sesi-uzvaretaji.a677072/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Kurā Latvijas pašvaldībā ienākusi visīstākā Ziemassvētku sajūta? «Aizliegtā paņēmiena» vietvaru sacensībās seši uzvarētāji",
+"summary": "Arī šogad Latvijas pašvaldības krietni pacentās, lai šajos Ziemassvētkos, kad sniega nav tik daudz, cik daudziem gribētos, uzburtu svētku sajūtu. Turpinot pirms diviem gadiem aizsākto tradīciju, \"Aizliegtais paņēmiens\" kopā ar ekspertu komisiju arī šogad vērtēja Latvijas pašvaldību gatavību Ziemassv",
+"pub": "2026-12-22",
+"source": "lsm.lv",
+"score": 10
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-darba-dienu-parcelsanai-var-pienakt-beigas-kapec-no-tas-grib-atteikties.a676238/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Darba dienu pārcelšanai var pienākt beigas. Kāpēc no tās grib atteikties?",
+"summary": "25. jūnija rīts, sastrēgums ceļā uz Rīgu, bet vakarā pēc darba jau jābrauc atpakaļ uz laukiem, jo priekšā taču vēl divas brīvas dienas. Šāda realitāte daudziem Latvijā būs nākamgad, kad netiks pārcelta neviena starp svētku dienām un brīvdienām esoša darba diena.",
+"pub": "2026-12-22",
+"source": "lsm.lv",
+"score": 3
+},
+{
+"link": "https://jauns.lv/raksts/zinas/743533-ziemassvetku-davana-pedeja-bridi-luk-4-idejas-lidz-13-eiro",
+"title": "Ziemassvētku dāvana pēdējā brīdī? Lūk, 4 idejas līdz 13 eiro",
+"summary": "Līdz Ziemassvētkiem atlikušas vien pāris dienas, un ne visiem izdodas parūpēties par dāvanām laikus. Tomēr pēdējā brīža dāvanu meklējumiem nav jāpārvēršas dārgā un nogurdinošā maratonā pa tirdzniecības centriem. Mazumtirgotājs “Lidl” piedāvā 4 dāvanu idejas, kuras iespējams īstenot vienā iepirkšanās",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 6
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/743602-video-klaja-laists-rezisora-dz-dz-dzilindzera-jaunas-komedijas-aicinajums-treileris",
+"title": "VIDEO: klajā laists režisora Dž. Dž. Džilindžera jaunās komēdijas \"Aicinājums\" treileris",
+"summary": "Pirms svētkiem režisors Dž. Dž. Džilindžers un filmas “Perfektie” veidotāji atklāj jaunās attiecību komēdijas “Aicinājums” treileri.",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/maja-un-darzs/743442-tie-pasi-stovetie-kaposti-tikai-ar-odzinu",
+"title": "Tie paši štovētie kāposti, tikai ar odziņu",
+"summary": "Kas gan būtu Ziemassvētku galds bez štovētiem kāpostiem! Taču arī šo tradicionālo ēdienu var pagatavot mazliet citādi.",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/zinas/743588-verve-jau-uz-robezas-un-infice-telefonus-vdd-bridina-latvijas-iedzivotajus-par-braucieniem-uz-krieviju-un-baltkrieviju",
+"title": "Vervē jau uz robežas un inficē telefonus: VDD brīdina Latvijas iedzīvotājus par braucieniem uz Krieviju un Baltkrieviju",
+"summary": "Valsts drošības dienests (VDD) stingri iesaka Latvijas iedzīvotājiem gaidāmajās Ziemassvētku un Jaunā gada brīvdienās neceļot uz Krieviju un Baltkrieviju, atgādinot par augstajiem izlūkošanas, vervēšanas un provokāciju riskiem šo valstu teritorijā, informē dienests.",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 3
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/743546-zendaja-atklaj-ko-patiesiba-velas-ziemassvetkos-kopa-ar-tomu-holandu-un-tas-nav-nekas-dargs",
+"title": "Zendaja atklāj, ko patiesībā vēlas Ziemassvētkos kopā ar Tomu Holandu. Un tas nav nekas dārgs!",
+"summary": "Lai gan Holivudas zvaigznes Zendaja un Toms Holands var atļauties greznas dāvanas un dārgus ceļojumus, šogad aktrises Ziemassvētku vēlmes ir pavisam vienkāršas.",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/743532-dziedataja-emilija-ar-skupstu-saka-draudzenei-paldies-par-aizvadito-gadu",
+"title": "Dziedātāja Emilija ar skūpstu saka draudzenei paldies par aizvadīto gadu",
+"summary": "Dziedātāja Emilija Bērziņa sociālajos tīklos dalījusies ar sirsnīgiem Ziemassvētku fotosesijas mirkļiem, kuros redzama, skūpstot savu draudzeni Sāru Siliņu un četrkājaino mīluli Beiliju.",
+"pub": "2026-12-22",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://sejas.tvnet.lv/8605907/dzenifera-lopesa-nakamgad-uzstasies-mezaparka-lielaja-estrade",
+"title": "Dženifera Lopesa nākamgad uzstāsies Mežaparka Lielajā estrādē",
+"summary": "Nākamvasar Rīgā, Mežaparka Lielajā estrādē uzstāsies amerikāņu popdīva Dženifera Lopesa, paziņojusi koncertaģentūra FBI.",
+"pub": "2026-12-22",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.tvnet.lv/8605885/svetku-brivdienas-vares-izmantot-gimenes-arstu-konsultativo-talruni",
+"title": "Svētku brīvdienās varēs izmantot Ģimenes ārstu konsultatīvo tālruni",
+"summary": "Arī Ziemassvētku un Jaungada brīvdienās iedzīvotāji veselības problēmu gadījumā varēs saņemt padomu pa Ģimenes ārstu konsultatīvo tālruni, savukārt vairākās Latvijas pilsētās klātienē pieņems dežūrārsti, informēja Nacionālais veselības dienests (NVD).",
+"pub": "2026-12-22",
+"source": "tvnet.lv",
+"score": 12
+},
+{
+"link": "https://www.tvnet.lv/8605838/vdd-silti-iesaka-gada-nogales-brivdienas-necelot-uz-krieviju-vai-baltkrieviju",
+"title": "VDD silti iesaka gada nogales brīvdienās neceļot uz Krieviju vai Baltkrieviju",
+"summary": "Valsts drošības dienests (VDD) stingri rekomendē Latvijas iedzīvotājiem gaidāmajās Ziemassvētku un Jaunā gada brīvdienās neceļot uz Krieviju vai Baltkrieviju, atgādinot par augstajiem izlūkošanas, vervēšanas un provokāciju riskiem šo valstu teritorijā.",
+"pub": "2026-12-22",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://rus.tvnet.lv/8605924/gosudarstvo-mozhet-otkazatsya-ot-perenosa-rabochih-dney",
+"title": "Государство может отказаться от переноса рабочих дней",
+"summary": "Утро 25 июня - на крупнейших магистралях в Ригу стоят пробки, а вечером после работы вновь нужно ехать за город, ведь впереди еще два выходных дня. Такая реальность ждет многих жителей Латвии в следующем году, когда не будет перенесен ни один рабочий день, выпадающий между праздничными и выходными д",
+"pub": "2026-12-22",
+"source": "rus.tvnet.lv",
+"score": 8
+},
+{
+"link": "https://rus.tvnet.lv/8605847/princ-i-princessa-uelskie-podelilis-krasivymi-semeynymi-fotografiyami-v-preddverii-rozhdestva",
+"title": "Принц и принцесса Уэльские поделились красивыми семейными фотографиями в преддверии Рождества",
+"summary": "Принц Уэльский Уильям и принцесса Кэтрин в этом году решили сделать рождественское поздравление особенно личным. Королевская семья опубликовала шесть фотографий, и это не только традиционный праздничный портрет, но и снимки, на которых запечатлено веселое семейное приключение в лесу в поисках рождес",
+"pub": "2026-12-22",
+"source": "rus.tvnet.lv",
+"score": 8
+},
+{
+"link": "https://rus.tvnet.lv/8605845/vdd-nastoyatelno-rekomenduet-vo-vremya-prazdnikov-ne-ezdit-v-rossiyu-i-belarus",
+"title": "VDD настоятельно рекомендует во время праздников не ездить в Россию и Беларусь",
+"summary": "Служба государственной безопасности (VDD) настоятельно рекомендует жителям Латвии в предстоящие рождественские и новогодние праздники не ездить в Россию и Беларусь, напоминая о высоких рисках разведки, вербовки и провокаций на территории этих стран.",
+"pub": "2026-12-22",
+"source": "rus.tvnet.lv",
+"score": 4
+},
+{
+"link": "https://rus.tvnet.lv/8605623/vo-vtornik-vozduh-progreetsya-do-6-gradusov",
+"title": "Во вторник воздух прогреется до +6 градусов",
+"summary": "Во вторник местами в Латвии сгустится туман и пройдет небольшой дождь, больше осадков ожидается ночью и утром в Латгале, прогнозируют синоптики.",
+"pub": "2026-12-22",
+"source": "rus.tvnet.lv",
+"score": 4
+},
+{
+"link": "https://rus.delfi.lv/57860/latvia/120147443/sgb-nastoyatelno-rekomenduet-vo-vremya-prazdnikov-ne-ezdit-v-rossiyu-i-belarus",
+"title": "СГБ настоятельно рекомендует во время праздников не ездить в Россию и Беларусь",
+"summary": "Служба государственной безопасности (СГБ) настоятельно рекомендует жителям Латвии в предстоящие рождественские и новогодние праздники не ездить в Россию и Беларусь, напоминая о высоких рисках разведки, вербовки и провокаций на территории этих стран.",
+"pub": "2026-12-22",
+"source": "rus.delfi.lv",
+"score": 4
+},
+{
+"link": "https://www.apollo.lv/8605904/riga-uzstasies-popzvaigzne-dzenifera-lopesa",
+"title": "Rīgā uzstāsies popzvaigzne Dženifera Lopesa",
+"summary": "Nākamgad Rīgā, Mežaparka Lielajā estrādē uzstāsies amerikāņu popdīva Dženifera Lopesa, paziņojusi koncertaģentūra FBI.",
+"pub": "2026-12-22",
+"source": "apollo.lv",
+"score": 2
+},
+{
+"link": "https://www.apollo.lv/8605878/vdd-stingri-rekomende-svetku-brivdienas-necelot-uz-krieviju-vai-baltkrieviju",
+"title": "VDD stingri rekomendē svētku brīvdienās neceļot uz Krieviju vai Baltkrieviju",
+"summary": "Valsts drošības dienests (VDD) stingri rekomendē Latvijas iedzīvotājiem gaidāmajās Ziemassvētku un Jaunā gada brīvdienās neceļot uz Krieviju vai Baltkrieviju, atgādinot par augstajiem izlūkošanas, vervēšanas un provokāciju riskiem šo valstu teritorijā.",
+"pub": "2026-12-22",
+"source": "apollo.lv",
+"score": 6
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/12/22/zaboleli-na-rozdestvo-ili-novyi-god-kuda-obrashhatsia-v-latvii-esli-semeinyi-vrac-ne-rabotaet?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Заболели на Рождество или Новый год? Куда обращаться в Латвии, если семейный врач не работает",
+"summary": "Во время рождественских и новогодних выходных жители Латвии не останутся без медицинской помощи, даже если их семейный врач не принимает пациентов. При простуде и других несложных заболеваниях можно получить консультацию по телефону 66016001, в ряде городов будут работать дежурные врачи, а при угроз",
+"pub": "2026-12-22",
+"source": "bb.lv",
+"score": 7
+},
+{
+"link": "https://bb.lv/statja/kultura/2026/12/22/desiat-basseinov-i-kupanie-pod-otkrytym-nebom-v-kopengagene-poiavilas-novaia-arxitekturnaia-dostoprimecatelnost?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Десять бассейнов и купание под открытым небом: в Копенгагене появилась новая архитектурная достопримечательность",
+"summary": "В самом центре Копенгагена, на так называемом Бумажном острове, открылся масштабный плавательный комплекс KAI. На площади 5800 квадратных метров разместились десять бассейнов, сауны, спортивные залы и пространства для культурных мероприятий. В торжественной церемонии открытия принял участие король Д",
+"pub": "2026-12-22",
+"source": "bb.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/foto-video-ilgi-glabati-noslepumi-aizvainojumi-un-negaidits-piedavajums-noskaties-dzilindzera-jaunakas-filmas-treileri",
+"title": "FOTO, VIDEO. Ilgi glabāti noslēpumi, aizvainojumi un negaidīts piedāvājums – noskaties Džilindžera jaunākās filmas “Aicinājums” treileri",
+"summary": "Pirms svētkiem režisors Dž. Dž. Džilindžers un filmas “Perfektie” veidotāji atklāj jaunās attiecību komēdijas “Aicinājums” treileri. Filma ir asprātīgs stāsts par ilgstošu attiecību izaicinājumiem, tuvību un krātiem aizvainojumiem, kas atgādina, ka arī pēc daudziem kopā pavadītiem gadiem cilvēki jop",
+"pub": "2026-12-22",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/kur-sanemt-medicinisko-palidzibu-ziemassvetku-un-jaungada-brivdienas",
+"title": "Ko darīt, ja svētku brīvdienās pēkšņi piemeklē veselības problēmas? Svarīga informācija ikvienam",
+"summary": "Tuvojoties Ziemassvētkiem un gadu mijai, daudzi iedzīvotāji svētku dienas pavada atpūtā kopā ar ģimeni un draugiem. Tomēr arī svētku laikā var rasties dažādas veselības problēmas – saslimšanas, traumas vai citas situācijas, kad nepieciešama medicīniska konsultācija vai palīdzība. Nacionālais veselīb",
+"pub": "2026-12-22",
+"source": "la.lv",
+"score": 16
+},
+{
+"link": "https://www.la.lv/ziema-tikai-kalendara-otrdien-latvija-valdis-rudenigi-laikapstakli",
+"title": "Ziema tikai kalendārā – otrdien Latvijā valdīs rudenīgi laikapstākļi",
+"summary": "Lai gan līdz Ziemassvētkiem atlikušas vien pāris dienas, laikapstākļi Latvijā vairāk atgādinās rudeni nekā ziemu. Otrdien saglabāsies pelēcīgs, mitrs un decembrim neraksturīgi silts laiks, vietām gaidāms lietus un migla, prognozē sinoptiķi. Otrdien Latvijā saglabāsies apmācies, mitrs un ziemai nerak",
+"pub": "2026-12-22",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/uzmanies-no-jaunavas-zodiaka-zimes-kuras-viena-momenta-visiem-var-sabojat-ziemassvetku-vakaru",
+"title": "Uzmanies no Jaunavas! Zodiaka zīmes, kuras vienā momentā visiem var sabojāt Ziemassvētku vakaru",
+"summary": "Ziemassvētkiem vajadzētu būt mierpilnam un priecīgam laikam, kad ģimene sanāk kopā, mājās smaržo piparkūkas un ikviens cenšas izbaudīt svētku noskaņu. Taču realitātē viss ne vienmēr ir tik idilliski. Kāds jau laikus būs izplānojis katru svētku minūti, cits pēdējā brīdī paziņos, ka nepiedalīsies atra",
+"pub": "2026-12-22",
+"source": "la.lv",
+"score": 10
 }
 ],
 "portal_errors": {},
@@ -9009,31 +9009,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://www.la.lv/video-rinkevics-svetku-laika-atklaj-par-ko-vinam-visvairak-sap-sirds",
-"https://www.la.lv/balts-davanu-celvedis",
-"https://www.lsm.lv/raksts/kultura/literatura/20.11.2026-dzivei-izsekots-pat-pa-stundam-izdota-tekstilmaksliniekam-rudolfam-heimratam-veltita-hronika.a672816/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/dzive-stils/celosana/20.11.2026-tests-kura-eiropas-valsti-ir-visvairak-brivdienu-un-citi-akigi-gudrs-vel-gudraks-jautajumi.a672701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/literatura/20.11.2026-zizn-raspisannaia-po-casam-vysla-xronika-posviashhennaia-xudozniku-po-tekstiliu-rudolfu-xeimratsu.a672828/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/teatr/20.11.2026-zaversili-rabotu-detskoe-i-podrostkovoe-a-takze-inostrannoe-ekspertnoe-ziuri-noci-licedeev.a672803/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/iskusstvo/20.11.2026-v-vodonapornoi-basne-v-ciekurkalnse-otkrylas-mezdunarodnaia-vystavka-keramiki.a672676/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/iskusstvo/20.11.2026-xudoznica-olga-zuravleva-na-festivale-art-kaunas-s-nami-govorili-po-russki-nikakix-zamorocek.a672369/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.jauns.lv/article/afisha/738883-217-ukrasennyx-elok-i-grandioznoe-svetovoe-sou-cem-eshhe-udivit-iurmala-v-novogodnie-prazdniki",
-"https://pmo.ee/8587140",
-"https://www.la.lv/jauns-iemesls-nosutit-istu-vestuli-latvijas-pasts-pirmo-reizi-emite-smarzojosas-pastmarkas",
-"https://pmo.ee/8587050",
-"https://bb.lv/statja/nasha-latvija/2026/11/20/sobor-arxangela-mixaila-cto-mozno-i-cto-nelzia-delat-pravoslavnym-latvii-21-noiabria-2026-goda?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.lsm.lv/raksts/kultura/izklaide/21.11.2026-skola-ir-mana-dzive-tapat-ka-muzika-dirigenta-haralda-barzdina-svarigais-darbs-ar-jauniesiem.a672742/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/dzive-stils/cilvekstasti/21.11.2026-laba-feja-muzikas-skolas-dezurante-aigai-vainode-pec-mila-varda-audzeknim-talu-nav-jamekle.a672717/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://pmo.ee/8587442",
-"https://www.delfi.lv/51042947/dzivesstils/120142505/darzniecibas-uzzied-tukstosiem-puansetiju-ka-kopt-un-lutinat-sis-cimperligas-damas",
-"https://www.delfi.lv/898102/versijas/120143229/roberts-kits-svetki-beigusies-jasak-stradat",
-"https://www.la.lv/kapec-vaira-vike-freiberga-sogad-nebija-redzama-neviena-18-novembra-pasakuma",
-"https://www.la.lv/joprojam-dikte-noteikumus-tauta-nav-miera-ar-andra-skeles-aicinasanu-uz-pienemsanu-pie-prezidenta",
-"https://www.lsm.lv/raksts/dzive-stils/tehnologijas-un-zinatne/21.11.2026-video-kas-isti-notiek-ar-gta-6.a672768/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/muzika/21.11.2026-skola-eto-moia-zizn-kak-i-muzyka-vaznaia-rabota-dirizera-xarolda-barzdinsa.a672858/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.jauns.lv/article/novosti/739090-v-rige-cestvuiut-lucsix-vinnyx-ekspertov-baltii-i-otkryvaiut-novye-gastronomiceskie-vpecatleniia",
-"https://rus.jauns.lv/article/afisha/738938-elka-v-stile-sneznoi-korolevy-daugavpils-priglasaet-na-prazdnicnoe-predstavlenie",
-"https://pmo.ee/8587653",
 "https://pmo.ee/8587530",
 "https://www.delfi.lv/193/politics/120143089/latvija-pirmo-reizi-izdod-smarzojosas-pastmarkas",
 "https://www.delfi.lv/life/56017216/majas/120142505/darzniecibas-uzzied-tukstosiem-puansetiju-ka-kopt-un-lutinat-sis-cimperligas-damas",
@@ -9808,7 +9783,32 @@
 "https://rus.lsm.lv/statja/kultura/kino/21.12.2026-na-portale-filmaslv-mozno-posmotret-rozdestvenskuiu-podborku-animacionnoi-studii-atom-art.a677108/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://rus.lsm.lv/statja/kultura/kino/21.12.2026-v-poiskax-rozdestvenskogo-nastroeniia-kakoi-film-posmotret-na-prazdnicnoi-nedele.a677085/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://rus.lsm.lv/statja/novosti/obschestvo/21.12.2026-v-sviazi-s-rozdestvom-i-novym-godom-izmeneno-raspisanie-dvizeniia-poezdov.a677070/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.delfi.lv/campus/56036786/vide/120147154/eglites-bez-pesticidiem-audzetaji-atklaj-dabai-draudzigakas-metodes"
+"https://www.delfi.lv/campus/56036786/vide/120147154/eglites-bez-pesticidiem-audzetaji-atklaj-dabai-draudzigakas-metodes",
+"https://www.apollo.lv/8605215/tests-cik-atri-tu-vari-atrast-atskirigo-egliti",
+"https://bb.lv/statja/nasha-latvija/2026/12/21/pered-prazdnikami-zitelei-latvii-prizyvaiut-vnesti-vaznuiu-informaciiu-v-e-veseliba?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://bb.lv/statja/nasha-latvija/2026/12/21/scaste-est-prazdnicnyi-stol-za-25-evro-sans-vyigrat-500-evro?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/5-vertigi-ieteikumi-ka-ziemassvetku-egliti-saglabat-zalu-pec-iespejas-ilgak",
+"https://www.la.lv/sieviete-parsteigta-par-davanu-maisinu-cenam-rimi-veikala-vai-kads-tiesam-tos-perk",
+"https://www.la.lv/ziemassvetku-davana-pedeja-bridi-luk-4-idejas-lidz-13-eiro",
+"https://www.la.lv/tv24-svetku-programma-2026-gada-nozimigako-notikumu-apskati-un-intervija-ar-valsts-prezidentu-edgaru-rinkevicu",
+"https://www.la.lv/baltijas-iedzivotaji-sos-bernu-ciematu-berniem-veltijusi-vairak-neka-1500-ziemassvetku-velejumus",
+"https://jauns.lv/raksts/zinas/743548-latvija-cilvekiem-nav-naudas-bet-iedzivotaju-atklatie-terini-ziemassvetku-davanam-parsteidz",
+"https://jauns.lv/raksts/zinas/743501-kuldigas-slimnica-jaundzimuso-gimenem-dava-bezmaksas-fotosesijas",
+"https://jauns.lv/raksts/par-veselibu/743536-pirms-svetkiem-pieaudzis-saslimuso-skaits-vsaa-izskatisanu-gaida-aptuveni-17-000-slimibas-pabalstu-pieprasijumu",
+"https://jauns.lv/raksts/izklaide/743535-desmit-gadi-bez-dzordza-maikla-vina-ziemassvetku-hits-atkal-iekaro-pasauli",
+"https://jauns.lv/raksts/izklaide/743534-ineses-galantes-ziemassvetku-koncertu-serija-pulceja-pilnas-zales-un-davaja-rigai-svetku-noskanu",
+"https://rus.jauns.lv/article/novosti/743566-riazenye-zaxvatili-ulicy-staroi-rigi-i-ustroili-ritualnoe-sziganie-brevna-video",
+"https://rus.jauns.lv/article/novosti/743463-pered-prazdnikami-zitelei-latvii-prizyvaiut-potratit-neskolko-minut-na-vaznoe-delo",
+"https://rus.jauns.lv/article/novosti/743454-britanskie-blogery-privezli-mamu-na-rozdestvenskuiu-iarmarku-v-rigu-oni-nasli-tolko-odin-minus",
+"https://www.tvnet.lv/8605237/velsas-princis-un-princese-ziemassvetkus-ieskandina-ar-skaistam-gimenes-fotografijam",
+"https://rus.tvnet.lv/8605625/pered-prazdnikami-mediki-prizyvayut-zhiteley-vnesti-v-sistemu-e-veseliba-dannye-kontaktnyh-lic",
+"https://www.apollo.lv/8605495/50-makslinieki-apvienojas-lai-palidzetu-ulubeles-dzivniekiem-parlaist-ziemu",
+"https://www.la.lv/var-uz-dec-video-ziemassvetku-veciti-kertu-trieka-divi-drosminieki-ar-180-km-h-atrumu-tiek-izsauti-no-eiropas-augstaka-skurstena",
+"https://www.la.lv/ugunsgreks-madonas-novada-gimeni-atstajis-gruta-situacija-cilveki-ludz-lidzcilveku-palidzibu",
+"https://www.lsm.lv/raksts/dzive-stils/vide-un-dzivnieki/22.12.2026-cehija-svinetaju-sirdis-iekaro-skibas-un-greizas-ziemassvetku-eglites.a677222/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/dzive-stils/celosana/22.12.2026-kura-latvijas-pasvaldiba-ienakusi-visistaka-ziemassvetku-sajuta-aizliegta-panemiena-vietvaru-sacensibas-sesi-uzvaretaji.a677072/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-darba-dienu-parcelsanai-var-pienakt-beigas-kapec-no-tas-grib-atteikties.a676238/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/743533-ziemassvetku-davana-pedeja-bridi-luk-4-idejas-lidz-13-eiro"
 ],
 "tips_debug": {
 "date": "2026-12-17",
