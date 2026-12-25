@@ -92,14 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://jauns.lv/raksts/zinas/742896-busulis-praulina-un-latvijas-radio-bigbends-uzstasies-pasaule-lielakaja-dzeza-industrijas-pasakuma",
-"title": "Busulis, Prauliņa un Latvijas Radio bigbends uzstāsies pasaulē lielākajā džeza industrijas pasākumā",
-"summary": "2027. gada aprīlī Brēmenē, Vācijā, Latvijas Radio bigbends kopā ar Intaru Busuli un Kristīni Prauliņu uzstāsies pasaulē lielākā džeza industrijas pasākuma “jazzahead!” atklāšanā. Par 2027. gada partnerreģionu izraudzītas Baltijas valstis.",
-"pub": "2026-12-17",
-"source": "jauns.lv",
-"score": 4
-},
-{
 "link": "https://jauns.lv/raksts/zinas/742774-vtu-valmiera-bridina-par-izmainam-autobusu-kustiba-ziemassvetkos-un-jaungada",
 "title": "\"VTU Valmiera\" brīdina par izmaiņām autobusu kustībā Ziemassvētkos un Jaungadā",
 "summary": "SIA “VTU Valmiera” informē par izmaiņām Ziemassvētku un Jaungada sagaidīšanas laikā, kā arī skolēnu ziemas brīvlaikā no 21. decembra līdz 3. janvārim (ieskaitot).",
@@ -4890,6 +4882,14 @@
 "pub": "2026-12-24",
 "source": "la.lv",
 "score": 10
+},
+{
+"link": "https://www.delfi.lv/laika-zinas/42384664/zinas/120147757/pirmie-ziemassvetki-bus-makonaini",
+"title": "Pirmie Ziemassvētki būs mākoņaini",
+"summary": "Piektdiena, 25. decembris, kad Rietumu rita kristieši svin Pirmos Ziemassvētkus, būs mākoņaina un dažviet, galvenokārt austrumos, gaidāms neliels lietus, liecina Latvijas Vides, ģeoloģijas un meteoroloģijas centra informācija.",
+"pub": "2026-12-25",
+"source": "delfi.lv",
+"score": 4
 }
 ],
 "portal_errors": {
@@ -10022,6 +10022,12 @@
 "text": "no 20,00 EUR 16.01.27 18:00 ES PATS LKA Teātra māja Zirgu pasts",
 "src": "https://ticketshop.lv/lv",
 "seen": "2026-12-24"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108436",
+"text": "no 20,00 EUR 20.03.27 19:00 GAME MUSIC | Rīga Rīgas Latviešu biedrības nams",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-25"
 }
 ],
 "watch_errors": {},
