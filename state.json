@@ -92,14 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://rus.jauns.lv/article/novosti/743083-vse-cto-ia-xocu-na-rozdestvo-latviiskii-evrodeputat-poxvastalsia-sviterom-s-goriashhim-kremlem",
-"title": "\"Все, что я хочу на Рождество\": латвийский евродепутат похвастался свитером с горящим Кремлем",
-"summary": "Необычный рождественский подарок получил депутат Европарламента от Латвии Рихардс Колс. На черном праздничном свитере, который ему подарила команда, изображен охваченный пламенем Кремль.",
-"pub": "2026-12-18",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
 "link": "https://rus.jauns.lv/article/polezno/742967-eksperty-vyiasnili-v-prazdniki-ziteli-latvii-osobenno-uiazvimy-pered-mosennikami-kak-ne-ostatsia-bez-deneg",
 "title": "Эксперты выяснили - в праздники жители Латвии особенно уязвимы перед мошенниками. Как не остаться без денег?",
 "summary": "В ожидании Рождества и Нового года, когда жители Латвии активно покупают подарки, охотятся за скидками и ждут доставки заказов из интернет-магазинов, наступает особенно благоприятное время и для мошенников. В предпраздничной суете люди теряют бдительность и гораздо легче попадаются на уловки злоумыш",
@@ -4890,6 +4882,14 @@
 "pub": "2026-12-25",
 "source": "apollo.lv",
 "score": 6
+},
+{
+"link": "https://www.delfi.lv/laika-zinas/42384664/zinas/120147801/otrajos-ziemassvetkos-vietam-gaidams-neliels-lietus",
+"title": "Otrajos Ziemassvētkos vietām gaidāms neliels lietus",
+"summary": "Otro Ziemassvētku dienā laiks būs lielākoties mākoņains, vietām ziemeļrietumu rajonos gaidāms neliels lietus, vēsta Latvijas Vides ģeoloģijas un meteoroloģijas centrs.",
+"pub": "2026-12-26",
+"source": "delfi.lv",
+"score": 4
 }
 ],
 "portal_errors": {
@@ -9974,6 +9974,24 @@
 "text": "no 20,00 EUR 20.03.27 19:00 GAME MUSIC | Rīga Rīgas Latviešu biedrības nams",
 "src": "https://ticketshop.lv/lv",
 "seen": "2026-12-25"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108351",
+"text": "no 18,00 EUR 23.01.27 23:45 Hiphopa apvienības MUUD koncerts naktsklubā Cukurfabrik` Cukurfabrik' club",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-26"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108249",
+"text": "no 55,00 EUR 09.02.27 19:00 Hollywood Undead: EU/UK 2027 Palladium",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-26"
+},
+{
+"link": "https://ticketshop.lv/lv/events/107568",
+"text": "no 30,00 EUR 15.02.27 19:00 CATCH YOUR BREATH (USA) / OCEAN SLEEPER (Au) / ELIJAH (USA) Melnā Piektdiena",
+"src": "https://ticketshop.lv/lv",
+"seen": "2026-12-26"
 }
 ],
 "watch_errors": {},
