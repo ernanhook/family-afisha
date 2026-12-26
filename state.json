@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.6981158999999995,
-"calls": 138
+"cost": 0.6987646999999995,
+"calls": 139
 },
 "last_digest": "2026-12-24",
 "shown_ongoing": {
@@ -91,182 +91,6 @@
 "count": 24
 },
 "portal_queue": [
-{
-"link": "https://rus.jauns.lv/article/polezno/742967-eksperty-vyiasnili-v-prazdniki-ziteli-latvii-osobenno-uiazvimy-pered-mosennikami-kak-ne-ostatsia-bez-deneg",
-"title": "Эксперты выяснили - в праздники жители Латвии особенно уязвимы перед мошенниками. Как не остаться без денег?",
-"summary": "В ожидании Рождества и Нового года, когда жители Латвии активно покупают подарки, охотятся за скидками и ждут доставки заказов из интернет-магазинов, наступает особенно благоприятное время и для мошенников. В предпраздничной суете люди теряют бдительность и гораздо легче попадаются на уловки злоумыш",
-"pub": "2026-12-18",
-"source": "rus.jauns.lv",
-"score": 4
-},
-{
-"link": "https://www.tvnet.lv/8603524/noturiga-svetku-grima-noslepumi-lai-pusnakti-pie-spogula-nenaktos-vilties",
-"title": "Noturīga svētku grima noslēpumi: lai pusnaktī pie spoguļa nenāktos vilties",
-"summary": "Gatavojoties svētku ballītei, pie spoguļa nereti pavadām krietni vairāk laika nekā ikdienā. Rūpīgi uzklāts tonālais krēms, mirdzošas acu ēnas, izteiksmīgas skropstas un lūpukrāsa, kas lieliski papildina svētku tērpu. Taču jau pēc pāris stundām piere sāk spīdēt, acu ēnas sakrājas plakstiņu krokās, be",
-"pub": "2026-12-18",
-"source": "tvnet.lv",
-"score": 8
-},
-{
-"link": "https://www.tvnet.lv/8604135/ptac-bridina-jaungada-laimites-konstatets-parmerigs-svina-daudzums",
-"title": "PTAC brīdina: Jaungada laimītēs konstatēts pārmērīgs svina daudzums",
-"summary": "Tuvojoties gada nogalei, kad daudzi Latvijas iedzīvotāji ierasti izvēlas Jaungada laimīšu liešanu kā svētku tradīciju, Patērētāju tiesību aizsardzības centrs (PTAC) vēlas atkārtoti pievērst uzmanību Jaungada laimīšu drošumam.",
-"pub": "2026-12-18",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://www.tvnet.lv/8597860/dienas-kleita-zendaya-kleita-kas-balanse-starp-eleganci-un-kailumu",
-"title": "DIENAS KLEITA: ⟩ Zendaya kleitā, kas balansē starp eleganci un kailumu",
-"summary": "Zendaya Parīzes filmas “Kāpa: Trešā daļa” pirmizrādē lika modes pasaulei pievērst uzmanību ne tikai kino, bet arī drosmīgai augstās modes interpretācijai. Schiaparelli smilšu toņa kleita ar arhitektonisku siluetu un dziļu izgriezumu kļuva par vakara spilgtāko stila akcentu. Vai šis ir elegants modes",
-"pub": "2026-12-18",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://www.tvnet.lv/8604107/nmpd-brigazu-atbalsta-centra-imanta-notiks-slegta-tipa-macibas",
-"title": "NMPD Brigāžu atbalsta centrā Imantā notiks slēgta tipa mācības",
-"summary": "Šodien, 18. decembrī, sākot no plkst. 16.00, Rīgā NMPD Brigāžu atbalsta centrā Imantā notiks slēgta tipa mācības, informē Neatliekamās medicīniskās palīdzības dienests﻿.",
-"pub": "2026-12-18",
-"source": "tvnet.lv",
-"score": 4
-},
-{
-"link": "https://www.delfi.lv/tasty/43751232/jaunumi/120147009/foto-breakfast-club-ziemassvetku-noskanas-viesus-parsteidz-lelde-cerina-un-lauris-aleksejevs",
-"title": "Foto: \"Breakfast Club\" Ziemassvētku noskaņās – viesus pārsteidz Lelde Ceriņa un Lauris Aleksejevs",
-"summary": "5. decembrī \"Riga Waterfront\" pulcēja viesus jau otrajā \"Breakfast Club\" pasākumā – svētku brokastīs, kas ievadīja viesus ne tikai otrajā Adventē, bet arī Ziemassvētku sajūtu ceļojumā. Šoreiz pasākumu vadīja TV personība Lelde Ceriņa kopā ar šefpavāru Lauri Aleksejevu. Viņi brokastīm bija sarūpējuši",
-"pub": "2026-12-18",
-"source": "delfi.lv",
-"score": 12
-},
-{
-"link": "https://www.delfi.lv/193/politics/120146995/sapnis-izsapnots-rheinmetall-savinu-rupnicas-latvija-nebus",
-"title": "Sapnis izsapņots. \"Rheinmetall\" šāviņu rūpnīcas Latvijā nebūs",
-"summary": "Ja viss notiktu pēc plāna, vēlākais, nākamajā rudenī Latvijā sāktu strādāt vācu aizsardzības milža \"Rheinmetall\" (RHM) un valsts kopīgā artilērijas šāviņu rūpnīca. Tā vietā Aizsardzības ministrija vēl pirms Ziemassvētkiem lūgs valdības piekrišanu projektu izbeigt.",
-"pub": "2026-12-18",
-"source": "delfi.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/video-ja-tu-esi-suds-daugavins-sava-maniere-suligi-izstasta-ko-nekad-muza-nedaritu",
-"title": "VIDEO. “Ja tu esi sūds!” Daugaviņš savā manierē sulīgi izstāsta, ko nekad mūžā nedarītu",
-"summary": "Sarunā ar portālu 1188.lv 360TV šova “Izklausies redzēts” fināla kopīgās skatīšanās pasākumā aktieris Andris Daugaviņš tiešā sarunā bez liekas izlikšanās atzīst, ka populāro pārvērtību šovu “Izklausies redzēts” skatījās gandrīz katru nedēļu, taču pats uz šādas skatuves nekad nekāptu. Vēl vairāk – vi",
-"pub": "2026-12-18",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/salidzinam-cenas-vai-latvija-par-videospelu-abonementiem-maksajam-vairak-neka-kaiminvalstis",
-"title": "Salīdzinām cenas! Vai Latvijā par videospēļu abonementiem maksājam vairāk nekā kaimiņvalstīs?",
-"summary": "Tuvojoties Ziemassvētkiem, daudzi domā par dāvanām, kas patiesi iepriecinātu tuviniekus. Ja ģimenē vai draugu lokā ir videospēļu cienītājs, viena no idejām varētu būt spēļu abonements. Tas ļauj par noteiktu mēneša vai gada maksu piekļūt dažādām spēlēm vai spēlēt tiešsaistē kopā ar draugiem. Tomēr pi",
-"pub": "2026-12-18",
-"source": "la.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/tris-dienam-roberto-meloni-apjuk-par-omes-verienigo-ballites-planu-paliga-nak-par-andris-kivics",
-"title": "“Trīs dienām?” Roberto Meloni apjūk par omes vērienīgo ballītes plānu; palīgā nāk pat Andris Kivičs",
-"summary": "Dziedātājs un pasākumu vadītājs Roberto Meloni sociālajos tīklos dalījies ar amizantu saraksti, kas viņa sekotājiem sagādājusi pamatīgu jautrību. Kāda sieviete vēlējusies nolīgt Meloni savas omes ballītei itāļu stilā, taču viens jautājums mākslinieku pamatīgi samulsinājis. “Labdien! Manai omei ir pl",
-"pub": "2026-12-18",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/koris-pa-saulei-kaspars-zemitis-un-edgars-osleja-aicina-uz-labdaribas-koncertu",
-"title": "Koris “Pa Saulei”, Kaspars Zemītis un Edgars Ošleja aicina uz labdarības koncertu",
-"summary": "18. decembrī plkst. 19.00 Baltezera baznīcā notiks Ziemassvētku labdarības koncerts “Staro”, kurā saziedotie līdzekļi tiks novirzīti biedrības “Ģimenes Šūpulis” Patvēruma mājai, kas jau vairāk nekā 10 gadus dod patvērumu grūtībās nonākušām grūtniecēm un jaunajām māmiņām. “Koncerta nosaukums “Staro” ",
-"pub": "2026-12-18",
-"source": "la.lv",
-"score": 15
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/literatura/18.12.2026-par-latvijas-dzejas-slama-cempioni-atzita-justine-bondare.a676888/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Par Latvijas dzejas slama čempioni atzīta Justīne Bondare",
-"summary": "Dzejas slams ir sacensību formāta pasākums, kurā autori klātienē izpilda savus oriģināldzejoļus publikas un žūrijas priekšā. Priekšnesumam parasti ir stingri laika un šova elementu ierobežojumi, bet vērtēšana norisinās vairākās kārtās. 17. decembrī, gada noslēdzošajā tikšanās reizē, tika noteikts La",
-"pub": "2026-12-18",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/18.12.2026-labdaribas-pasakuma-sapuce-grutibas-nonakusas-jaunietes.a676872/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Labdarības pasākumā sapucē grūtībās nonākušas jaunietes",
-"summary": "Svētku sajūtu un jaunas zināšanas kā dāvanu meitenēm, kuru ikdiena bijusi skarba, jau piekto reizi dāvā nevalstiskā organizācija \"Patvērums ģimenei\". Labdarības pasākums \"Tavs laiks mirdzēt\" stiprina jauniešu pašvērtējumu un ticību sev, dāvinot vizuālas pārvērtības un sniedzot apkārtējo atbalstu.",
-"pub": "2026-12-18",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/18.12.2026-divi-kilometri-lampinu-un-prieka-aizpute-uz-svetkiem-kosi-izgaismo-maju.a676847/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Divi kilometri lampiņu un prieka: Aizputē uz svētkiem koši izgaismo māju",
-"summary": "Zvejnieku ģimenes māju Aizputē var pamanīt jau pa gabalu – tā visa, no pamatiem līdz pat jumta korei, zaigo košās krāsās. Saimnieki saka: tas gada tumšāko laiku padara gaišāku, turklāt prieks ir ne tikai viņu pieciem bērniem, bet arī ikvienam, kas te iet garām vai iegriežas nofotografēties.",
-"pub": "2026-12-18",
-"source": "lsm.lv",
-"score": 6
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/18.12.2026-ziemassvetku-laika-seniori-pansionatos-ilgojas-pec-tuvinieku-apmeklejuma.a676877/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Ziemassvētku laikā seniori pansionātos ilgojas pēc tuvinieku apmeklējuma",
-"summary": "Ziemassvētkus Rēzeknes pensionāru sociālo pakalpojumu centrā šogad sagaida 177 iemītnieki. Lai arī svētku laikā seniorus priecē koncerti, ekskursijas un sarūpētās dāvanas, visvairāk sirds ilgojas, kad viņus apciemos viņu mīļie tuvinieki.",
-"pub": "2026-12-18",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/muzika/18.12.2026-latvijas-muzikas-lielais-koncerts-2027-gada-programma-izcels-latviesu-kino-melodijas.a676889/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Latvijas mūzikas lielais koncerts 2027. gada programmā izcels latviešu kino melodijas",
-"summary": "Mežaparka Lielajā estrādē 2027. gada 5. jūnijā sesto reizi notiks Lielais koncerts. Šoreiz programma aicinās piedzīvot latviešu populāro mūziku kino skaņās – ar zināmām melodijām, īpaši šim vakaram radītām aranžijām, pārsteidzošām mākslinieku sadarbībām un iespaidīgu vizuālo stāstu, pavēstīja pasāku",
-"pub": "2026-12-18",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/iskusstvo/17.12.2026-klassik-latviiskogo-izobrazitelnogo-iskusstva-oleg-tillbergs-ukraincy-derzat-front-tretei-mirovoi.a676712/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Классик латвийского изобразительного искусства Олег Тиллбергс: «Украинцы держат фронт третьей мировой»",
-"summary": "В пространстве Mediahub (Рига, улица Меркеля, 21) до апреля 2027 года проходит выставка работ политических эмигрантов. Среди них — военная (или антивоенная) работа Олега Тиллбергса, который вернулся к творчеству после двадцатилетнего перерыва.",
-"pub": "2026-12-18",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/obschestvo/18.12.2026-ukrainskaia-nedelia-v-latvii-s-19-po-27-dekabria-predlozeniia-i-priglaseniia.a676873/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Украинская неделя в Латвии с 19 по 27 декабря. Предложения и приглашения",
-"summary": "Публикуем подборку некоторых мероприятий ближайшей недели, которые устраиваются для украинцев, самими украинцами или могут быть интересными для украинцев Латвии.",
-"pub": "2026-12-18",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://rus.lsm.lv/statja/novosti/obschestvo/18.12.2026-ctoby-scaste-ne-obernulos-nescastem-ptac-preduprezdaet-ob-opasnyx-figurkax-po-kotorym-gadaiut-na-novyi-god.a676866/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Чтобы «счастье» не обернулось несчастьем: PTAC предупреждает об опасных фигурках, по которым гадают на Новый год",
-"summary": "В преддверии Нового года Центр защиты прав потребителей (PTAC) предупреждает о чрезмерном содержании свинца в отлитых фигурках, по которым гадают в праздник, желая узнать о своем счастье в наступающем году.",
-"pub": "2026-12-18",
-"source": "rus.lsm.lv",
-"score": 2
-},
-{
-"link": "https://jauns.lv/raksts/zinas/743161-portugales-dveseliskais-fado-simfoniskas-skanas-lnso-aicina-uz-tradicionalajiem-gadumijas-koncertiem",
-"title": "Portugāles dvēseliskais fado simfoniskās skaņās: LNSO aicina uz tradicionālajiem Gadumijas koncertiem",
-"summary": "Rīgas Kongresu namā 28. decembrī un 30. decembrī plkst. 19.00, kā arī 29. decembrī plkst. 18.00 koncertzālē \"Cēsis\" Latvijas Nacionālais simfoniskais orķestris (LNSO) aicina uz tradicionālajiem Gadumijas koncertiem. Šogad svētku koncertprogrammas uzmanības centrā – krāšņa simfoniskā orķestra un Port",
-"pub": "2026-12-18",
-"source": "jauns.lv",
-"score": 12
-},
-{
-"link": "https://rus.jauns.lv/article/afisha/743010-zvezdnoe-nebo-priamo-v-cerkvi-kak-vygliadit-neobycnaia-svetovaia-vystavka",
-"title": "Звездное небо прямо в церкви: как выглядит необычная световая выставка",
-"summary": "В Реформатской церкви в Старой Риге до 31 декабря проходит мультимедийная выставка INTERLUDE. Otkrito побывал там и увидел, как световые проекции преображают старинную церковь.",
-"pub": "2026-12-18",
-"source": "rus.jauns.lv",
-"score": 4
-},
-{
-"link": "https://rus.jauns.lv/article/afisha/742991-nosovye-platki-ne-ponadobiatsia-bermudu-divsturis-obeshhaet-masstabnyi-seans-terapii-dlia-razbityx-serdec",
-"title": "Носовые платки не понадобятся: Bermudu Divstūris обещает масштабный сеанс терапии для разбитых сердец",
-"summary": "Латвийская группа Bermudu Divstūris представила новую песню Sirds lupatās и видеоклип на нее. Одновременно музыканты анонсировали масштабный концерт, который состоится 11 сентября 2027 года в Xiaomi Arena.",
-"pub": "2026-12-18",
-"source": "rus.jauns.lv",
-"score": 2
-},
 {
 "link": "https://www.tvnet.lv/8604290/vai-par-naudu-var-nopirkt-prieku-ka-svetku-laika-teret-gudrak-un-dzivot-priecigak",
 "title": "Vai par naudu var nopirkt prieku? Kā svētku laikā tērēt gudrāk un dzīvot priecīgāk",
@@ -4890,6 +4714,182 @@
 "pub": "2026-12-26",
 "source": "delfi.lv",
 "score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/laika-zinas/26.12.2026-otrie-ziemassvetki-bus-makonaini-un-vietam-nedaudz-lietaini.a677622/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Otrie Ziemassvētki būs mākoņaini un vietām nedaudz lietaini",
+"summary": "Sestdien, Otrajos Ziemassvētkos, Latvijā būs lielākoties mākoņains laiks, vietām ziemeļrietumu rajonos nedaudz līs, prognozē Latvijas Vides, ģeoloģijas un meteoroloģijas centrs.",
+"pub": "2026-12-26",
+"source": "lsm.lv",
+"score": 5
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/26.12.2026-no-redakcijas-uzdevuma-par-kulturvesturisku-dokumentu-aigara-hibnera-fotografiju-izstade-melnbalta-pavilosta-1991-novembris.a677112/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "No redakcijas uzdevuma par kultūrvēsturisku dokumentu. Aigara Hibnera fotogrāfiju izstāde «Melnbalta Pāvilosta. 1991. novembris»",
+"summary": "Pāvilostas novadpētniecības muzejā līdz janvāra beigām skatāma Aigara Hibnera fotogrāfiju izstāde \"Melnbalta Pāvilosta 1991. novembris\".",
+"pub": "2026-12-26",
+"source": "lsm.lv",
+"score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/26.12.2026-nmpd-operativas-vadibas-centra-vaditaja-raita-krisjane-svetku-traumas-atkartojas-gadu-no-gada.a677609/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "NMPD Operatīvās vadības centra vadītāja Raita Krišjāne: «Svētku traumas» atkārtojas gadu no gada",
+"summary": "Nepatīkami atgadījumi svētkos gadu gaitā daudz nemainās – ik Ziemassvētkus bērni gūst apdegumus, bet gadumijā atkārtojas nopietnas ar uguņošanu saistītas traumas. Neatliekamās medicīniskās palīdzības dienesta Operatīvās vadības centra vadītāja Raita Krišjāne no sabiedrības sagaida lielāku atbildību ",
+"pub": "2026-12-26",
+"source": "lsm.lv",
+"score": 8
+},
+{
+"link": "https://rus.lsm.lv/statja/novosti/obschestvo/26.12.2026-v-period-prazdnikov-mosenniki-polzuiutsia-speskoi-i-nastroeniem-liudei-eksperty.a677610/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "В период праздников мошенники пользуются спешкой и настроением людей — эксперты",
+"summary": "Во время празднования Рождества и подготовки к Новому году люди подвержены повышенному риску стать жертвами мошенников, предупреждают Госполиция и эксперты по кибербезопасности. Преступники пытаются воспользоваться праздничным настроением, спешкой и доверием людей, создавая поддельные сайты с якобы ",
+"pub": "2026-12-26",
+"source": "rus.lsm.lv",
+"score": 6
+},
+{
+"link": "https://rus.lsm.lv/statja/za-efirom/tochka-zrenija/26.12.2026-oleg-kudrin-predprazdnicnoe-pesni-paulsa-na-ukrainskom-kak-istocnik-radosti.a677458/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Олег Кудрин. Предпраздничное — песни Паулса на украинском как источник радости",
+"summary": "Главное событие года для меня — то, что Украина жива, Украина держится. Конечно, там очень трудно. На фронте. И в тылу. Особенно зимой. Но и в самых тяжелых условиях нужны радость, свет, надежда. Поэтому так трогательно смотрятся приметы рождественских, новогодних праздников в Украине. Ведь это праз",
+"pub": "2026-12-26",
+"source": "rus.lsm.lv",
+"score": 8
+},
+{
+"link": "https://www.tvnet.lv/8607541/pirmajos-ziemassvetkos-latvija-piekerti-septini-stipri-iereibusi-autovaditaji",
+"title": "Pirmajos Ziemassvētkos Latvijā pieķerti septiņi stipri iereibuši autovadītāji",
+"summary": "Piektdien, 25. decembrī, Latvijā pieķerti septiņi stipri iereibuši autovadītāji, informēja Valsts policijā.",
+"pub": "2026-12-26",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.tvnet.lv/8607526/kijiva-atkal-dard-spradzieni-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem",
+"title": "Kijivā atkal dārd sprādzieni: Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+"summary": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+"pub": "2026-12-26",
+"source": "tvnet.lv",
+"score": 3
+},
+{
+"link": "https://www.tvnet.lv/8607499/otrajos-ziemassvetkos-gaiss-latvija-iesils-lidz-6-gradiem",
+"title": "Otrajos Ziemassvētkos gaiss Latvijā iesils līdz +6 grādiem",
+"summary": "Sestdien, Otrajos Ziemassvētkos, Latvijā būs lielākoties mākoņains laiks, vietām ziemeļrietumu rajonos nedaudz līs, prognozē Latvijas Vides, ģeoloģijas un meteoroloģijas centrs.",
+"pub": "2026-12-26",
+"source": "tvnet.lv",
+"score": 5
+},
+{
+"link": "https://www.apollo.lv/8606812/mana-dvesele-raudaja-maris-pilacis-par-ziemassvetku-vecisa-darba-neredzamo-pusi",
+"title": "\"Mana dvēsele raudāja.\" Māris Pīlācis par Ziemassvētku vecīša darba neredzamo pusi",
+"summary": "Aiz baltās bārdas un sarkanā mēteļa ir cilvēks, kurš prot ne tikai smīdināt, bet arī uzklausīt. Ziemassvētku vecītis Māris Pīlācis tic, ka katrā cilvēkā ir kas skaists, pat ja to ne vienmēr iespējams ieraudzīt uzreiz. Taču arī pašam prieka nesējam dzīve nav aiztaupījusi smagus pārbaudījumus.",
+"pub": "2026-12-25",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://rus.tvnet.lv/8607555/chto-proishodit-esli-rebenok-probuet-alkogol-uchenye-obnaruzhili-trevozhnuyu-svyaz",
+"title": "Что происходит, если ребенок пробует алкоголь? Ученые обнаружили тревожную связь",
+"summary": "Многие родители не видят ничего плохого в том, что во время торжественного мероприятия ребенок может сделать небольшой глоток шампанского или другого алкогольного напитка из бокала взрослого.",
+"pub": "2026-12-26",
+"source": "rus.tvnet.lv",
+"score": 4
+},
+{
+"link": "https://www.apollo.lv/8607543/pirmajos-ziemassvetkos-apzagti-divi-majokli",
+"title": "Pirmajos Ziemassvētkos apzagti divi mājokļi",
+"summary": "Pirmajos Ziemassvētkos Latvijā apzagti divi mājokļi, liecina Valsts policijas apkopotā informācija.",
+"pub": "2026-12-26",
+"source": "apollo.lv",
+"score": 4
+},
+{
+"link": "https://www.apollo.lv/8607528/isi-pec-pamiera-beigam-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem",
+"title": "Īsi pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+"summary": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+"pub": "2026-12-26",
+"source": "apollo.lv",
+"score": 3
+},
+{
+"link": "https://www.apollo.lv/8607511/otrajos-ziemassvetkos-daudzviet-latvija-turpinasies-koncerti-un-brivdabas-pasakumi",
+"title": "Otrajos Ziemassvētkos daudzviet Latvijā turpināsies koncerti un brīvdabas pasākumi",
+"summary": "Šodien, Otrajos Ziemassvētkos, reģionos turpināsies koncerti un brīvdabas pasākumi, liecina pasākumu rīkotāji sniegtā informācija.",
+"pub": "2026-12-26",
+"source": "apollo.lv",
+"score": 14
+},
+{
+"link": "https://www.apollo.lv/8607505/otrajos-ziemassvetkos-vietam-nedaudz-lis",
+"title": "Otrajos Ziemassvētkos vietām nedaudz līs",
+"summary": "Sestdien, Otrajos Ziemassvētkos, Latvijā būs lielākoties mākoņains laiks, vietām ziemeļrietumu rajonos nedaudz līs, prognozē Latvijas Vides, ģeoloģijas un meteoroloģijas centrs.",
+"pub": "2026-12-26",
+"source": "apollo.lv",
+"score": 5
+},
+{
+"link": "https://bb.lv/statja/kultura/2026/12/26/kuda-poexat-vo-vtoroi-den-rozdestva-koncerty-v-zamkax-prazdnicnye-guliania-i-bal?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Куда поехать во второй день Рождества: концерты в замках, праздничные гулянья и бал",
+"summary": "Тем, кто устал сидеть за праздничным столом, в эту субботу есть куда отправиться. Во второй день Рождества в разных уголках Латвии состоятся музыкальные спектакли, концерты в старинных замках и церквях, детские мероприятия и даже рождественский бал.",
+"pub": "2026-12-26",
+"source": "bb.lv",
+"score": 17
+},
+{
+"link": "https://bb.lv/statja/lifenews/2026/12/26/eto-latviiskie-konfety-princessa-anna-polucila-neobycnyi-podarok-na-rozdestvo?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "«Это латвийские конфеты»: принцесса Анна получила необычный подарок на Рождество",
+"summary": "Латвийские шоколадные трюфели оказались в руках британской принцессы Анны во время традиционной рождественской встречи королевской семьи с жителями и гостями Сандрингема. Сладости ей вручила девушка из Латвии, приехавшая посмотреть на праздничное шествие. Как сообщает tv3.lv, принцесса с улыбкой при",
+"pub": "2026-12-26",
+"source": "bb.lv",
+"score": 4
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/12/26/oblacno-no-bez-morozov-cem-poraduet-pogoda-v-subbotu?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Облачно, но без морозов: чем порадует погода в субботу",
+"summary": "Во второй день Рождества в Латвии сохранится теплая для конца декабря погода. В большинстве районов страны осадков не ожидается, поэтому ничто не помешает праздничным прогулкам, хотя на морском побережье усилится ветер.",
+"pub": "2026-12-26",
+"source": "bb.lv",
+"score": 3
+},
+{
+"link": "https://www.la.lv/sanktpeterburga-svetku-egle-iemirdzas-ukrainas-karoga-krasas",
+"title": "VIDEO. Putinam būs vajadzīga dubulta deva validola… Sanktpēterburgā svētku egle iemirdzas Ukrainas karoga krāsās",
+"summary": "Pašā Sanktpēterburgas sirdī kaut kas acīmredzami nogājis greizi – milzīgā svētku egle pilsētas centrā pārsteigusi garāmgājējus, iemirdzoties Ukrainas karoga krāsās. Krievijā, Sanktpēterburgā, uzstādīta 20 metrus augsta Ziemassvētku egle, mirdzošas planētas un 89 zvaigznes, kas simbolizē reģionu skai",
+"pub": "2026-12-26",
+"source": "la.lv",
+"score": 8
+},
+{
+"link": "https://www.la.lv/video-britu-karaliska-gimene-ziemassvetkos-tiek-pie-latvijas-saldumiem-zimigais-bridis-iemuzinats-video",
+"title": "VIDEO. Britu karaliskā ģimene Ziemassvētkos tiek pie Latvijas saldumiem: zīmīgais brīdis iemūžināts video",
+"summary": "Šajos Ziemassvētkos Lielbritānijas karaliskajai ģimenei bija iespēja nogaršot Latvijā ražotus našķus. Tradicionālās svētku satikšanās laikā Sandringemā “Pūres šokolādes” trifeles tika pasniegtas gan karaļa Čārlza māsai princesei Annai, gan prinča Viljama un princeses Ketrīnas dēliem – Džordžam un Lu",
+"pub": "2026-12-26",
+"source": "la.lv",
+"score": 14
+},
+{
+"link": "https://www.la.lv/krievija-tulit-pec-ziemassvetku-pamiera-beigam-ar-raketem-un-droniem-uzbruk-kijivai",
+"title": "Krievija tūlīt pēc Ziemassvētku pamiera beigām ar raķetēm un droniem uzbrūk Kijivai",
+"summary": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas. “Eksplozijas Kijivā,” platformā “Telegram” rakstīja Kijivas mērs Vitālijs Kličko. Viņš norādīja, ka pilsēta ir pa",
+"pub": "2026-12-26",
+"source": "la.lv",
+"score": 7
+},
+{
+"link": "https://www.la.lv/pirms-30-gadiem-gaisa-temperatura-otrajos-ziemassvetkos-parsniedza-30-gradus-ko-sinoptiki-sola-sodien",
+"title": "Pirms 30 gadiem gaisa temperatūra Otrajos Ziemassvētkos pārsniedza -30 grādus: ko sinoptiķi sola šodien?",
+"summary": "Sestdien, Otrajos Ziemassvētkos, Latvijā būs lielākoties mākoņains laiks, vietām ziemeļrietumu rajonos nedaudz līs, prognozē Latvijas Vides, ģeoloģijas un meteoroloģijas centrs. Pūtīs lēns līdz mērens dienvidu, dienvidrietumu vējš, kas no dienas vidus jūras piekrastē brāzmās sasniegs 15 metrus sekun",
+"pub": "2026-12-26",
+"source": "la.lv",
+"score": 5
+},
+{
+"link": "https://www.la.lv/cukurs-nepalidzes-ka-saglabat-dzivo-ziemassvetku-egliti-ka-jaunu-lidz-pat-8-nedelam",
+"title": "Cukurs nepalīdzēs: kā saglabāt dzīvo Ziemassvētku eglīti kā jaunu līdz pat 8 nedēļām",
+"summary": "Lai dzīvā eglīte nostāvētu līdz Jaunajam gadam un pat vēl ilgāk, tai nepieciešams tikai svaigs, taisns griezums un daudz tīra ūdens, savukārt cukurs, aspirīns vai speciālie “mēslojumi” kokam nepalīdzēs. Ne mazāka nozīme ir arī sugai, raksta bloga Garden Betty dibinātāja, dārzniece Linda Laja, kura k",
+"pub": "2026-12-26",
+"source": "la.lv",
+"score": 4
 }
 ],
 "portal_errors": {
@@ -8778,31 +8778,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://jauns.lv/raksts/zinas/740086-video-rigas-ielas-atgriezas-svetku-brinums-cela-dosies-ziemassvetku-tramvajs",
-"https://jauns.lv/raksts/izklaide/739991-joprojam-zilbinosa-93-gadus-veca-dzoana-kolinsa-apmekle-ziemassvetku-pasakumu-londona-smalka-kleita-ar-atkailinatiem-pleciem",
-"https://rus.jauns.lv/article/novosti/740089-video-v-rige-teper-mozno-prokatitsia-na-rozdestvenskom-tramvae-no-kak-ego-naiti",
-"https://rus.jauns.lv/article/afisha/740074-foto-video-rozdestvenskaia-iarmarka-v-staroi-rige-uze-otkrylas-cto-prodaiut-cem-ugoshhaiut-i-kakie-ceny",
-"https://rus.jauns.lv/article/afisha/739993-kuda-sxodit-v-latvii-28-noiabria-zazzenie-elok-festivali-sveta-koncerty-i-iarmarki",
-"https://rus.jauns.lv/article/novosti/739450-takogo-v-iurmale-eshhe-ne-bylo-segodnia-zdes-zazgut-gigantskuiu-elku-i-otkroiut-festival-sveta",
-"https://pmo.ee/8591731",
-"https://pmo.ee/8591667",
-"https://www.delfi.lv/life/56010800/notikumi/120144196/foto-vecrigas-ziemassvetku-tirdzins-ir-atverts-cenas-gardumi-rokdarbi-un-svetku-noskana",
-"https://www.delfi.lv/kultura/8529646/art/120144362/tukuma-godina-karli-neili-kura-izstadi-reiz-centas-aizliegt",
-"https://bb.lv/statja/nasha-latvija/2026/11/28/cto-ziteli-latvii-bolse-vsego-xotiat-polucit-na-rozdestvo-dengi-zdes-ne-pomogut?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://bb.lv/statja/nasha-latvija/2026/11/28/ne-propustite-v-gorodax-latvii-na-etix-vyxodnyx-zazigaiutsia-elki?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.la.lv/decembris-serialu-faniem-bus-svetki-starte-10-skatambgabali-par-kuriem-runas-visi",
-"https://www.la.lv/50-struntini-skolas-zekei-tas-ir-bankrots-vecaki-saker-galvas-ziemassvetku-trakuma-prieksa",
-"https://www.lsm.lv/raksts/kultura/muzika/28.11.2026-le-guess-who-festivals-ko-latvija-piedavaja-viena-no-eiropas-lielakajiem-jaunas-muzikas-notikumiem.a673074/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/muzika/29.11.2026-baltiiskie-repeticii-kak-riga-vilnius-i-tallin-prozvucali-na-odnom-iz-glavnyx-festivalei-evropy.a672946/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kultura/28.11.2026-v-valke-perestanut-finansirovat-stavki-rukovoditelei-samodeiatelnyx-kollektivov-kotorye-ne-ucastvuiut-v-prazdnike-pesni-i-tanca.a673890/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/zinas/740132-mcdonalds-laujas-ziemassvetku-nostalgijai-cilveki-latvija-sajusma-par-ipasajiem-svetku-maltisu-komplektiem",
-"https://rus.jauns.lv/article/afisha/739626-dva-dnia-muzyki-vdali-ot-gorodskoi-suety-zdut-gostei-festivalia-faze",
-"https://rus.jauns.lv/article/afisha/740066-v-etom-latviiskom-gorode-v-dekabre-stoit-zagliadyvat-v-cuzie-okna-i-vot-pocemu",
-"https://rus.jauns.lv/article/znamenitosti/740103-libo-dostoino-starees-libo-umiraes-62-letniaia-monika-bellucci-vyskazalas-o-vozraste",
-"https://pmo.ee/8591809",
-"https://pmo.ee/8591857",
-"https://www.delfi.lv/life/56017216/majas/120144234/tris-vienkarsi-veidi-ka-majas-radit-svetku-noskanu-vel-bridi-pirms-ziemassvetku-eglites",
-"https://bb.lv/statja/nasha-latvija/2026/11/28/po-latvii-nacal-kursirovat-rozdestvenskii-poezd-kak-na-nego-popast-raspisanie?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://bb.lv/statja/nasha-latvija/2026/11/28/v-iurmale-zazgli-samuiu-vysokuiu-v-istorii-rozdestvenskuiu-elku?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://bb.lv/statja/nasha-latvija/2026/11/28/za-prazdnicnym-nastroeniem-v-rigu-cto-udivilo-inostrancev-na-rozdestvenskoi-iarmarke-v-vecrige?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://bb.lv/statja/kultura/2026/11/28/ot-roskosnyx-limuzinov-do-bronirovannyx-vnedoroznikov-vatikan-raskryl-istoriiu-papamobilei?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
@@ -9577,7 +9552,32 @@
 "https://www.apollo.lv/8606617/isi-sirsnigi-un-priekpilni-ziemassvetku-novelejumi",
 "https://www.lsm.lv/raksts/dzive-stils/veseliba/24.12.2026-kur-akutos-gadijumos-sanemt-mediku-palidzibu-svetkos-ir-gan-attalinatas-iespejas-gan-dezurarsti.a677536/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://www.lsm.lv/raksts/dzive-stils/vesture/24.12.2026-tests-vai-viduslaiku-latvija-jau-eda-piparkukas-un-vai-riga-tiesam-bija-pirma-egle.a581199/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/vecaki-un-berni/bernu-audzinasana/24.12.2026-rasols-diendusa-un-loti-daudz-emociju-ka-palidzet-bernam-izbaudit-svetkus.a676193/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+"https://www.lsm.lv/raksts/vecaki-un-berni/bernu-audzinasana/24.12.2026-rasols-diendusa-un-loti-daudz-emociju-ka-palidzet-bernam-izbaudit-svetkus.a676193/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/kulturtelpa/24.12.2026-ak-eglite-ak-eglite-kapec-mes-tevi-rotajam.a580991/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/24.12.2026-mini-zoo-vietalvas-pagasta-sogad-pirmo-reizi-apmekletajus-uznem-ari-ziema-svetku-laika.a677456/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/laika-zinas/24.12.2026-svetku-diena-bus-apmakusies-vietam-ari-lis.a677532/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/vecaki-un-berni/radosas-idejas-katrai-dienai/24.12.2026-pusnakti-plikai-beninos-stavet-zedenus-skaitit-kaiminus-klausities-sencu-gudribas-nakotnes-zilesanai-ziemassvetkos.a488562/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/24.12.2026-kuldigas-maiznica-celms-maize-ar-cepsanas-un-dalisanas-prieku.a677433/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/dzive-stils/vesture/24.12.2026-egli-vareja-pat-apgazt-lai-tiktu-pie-mandariniem-un-konfektem-jugendstila-muzeja-atklaj-19-gadsimta-svetku-tradicijas.a677089/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/dzive-stils/virtuve/24.12.2026-ka-latgale-svin-kucu-vakaru-slisanu-gimene-galda-cel-pasu-audzetu-kviesu-kucu.a677502/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/mir/24.12.2026-napadenie-rf-na-ukrainu-v-slucaiax-naruseniia-rossiei-perimiriia-ukraina-budet-deistvovat-zerkalno-ssa-zapustili-monitoring.a677535/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/obschestvo/24.12.2026-ne-podarite-babuske-gripp-na-rozdestvo.a677519/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/kultura/24.12.2026-ax-elocka-ax-elocka-pocemu-my-tebia-ukrasaem.a677088/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/analitika/24.12.2026-v-kakix-kraiax-latvii-polucilos-sozdat-samoe-prazdnicnoe-nastroenie.a677465/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.tvnet.lv/8607059/pirms-ziemassvetku-pamiera-krievija-uz-ukrainu-raidijusi-desmitiem-dronu",
+"https://www.tvnet.lv/8607051/rietumu-kristiga-pasaule-svin-ziemassvetku-vakaru",
+"https://www.tvnet.lv/8607050/bernu-slimnica-atgadina-ka-svetkos-sanemt-medicinisko-palidzibu",
+"https://www.tvnet.lv/8160084/spikeris-ziemassvetku-pantiniem-un-novelejumiem",
+"https://www.tvnet.lv/8385169/ziemassvetku-ticejumi-lai-daudz-naudas-un-maz-asaru-ed-zirnus-nelaizi-pirkstus-un-sildi-runci",
+"https://www.tvnet.lv/8602417/karalisko-gimenu-ziemassvetku-apsveikumi",
+"https://www.tvnet.lv/8607000/ziemassvetkos-mainisies-veikalu-un-tirdzniecibas-centru-darba-laiks",
+"https://www.tvnet.lv/8606982/ziemassvetki-bez-sniega-kads-laiks-gaidams-svetku-brivdienas",
+"https://rus.tvnet.lv/8607045/detskaya-bolnica-prizyvaet-v-prazdniki-polzovatsya-udalennymi-konsultaciyami-pediatra",
+"https://www.delfi.lv/193/politics/120147729/rietumu-kristiga-pasaule-svin-ziemassvetku-vakaru",
+"https://www.delfi.lv/life/56017218/atputa/120147546/detalizets-celvedis-kur-jaliek-nazis-glaze-vai-maizes-skivitis-jeb-ka-klat-svetku-galdu",
+"https://www.delfi.lv/193/politics/120147595/uzzina-kur-sanemt-medicinisko-palidzibu-svetku-brivdienas",
+"https://www.apollo.lv/8607040/aptauja-ko-latvijas-iedzivotaji-visvairak-velas-sanemt-ziemassvetkos",
+"https://www.apollo.lv/8606708/pasaku-varoni-ziemassvetku-vecitis-un-muzikali-prieksnesumi-svetku-programma-daugavpili"
 ],
 "tips_debug": {
 "date": "2026-12-24",
