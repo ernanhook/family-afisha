@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.6994583999999995,
-"calls": 140
+"cost": 0.7000607999999995,
+"calls": 141
 },
 "last_digest": "2026-12-24",
 "shown_ongoing": {
@@ -91,22 +91,6 @@
 "count": 24
 },
 "portal_queue": [
-{
-"link": "https://sejas.tvnet.lv/8604583/portugalis-norvegija-kurs-driz-viesosies-riga-saruna-ar-dirigentu-rui-migelu-markesu",
-"title": "Portugālis Norvēģijā, kurš drīz viesosies Rīgā. Saruna ar diriģentu Ruī Migelu Markešu",
-"summary": "Latvijas Nacionālā simfoniskā orķestra (LNSO) Gadumijas koncertos, kas norisināsies decembra nogalē Rīgā un Cēsīs, līdzās simfoniskās mūzikas pērlēm likti portugāļu piesātinātais fado un dažas dzirkstošas simfoniskās miniatūras no Portugāles komponistu daiļrades.",
-"pub": "2026-12-19",
-"source": "tvnet.lv",
-"score": 4
-},
-{
-"link": "https://www.tvnet.lv/8601196/ko-likt-galda-ziemassvetkos-lai-pagarinatu-muzu",
-"title": "Ko likt galdā Ziemassvētkos, lai pagarinātu mūžu?",
-"summary": "Vidējais latvietis uz Ziemassvētku galda ik gadu noteikti liek šādus fundamentus: sulīgas kotletes, štovētus kāpostus, vārītus karpeļus, raibu rasolu, rocīgāks – arī karbonādes. Tomēr nu jau kādu laiku zinātnieki iesaka šīm, bez šaubām, debešķīgi garšīgajām un veselīgajām ēdmaņām pievienot vēl kādu ",
-"pub": "2026-12-19",
-"source": "tvnet.lv",
-"score": 4
-},
 {
 "link": "https://www.tvnet.lv/8603276/atrodi-sevi-svetku-noskana-klat-cilveki-pulcejas-pie-ziemassvetku-vecisa-un-legendaras-coca-cola-automasinas",
 "title": "ATRODI SEVI! ⟩ Svētku noskaņa klāt! Cilvēki pulcējas pie Ziemassvētku vecīša un leģendārās \"Coca-Cola\" automašīnas",
@@ -4890,6 +4874,22 @@
 "pub": "2026-12-26",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/cilvekstasti/27.12.2026-tas-ir-musu-ralfins-talantigais-liepajnieks-ir-aktieris-frizieris-un-jau-cetrus-gadus-ari-ziemassvetku-vecitis.a677210/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "«Tas ir mūsu Ralfiņš.» Talantīgais liepājnieks ir aktieris, frizieris un jau četrus gadus arī Ziemassvētku vecītis",
+"summary": "Liepājniekam Ralfam Jēkabsonam dienas šķiet aplam īsas, taču viss ir jāpaspēj. Lielākā viņa aizraušanās ir teātris, kas tiek spēlēts jau no pirmajām klasēm skolā. Viņam svarīgs ir ikkatrs spēlētais tēls un pats vienkāršākais vēstījums, ko jaunais, pēc lielajām skatuvēm nealkstošais aktieris grib pau",
+"pub": "2026-12-27",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://rus.tvnet.lv/8607636/v-voskresene-vo-mnogih-mestah-proydet-nebolshoy-dozhd",
+"title": "В воскресенье во многих местах пройдет небольшой дождь",
+"summary": "Воскресенье ожидается облачным и местами с небольшим дождем, прогнозирует Латвийский центр окружающей среды, геологии и метеорологии.",
+"pub": "2026-12-27",
+"source": "rus.tvnet.lv",
+"score": 6
 }
 ],
 "portal_errors": {},
@@ -8775,31 +8775,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://www.la.lv/5-pasakaini-ziemassvetku-tirdzini-eiropa-kur-nav-turistu-pulu-un-karstvins-nemaksa-veselu-bagatibu-viens-tirdzins-ir-tepat-kaiminos",
-"https://www.la.lv/beidzot-ari-pieaugusajiem-savs-happy-meal-jauna-akcija-ir-tik-vilinosa-ka-uz-mcdonalds-steidz-pat-pieaugusie",
-"https://www.la.lv/foto-kura-ir-visskaistaka-iedegtas-visu-triju-baltijas-valstu-galvaspilsetu-centralas-egles",
-"https://www.lsm.lv/raksts/zinas/latvija/29.11.2026-tornkalna-iemirdzas-ziemassvetku-darzs.a673946/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/zinas/740254-ievertejiet-ka-sniega-karalienes-motivos-daugavpili-iemirdz-pilsetas-galvena-egle",
-"https://jauns.lv/raksts/zinas/740251-luk-kada-rosiba-valdijusi-atklataja-ziemassvetku-tirdzina-doma-laukuma-foto",
-"https://pmo.ee/8591316",
-"https://www.lsm.lv/raksts/kultura/kilograms-kulturas/30.11.2026-kulturas-gaisma-gada-tumsakaja-laika-ko-redzet-un-piedzivot-sonedel.a673956/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/zinas/latvija/30.11.2026-liepajas-ziemassvetku-egle-kluvusi-baltaka-atvadas-no-sarkanajam-bumbam.a673948/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/novosti/samoupravlenija/30.11.2026-v-torniakalnse-zasiial-rozdestvenskii-sad.a673955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/zinas/740264-tukstosiem-gaisminu-un-jauna-tradicija-jelgava-saposusies-ziemassvetkiem",
-"https://rus.jauns.lv/article/novosti/740235-kto-toropitsia-tot-platit-vtridoroga-rizane-obsuzdaiut-ceny-na-elki-za-mesiac-do-rozdestva",
-"https://pmo.ee/8592397",
-"https://www.la.lv/video-noklausies-tev-patiks-aktieru-duets-grabulis-izdod-ziemassvetku-graveju-masin-bralit-ej-tu-nost",
-"https://www.la.lv/20-spozas-un-viegli-realizejamas-idejas-ziemassvetku-elfa-darbiem-un-nedarbiem-kas-liks-berniem-spiegt-no-sajusmas",
-"https://www.lsm.lv/raksts/kultura/muzika/30.11.2026-tas-bija-vesturisks-mirklis-riga-viesojas-legendarais-trompetists-vintons-marsaliss.a674100/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/30.11.2026-roze-un-maigais-briesmonis-kino-repertuaru-jaunumos-riga-iff-filmas.a674040/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/maksla/30.11.2026-muzigais-partapsanas-cikls-un-trauslais-dzivibas-speks-laimdotas-malles-izstade-zvaigznu-putekli.a674016/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/muzika/30.11.2026-eto-byl-istoriceskii-moment-v-rige-vystupaet-legendarnyi-trubac-uinton-marsalis.a674125/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kino/30.11.2026-roza-i-neznyi-monstr-filmy-riga-iff-v-novom-kinoprokate.a674055/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/iskusstvo/30.11.2026-vecnyi-cikl-prevrashhenii-i-xrupkaia-sila-zizni-vystavka-laimdoty-malle-zvezdnaia-pyl.a674017/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://pmo.ee/8592785",
-"https://www.delfi.lv/life/56017218/atputa/120144140/cik-sogad-maksa-ziemassvetku-vecisa-ruku-vai-elfu-izsaukums-uz-majam-skolam-un-bernudarziem",
-"https://www.delfi.lv/life/56017218/atputa/120144544/ko-likt-zem-eglites-lai-trapitu-desmitnieka-gramatu-blogeres-ieteikumi",
-"https://rus.delfi.lv/57860/latvia/120144568/rashody-na-festival-sveta-v-yurmale-vyzvali-voprosy-deputat-obratilsya-v-goskontrol",
 "https://bb.lv/statja/nasha-latvija/2026/11/30/prazdnik-sveta-za-125-milliona-evro-v-iurmale-trebuiut-proverit-rasxody-na-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.la.lv/kamer-valsts-mekle-kur-ietaupit-indriksone-atgadina-par-tiem-kurus-nedrikst-aizmirst",
 "https://www.la.lv/vecgada-ballite-ar-musiqq-kura-pilseta-vini-ieskandinas-jauno-gadu",
@@ -9574,7 +9549,32 @@
 "https://www.lsm.lv/raksts/dzive-stils/vesture/24.12.2026-ziemassvetki-un-jaunais-gads-latvija-un-ukraina-kapec-mes-tos-svinam-gan-lidzigi-gan-atskirigi.a677258/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://www.lsm.lv/raksts/kultura/muzika/24.12.2026-tulkojumi-svetkos-maestro-raimonda-paula-dziesmas-ukrainu-valoda-ka-prieka-avots.a676862/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://rus.lsm.lv/statja/novosti/obschestvo/24.12.2026-policiia-mediki-i-pozarnye-prizyvaiut-zitelei-v-prazdnicnye-dni-zabotitsia-o-bezopasnosti.a677555/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/iskusstvo/24.12.2026-liubov-vtroem-bogema-i-sudba-vystavka-scastlivciki-v-xudozestvennom-muzee.a676157/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+"https://rus.lsm.lv/statja/kultura/iskusstvo/24.12.2026-liubov-vtroem-bogema-i-sudba-vystavka-scastlivciki-v-xudozestvennom-muzee.a676157/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.delfi.lv/laika-zinas/42384664/zinas/120147757/pirmie-ziemassvetki-bus-makonaini",
+"https://www.lsm.lv/raksts/dzive-stils/tehnologijas-un-zinatne/25.12.2026-ka-ar-maksliga-intelekta-palidzibu-var-nozagt-musu-datus-skaidro-eksperti.a677508/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/vecaki-un-berni/gimene/25.12.2026-sviniet-ta-ka-jums-ir-erti-eksperti-par-ziemassvetkiem-vienatne-un-paaudzu-konfliktiem.a677392/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/25.12.2026-ziemassvetku-skidonis-jau-305-celu-posmos-ieviesti-masas-ierobezojumi.a677574/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/obschestvo/25.12.2026-v-latvii-otmecaiut-pervyi-den-rozdestva.a677575/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/744018-rinkevics-ziemassvetku-rita-parsteidz-ar-aspratigu-sveicienu",
+"https://jauns.lv/raksts/zinas/743997-kristiga-pasaule-svin-pirmos-ziemassvetkus-tacu-jezus-dzimsanas-datums-joprojam-ir-noslepums",
+"https://jauns.lv/raksts/sievietem/742796-bralis-smejas-par-manu-naivo-ticesanu-latvijas-iedzivotaji-kas-vecaki-par-30-gadiem-atceras-savu-milako-bernibas-ziemassvetku-davanu",
+"https://jauns.lv/raksts/izklaide/743990-sakuma-biju-sokets-bet-ziemassvetku-davanu-stastos-dalas-martins-egliens-elita-patmalniece-janis-sipkevics-nansija-garkalne-un-citi",
+"https://jauns.lv/raksts/maja-un-darzs/743836-zeltaini-un-kraukskigi-no-arpuses-vidu-miksti-ka-pagatavot-nevainojamus-kartupelus-svetku-galdam",
+"https://jauns.lv/raksts/izklaide/743689-no-dziedosa-kamja-lidz-tualetes-poda-sedeklim-ar-kadam-ziemassvetku-davanam-cits-citu-parsteidz-britu-karalnama-parstavji",
+"https://jauns.lv/raksts/zinas/741925-ka-iztureties-pret-krieviem-ko-likt-preti-mezonibai-un-kad-isti-dzimis-jezus-uz-neertiem-jautajumiem-par-ziemassvetkiem-atbild-macitajs-juris-calitis",
+"https://jauns.lv/raksts/izklaide/743682-mazajam-carlijam-no-ziemassvetku-filmas-santa-klauss-jau-40-ar-ko-vins-nodarbojas-sodien",
+"https://rus.jauns.lv/article/novosti/744017-rozdestvenskii-xaos-v-ssa-sneznye-buri-navodneniia-i-tysiaci-zaderzannyx-aviareisov",
+"https://rus.jauns.lv/article/novosti/744005-papa-rimskii-v-rozdestvenskoi-propovedi-napomnil-miru-o-vremenax-xolodnoi-voiny",
+"https://www.tvnet.lv/8607296/pirmo-reizi-pieskirs-titulu-gada-cilveks-jelgava",
+"https://www.tvnet.lv/8607262/kristiga-pasaule-svin-pirmos-ziemassvetkus",
+"https://www.tvnet.lv/8607247/ziemassvetku-rita-dzivokli-daugavgriva-izcelies-ugunsgreks-divi-cilveki-izglabti",
+"https://www.tvnet.lv/8604118/vakardienas-rasols-brokastis-kapec-tas-var-but-bistams",
+"https://www.tvnet.lv/8607221/pirmajos-ziemassvetkos-bus-apmacies-un-lietains-laiks",
+"https://rus.tvnet.lv/8607290/foto-rinkevich-utrom-v-rozhdestvo-podelilsya-zabavnym-nablyudeniem",
+"https://www.delfi.lv/life/56017194/attiecibas/120147344/partneris-uzdavinaja-sliktu-ziemassvetku-davanu-iespejams-vins-velas-skirties",
+"https://www.delfi.lv/life/56017218/atputa/120147538/uz-rododendriem-decembri-ka-pastaiga-babite-izvertas-divarpus-stundu-ziemassvetku-piedzivojuma",
+"https://www.delfi.lv/193/politics/120147765/daugavgriva-dzivokla-ugunsgreka-ziemassvetku-rita-izglabti-divi-cilveki",
+"https://www.apollo.lv/8607266/foto-rinkevics-ziemassvetku-rita-dalas-amizanta-noverojuma"
 ],
 "tips_debug": {
 "date": "2026-12-24",
