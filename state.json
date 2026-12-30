@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2026-12",
-"cost": 0.7026764999999995,
-"calls": 145
+"cost": 0.7033873999999994,
+"calls": 146
 },
 "last_digest": "2026-12-24",
 "shown_ongoing": {
@@ -91,150 +91,6 @@
 "count": 24
 },
 "portal_queue": [
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/21/ni-lucika-prognoz-pogody-na-zavtra-ne-vnusaet-optimizma?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Ни лучика - прогноз погоды на завтра не внушает оптимизма",
-"summary": "Во вторник местами в Латвии образуется туман и пройдет небольшой дождь, при этом больше всего осадков будет ночью и утром в Латгале, прогнозируют синоптики. И ночью, и днем сохранится пасмурная погода, а температура воздуха составит +3...+6 градусов. Будет дуть слабый ветер, во многих местах будет п",
-"pub": "2026-12-21",
-"source": "bb.lv",
-"score": 10
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/21/scaste-est-prazdnicnyi-stol-za-25-evro-sans-vyigrat-500-evro?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Счастье – есть: праздничный стол за 25 евро + шанс выиграть 500 евро!",
-"summary": "Можно ли приготовить праздничный ужин, не потратив слишком много денег? Maxima Latvija предлагает три рецепта традиционных блюд общей стоимостью всего 24,89 евро. А покупки до 4 января 2027 года могут принести ещё и приятный сюрприз — возможность выиграть подарочную карту Maxima Latvija на 500 евро!",
-"pub": "2026-12-21",
-"source": "bb.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/5-vertigi-ieteikumi-ka-ziemassvetku-egliti-saglabat-zalu-pec-iespejas-ilgak",
-"title": "5 vērtīgi ieteikumi, kā Ziemassvētku eglīti saglabāt zaļu pēc iespējas ilgāk",
-"summary": "Ziemassvētku eglītes smarža un skaistums piepilda mājās svētku atmosfēru, taču tās svaigumu var saglabāt tikai ar pareizu aprūpi. Lai jūsu egle priecētu acis un ilgāk izskatītos svaiga, ir svarīgi ievērot dažus vienkāršus, bet efektīvus padomus.",
-"pub": "2026-12-21",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/sieviete-parsteigta-par-davanu-maisinu-cenam-rimi-veikala-vai-kads-tiesam-tos-perk",
-"title": "Beāte pārsteigta par dāvanu maisiņu cenām “Rimi” veikalā: “Vai kāds tiešām tos pērk?”",
-"summary": "Ziemassvētki jau pavisam tuvu, un daudzi steidz iegādāties pēdējās nepieciešamās lietas, lai pēc pāris dienām svētkos kopā ar saviem mīļajiem varētu apmainīties dāvanām. Taču, gatavojoties svētkiem, uzmanību piesaista ne tikai dāvanu saturs, bet arī to iesaiņošanas izmaksas. Kāda sieviete sociālajos",
-"pub": "2026-12-21",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/ziemassvetku-davana-pedeja-bridi-luk-4-idejas-lidz-13-eiro",
-"title": "Ziemassvētku dāvana pēdējā brīdī? Lūk, 4 idejas līdz 13 eiro",
-"summary": "Līdz Ziemassvētkiem atlikušas vien pāris dienas, un ne visiem izdodas parūpēties par dāvanām laikus. Tomēr pēdējā brīža dāvanu meklējumiem nav jāpārvēršas dārgā un nogurdinošā maratonā pa tirdzniecības centriem. Mazumtirgotājs “Lidl” piedāvā 4 dāvanu idejas, kuras iespējams īstenot vienā iepirkšanās",
-"pub": "2026-12-21",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/tv24-svetku-programma-2026-gada-nozimigako-notikumu-apskati-un-intervija-ar-valsts-prezidentu-edgaru-rinkevicu",
-"title": "TV24 svētku programmā – 2026. gada nozīmīgāko notikumu apskati un intervija ar Valsts prezidentu Edgaru Rinkēviču",
-"summary": "Ziemassvētku laikā TV24 piedāvās skatītājiem īpašu svētku programmu, kurā būs iespēja atskatīties uz 2026. gada nozīmīgākajiem notikumiem Latvijā un pasaulē, izvērtēt aizvadītā gada politiskos un starptautiskos izaicinājumus, kā arī dzirdēt Latvijas Valsts prezidenta Edgara Rinkēviča vērtējumu par v",
-"pub": "2026-12-21",
-"source": "la.lv",
-"score": 10
-},
-{
-"link": "https://www.la.lv/baltijas-iedzivotaji-sos-bernu-ciematu-berniem-veltijusi-vairak-neka-1500-ziemassvetku-velejumus",
-"title": "Baltijas iedzīvotāji SOS Bērnu ciematu bērniem veltījuši vairāk nekā 1500 Ziemassvētku vēlējumus",
-"summary": "Mīlestību, drošību, piepildītus sapņus un pēc iespējas vairāk priecīgu brīžu – šādus vēlējumus šogad bērniem, par kuriem rūpējas SOS Bērnu ciematu organizācijas Baltijā, veltījuši Latvijas, Lietuvas un Igaunijas iedzīvotāji. Ziemassvētku iniciatīva “Dāvināsim bērniem gaišākus Ziemassvētkus”, ko “Lid",
-"pub": "2026-12-21",
-"source": "la.lv",
-"score": 18
-},
-{
-"link": "https://jauns.lv/raksts/zinas/743548-latvija-cilvekiem-nav-naudas-bet-iedzivotaju-atklatie-terini-ziemassvetku-davanam-parsteidz",
-"title": "\"Latvijā cilvēkiem nav naudas, bet...\" – iedzīvotāju atklātie tēriņi Ziemassvētku dāvanām pārsteidz",
-"summary": "Kamēr pirmssvētku laikā pie lielveikaliem ir grūti atrast brīvu stāvvietu, sociālajos tīklos izvērsusies diskusija par iedzīvotāju tēriņiem Ziemassvētku dāvanām. Kādam pieticis ar 20 eiro, citi iztērējuši vairākus simtus, bet vēl kāds par vienu dāvanu vien samaksājis 1000 eiro.",
-"pub": "2026-12-21",
-"source": "jauns.lv",
-"score": 6
-},
-{
-"link": "https://jauns.lv/raksts/zinas/743501-kuldigas-slimnica-jaundzimuso-gimenem-dava-bezmaksas-fotosesijas",
-"title": "Kuldīgas slimnīcā jaundzimušo ģimenēm dāvā bezmaksas fotosesijas",
-"summary": "Lai iemūžinātu jaundzimušā pirmās dzīves dienas, svētku gaidīšanas laikā no 11. līdz 31. decembrim fotogrāfe Gita Bērziņa Kuldīgas slimnīcā dzimušo bērnu ģimenēm dāvā bezmaksas fotosesijas.",
-"pub": "2026-12-21",
-"source": "jauns.lv",
-"score": 8
-},
-{
-"link": "https://jauns.lv/raksts/par-veselibu/743536-pirms-svetkiem-pieaudzis-saslimuso-skaits-vsaa-izskatisanu-gaida-aptuveni-17-000-slimibas-pabalstu-pieprasijumu",
-"title": "Pirms svētkiem pieaudzis saslimušo skaits – VSAA izskatīšanu gaida aptuveni 17 000 slimības pabalstu pieprasījumu",
-"summary": "Valsts sociālās apdrošināšanas aģentūrā (VSAA) 21. decembrī izskatīšanu gaidījuši aptuveni 17 000 iesniegumu slimības pabalsta saņemšanai, liecina VSAA publicētā informācija platformā \"Facebook\".",
-"pub": "2026-12-21",
-"source": "jauns.lv",
-"score": 2
-},
-{
-"link": "https://jauns.lv/raksts/izklaide/743535-desmit-gadi-bez-dzordza-maikla-vina-ziemassvetku-hits-atkal-iekaro-pasauli",
-"title": "Desmit gadi bez Džordža Maikla: viņa Ziemassvētku hits atkal iekaro pasauli",
-"summary": "Šogad 25. decembrī apritēs desmit gadi kopš leģendārā britu dziedātāja Džordža Maikla nāves. Lai gan mākslinieka vairs nav mūsu vidū, viņa muzikālais mantojums turpina uzrunāt arvien jaunas klausītāju paaudzes. Vairāk nekā četras desmitgades pēc izdošanas grupas \"Wham!\" leģendārais Ziemassvētku hits",
-"pub": "2026-12-21",
-"source": "jauns.lv",
-"score": 4
-},
-{
-"link": "https://jauns.lv/raksts/izklaide/743534-ineses-galantes-ziemassvetku-koncertu-serija-pulceja-pilnas-zales-un-davaja-rigai-svetku-noskanu",
-"title": "Ineses Galantes Ziemassvētku koncertu sērija pulcēja pilnas zāles un dāvāja Rīgai svētku noskaņu",
-"summary": "Rīgā noslēgusies Ineses Galantes fonda Ziemassvētku koncertu sērija, kas no 10. līdz 12. decembrim norisinājās Rīgas Lutera baznīcā Torņakalnā un Rīgas Domā. Trīs koncertvakaru programmās satikās desmitiem izcilu mākslinieku, bet klausītājiem tika dāvāti trīs atšķirīgi muzikāli piedzīvojumi - koncer",
-"pub": "2026-12-21",
-"source": "jauns.lv",
-"score": 18
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/743566-riazenye-zaxvatili-ulicy-staroi-rigi-i-ustroili-ritualnoe-sziganie-brevna-video",
-"title": "Ряженые захватили улицы Старой Риги и устроили ритуальное сжигание бревна. ВИДЕО",
-"summary": "21 декабря в Старой Риге прошел традиционный Bluķa vakars - праздник зимнего солнцестояния с шествием ряженых и сжиганием бревна. Otkrito побывал на мероприятии и познакомился с древними латышскими традициями.",
-"pub": "2026-12-21",
-"source": "rus.jauns.lv",
-"score": 4
-},
-{
-"link": "https://rus.jauns.lv/article/lifestyle/743357-tri-znaka-zodiaka-proidut-poslednee-ispytanie-vselennoi-pered-2027-godom",
-"title": "Три знака зодиака пройдут последнее испытание Вселенной перед 2027 годом",
-"summary": "Год подходит к концу, но расслабляться пока рано. На начавшейся сегодня рождественской неделе трем знакам зодиака предстоит пройти последнее испытание Вселенной, прежде чем они смогут вступить в 2027 год еще более сильными и уверенными в себе.",
-"pub": "2026-12-21",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/743463-pered-prazdnikami-zitelei-latvii-prizyvaiut-potratit-neskolko-minut-na-vaznoe-delo",
-"title": "Перед праздниками жителей Латвии призывают потратить несколько минут на важное дело",
-"summary": "В преддверии длинных праздничных выходных Латвийский центр цифрового здравоохранения (LDVC) призывает жителей указать контактное лицо в системе E-veselība. Эта простая процедура может оказаться крайне важной, если человек неожиданно попадет в больницу и не сможет самостоятельно связаться с близкими.",
-"pub": "2026-12-21",
-"source": "rus.jauns.lv",
-"score": 7
-},
-{
-"link": "https://rus.jauns.lv/article/novosti/743454-britanskie-blogery-privezli-mamu-na-rozdestvenskuiu-iarmarku-v-rigu-oni-nasli-tolko-odin-minus",
-"title": "Британские блогеры привезли маму на рождественскую ярмарку в Ригу. Они нашли только один минус!",
-"summary": "Рождественская Рига стала очередной остановкой британских тревел-блогеров Таза и Либби, которые отправились в праздничное путешествие по странам Балтии вместе с мамой. Латвийская столица запомнилась иностранцам не только украшениями и необычными угощениями, но и отношением местных жителей.",
-"pub": "2026-12-21",
-"source": "rus.jauns.lv",
-"score": 4
-},
-{
-"link": "https://www.tvnet.lv/8605237/velsas-princis-un-princese-ziemassvetkus-ieskandina-ar-skaistam-gimenes-fotografijam",
-"title": "Velsas princis un princese Ziemassvētkus ieskandina ar skaistām ģimenes fotogrāfijām",
-"summary": "Lielbritānijas Velsas princis Viljams un princese Ketrīna šogad nolēmuši Ziemassvētku sveicienu padarīt īpaši personisku. Karaliskā ģimene publiskojusi sešas fotogrāfijas, kurās redzams ne tikai tradicionālais svētku portrets, bet arī jautrs ģimenes piedzīvojums mežā, meklējot Ziemassvētku eglīti.",
-"pub": "2026-12-21",
-"source": "tvnet.lv",
-"score": 14
-},
-{
-"link": "https://www.tvnet.lv/8051411/sadursme-virs-kanjona-laiks-kad-lidosana-vel-nebija-drosakais-parvietosanas-veids",
-"title": "Sadursme virs kanjona. Laiks, kad lidošana vēl nebija drošākais pārvietošanās veids",
-"summary": "Mūsdienās ceļošana ar lidmašīnu ir viens no drošākajiem pārvietošanās veidiem. Lai lidaparāts paceltos gaisā, ir jāievēro virkne drošības pasākumu, jāaizpilda kontrolsaraksti un vairākkārt jāpārliecinās, vai viss ir savās vietās un darba kārtībā. Noteikumu ir daudz, un tie ir ļoti stingri. Gaisa tel",
-"pub": "2026-12-21",
-"source": "tvnet.lv",
-"score": 4
-},
 {
 "link": "https://rus.tvnet.lv/8605625/pered-prazdnikami-mediki-prizyvayut-zhiteley-vnesti-v-sistemu-e-veseliba-dannye-kontaktnyh-lic",
 "title": "Перед праздниками медики призывают жителей внести в систему E-veselība данные контактных лиц",
@@ -4890,6 +4746,150 @@
 "pub": "2026-12-30",
 "source": "bb.lv",
 "score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/30.12.2026-nakama-pietura-nacionalais-teatris-recenzija-par-ditas-lurinas-izradi-per-se.a678031/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "«Nākamā pietura – Nacionālais teātris.» Recenzija par Ditas Lūriņas izrādi «Per se»",
+"summary": "Lai gan Nacionālā teātra aizkulises man kā ilggadējai teātra kritiķei, kura jau pirms 30 gadiem studiju ietvaros noskatījās izrādes mēģinājumu procesu tieši šeit, nav noslēpums, tomēr jāatzīst, ka Ditas Lūriņas kopā ar Igaunijas Mūzikas un teātra akadēmijas studiju biedriem un četriem Nacionālā teāt",
+"pub": "2026-12-30",
+"source": "lsm.lv",
+"score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/muzika/30.12.2026-latvijas-sabiedriskais-medijs-solidarizejas-ar-ukrainu-un-sogad-neparraidis-vines-filharmoniku-jaungada-koncertu.a678065/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Latvijas Sabiedriskais medijs solidarizējas ar Ukrainu un šogad nepārraidīs Vīnes filharmoniķu Jaungada koncertu",
+"summary": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti Ukrainai un tās sabiedrībai laikā, kad Krievijas pilna mēroga karš pret Ukrainu turpinās jau gandrīz piecus gadus, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, kuru diriģēs no Krievijas nākušais diriģents Tūgans Sohijev",
+"pub": "2026-12-30",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/dzive-stils/celosana/30.12.2026-gadumija-senas-tradicijas-un-jauninajumos-rumanija-lacu-gajiens-japana-zvanu-skanas-sidneja-visuma-atteli.a678053/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Gadumija senās tradīcijās un jauninājumos: Rumānijā lāču gājiens, Japānā zvanu skaņas, Sidnejā Visuma attēli",
+"summary": "Lai gan līdz gadumijai vēl nepilnas divas diennaktis, daudzviet pasaulē vecā gada pavadīšana jau rit pilnā sparā. Līdzās mūsdienās ierastajiem koncertiem un svētku uguņošanai godā joprojām tiek turētas arī gadsimtiem senas tradīcijas.",
+"pub": "2026-12-30",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://rus.lsm.lv/statja/novosti/pogoda/30.12.2026-posle-dozdlivyx-novogodnix-prazdnikov-stanet-nemnogo-proxladnee.a678067/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "После дождливых новогодних праздников станет немного прохладнее",
+"summary": "На Новый год в Латвии ожидаются дожди, а в начале января температура воздуха немного понизится, и дождь временами будет сменяться снегом, прогнозируют синоптики.",
+"pub": "2026-12-30",
+"source": "rus.lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.tvnet.lv/8609893/medijs-pistoriuss-pasargajis-bundesvera-slepeno-planu-no-afd-piekluves",
+"title": "Medijs: Pistoriuss pasargājis Bundesvēra slepeno plānu no AfD piekļuves",
+"summary": "Slepenajā dokumentā “Vācijas operāciju plāns” ir ietverta sensitīva militārā informācija par Vācijas aizsardzību. Daļa šī dokumenta atradās arī Saksijas-Anhaltes federālās zemes iestāžu rīcībā. Tomēr īsi pirms tam, kad valdību pārņēma partija “Alternatīva Vācijai” (AfD), aizsardzības ministrs veica ",
+"pub": "2026-12-30",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.tvnet.lv/8609799/daugavpili-vairakkart-bojati-svetku-rotajumi",
+"title": "Daugavpilī vairākkārt bojāti svētku rotājumi",
+"summary": "Pēdējās divās nedēļās Daugavpilī fiksēti četri pilsētvides noformējuma un publiskās infrastruktūras bojāšanas gadījumi, informēja pilsētas pašvaldībā.",
+"pub": "2026-12-30",
+"source": "tvnet.lv",
+"score": 10
+},
+{
+"link": "https://sejas.tvnet.lv/8609723/vines-filharmoniku-koncertu-diriges-putina-apbalvots-makslinieks-lsm-koncertu-neparraidis",
+"title": "Vīnes filharmoniķu koncertu diriģēs Putina apbalvots mākslinieks; LSM koncertu nepārraidīs",
+"summary": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti karā ierautajai Ukrainai un tās sabiedrībai, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, jo to diriģēs no Krievijas nākušais diriģents Tūgans Sohijevs, kurš līdz šim nav paudis skaidru nosodījumu Krievijai par tās iebr",
+"pub": "2026-12-30",
+"source": "tvnet.lv",
+"score": 6
+},
+{
+"link": "https://www.tvnet.lv/8609618/gripas-epidemija-ir-sakusies-slimnicas-ievies-pastiprinatus-piesardzibas-pasakumus",
+"title": "Gripas epidēmija ir sākusies; slimnīcās ievieš pastiprinātus piesardzības pasākumus",
+"summary": "Sākoties gripas epidēmijai, slimnīcas sāk ieviest pastiprinātus piesardzības pasākumus un aicina izvērtēt nepieciešamību apmeklēt pacientus stacionārā, liecina Paula Stradiņa klīniskās universitātes slimnīcas un Bērnu klīniskās universitātes slimnīcas sniegtā informācija.",
+"pub": "2026-12-30",
+"source": "tvnet.lv",
+"score": 7
+},
+{
+"link": "https://www.delfi.lv/193/politics/120148275/gripas-epidemijas-del-slimnicas-sak-ieviest-pastiprinatus-piesardzibas-pasakumus",
+"title": "Gripas epidēmijas dēļ slimnīcās sāk ieviest pastiprinātus piesardzības pasākumus",
+"summary": "Sākoties gripas epidēmijai, slimnīcas sāk ieviest pastiprinātus piesardzības pasākumus un aicina izvērtēt nepieciešamību apmeklēt pacientus stacionārā, liecina ārstniecības iestāžu paziņojumi.",
+"pub": "2026-12-30",
+"source": "delfi.lv",
+"score": 5
+},
+{
+"link": "https://www.delfi.lv/kultura/32026447/culturenvironment/120148208/latvijas-sabiedriskais-medijs-krievu-dirigenta-del-neparraidis-vines-filharmoniku-jaungada-koncertu",
+"title": "Latvijas Sabiedriskais medijs krievu diriģenta dēļ nepārraidīs Vīnes filharmoniķu Jaungada koncertu",
+"summary": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti Ukrainai un tās sabiedrībai laikā, kad Krievijas pilna mēroga karš pret Ukrainu turpinās jau gandrīz piecus gadus, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, kuru diriģēs no Krievijas nākušais diriģents Tūgans Sohijev",
+"pub": "2026-12-30",
+"source": "delfi.lv",
+"score": 4
+},
+{
+"link": "https://www.delfi.lv/193/politics/120148124/doma-ka-apbraucam-sastregumus-nmpd-medike-par-mitiem-un-izsaukumiem-svetkos",
+"title": "\"Domā, ka apbraucam sastrēgumus.\" NMPD mediķe par mītiem un izsaukumiem svētkos",
+"summary": "\"Sirds apstāšanās gadījumā tas ir sekunžu jautājums. Jo ātrāk sāk atdzīvināšanas pasākumus un sniedz pirmo medicīnisko palīdzību, jo lielākas ir cilvēka izredzes izdzīvot,\" uzsver Neatliekamās medicīniskās palīdzības dienesta mediķe Anastasija, kas septiņu gadu darba pieredzē novērojusi nepietiekamu",
+"pub": "2026-12-30",
+"source": "delfi.lv",
+"score": 4
+},
+{
+"link": "https://www.apollo.lv/8609699/slimnicas-gripas-epidemijas-del-sak-ieviest-pastiprinatus-piesardzibas-pasakumus",
+"title": "Slimnīcas gripas epidēmijas dēļ sāk ieviest pastiprinātus piesardzības pasākumus",
+"summary": "Sākoties gripas epidēmijai, slimnīcas sāk ieviest pastiprinātus piesardzības pasākumus un aicina izvērtēt nepieciešamību apmeklēt pacientus stacionārā, liecina ārstniecības iestāžu paziņojumi.",
+"pub": "2026-12-30",
+"source": "apollo.lv",
+"score": 5
+},
+{
+"link": "https://www.apollo.lv/8609520/lsm-neparraidis-krievu-dirigenta-vadito-vines-filharmoniku-jaungada-koncertu",
+"title": "LSM nepārraidīs krievu diriģenta vadīto Vīnes filharmoniķu Jaungada koncertu",
+"summary": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti ar Ukrainu un tās sabiedrību laikā, kad Krievijas pilna mēroga karš pret Ukrainu turpinās jau gandrīz piecus gadus, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, kuru diriģēs no Krievijas nākušais diriģents Tūgans Sohije",
+"pub": "2026-12-30",
+"source": "apollo.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/gribi-jauno-gadu-sagaidit-ar-veiksmi-un-naudu-nekada-gadijuma-neizmet-sis-piecas-lietas",
+"title": "Gribi Jauno gadu sagaidīt ar veiksmi un naudu? Nekādā gadījumā neizmet šīs piecas lietas!",
+"summary": "Tuvojoties Jaunajam gadam, daudzi sāk lielo mājas tīrīšanu, tiek pārskatīti skapji, atvilktnes un plaukti, lai atbrīvotos no visa liekā un jauno gadu sagaidītu sakoptā vidē. Taču, pirms ķerties pie nevajadzīgo mantu izmešanas, vērts ielūkoties arī senos tautas ticējumos. Izrādās, ir vairākas pavisam",
+"pub": "2026-12-30",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/raimonds-pauls-vairs-nejutas-labi-komponists-atklati-pasaka-kad-bus-vina-pedejie-koncerti",
+"title": "Raimondam Paulam sašķobījusies veselība. Komponists atklāti pasaka, kad būs viņa pēdējie koncerti",
+"summary": "Komponists Raimonds Pauls sarunā ar žurnālu “Jauns & Privāts” licis noprast, ka viņa uzstāšanās uz skatuves, iespējams, tuvojas noslēgumam. Mūziķis atklājis, ka iecerēts vēl aizvadīt dažus koncertus, taču pēc tam, visticamāk, no aktīvās koncertdarbības atkāpsies. Runājot par pašsajūtu, Pauls nav slē",
+"pub": "2026-12-30",
+"source": "la.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/ziemas-vel-nav-bet-upes-var-iziet-no-krastiem-sinoptikis-prognoze-laikapstaklus-gadu-mijai",
+"title": "Ziemas vēl nav, bet upes var iziet no krastiem! Sinoptiķis prognozē laikapstākļus gadu mijai",
+"summary": "Šogad Ziemassvētkus aizvadījām bez sniega. Aiz loga redzamā aina tā vien atgādina rudeni, tikai bez krāšņajām koku lapām. Sinoptiķi ziemai raksturīgākus laikapstākļus sola janvāra otrajā pusē, bet kādi laikapstākļi mūs gaida gadu mijā – rīt un parīt? Līdz 1. janvāra rītam Latvijā tiek prognozēts tik",
+"pub": "2026-12-30",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/reta-paradiba-par-kuru-daudzi-pat-nenojaus-skumjo-krutsgalu-sindroms",
+"title": "Reta parādība, par kuru daudzi pat nenojauš – skumjo krūtsgalu sindroms",
+"summary": "Sajūtu, ka tūlīt notiks kaut kas slikts, var izraisīt pat viegls pieskāriens krūtsgalam. Tā apgalvo cilvēki, kuri piedzīvo maz zināmu parādību, ko sarunvalodā dēvē par skumjo krūtsgalu sindromu (sad nipple syndrome). Medicīniski tā nav oficiāli atzīta diagnoze, tomēr tūkstošiem ierakstu internetā li",
+"pub": "2026-12-30",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/kadas-izmainas-notiks-organisma-ja-katru-dienu-edisi-sipolus-eksperti-nosauc-8-ieguvumus",
+"title": "Kādas izmaiņas notiks organismā, ja katru dienu ēdīsi sīpolus: eksperti nosauc 8 ieguvumus",
+"summary": "Sīpoli lielākajai daļai no mums ir tikai „fona” dārzenis – piegriežam zupai, salātiem vai gaļai, un tad arī par tiem aizmirstam. Bet patiesībā tie ir viens no spēcīgākajiem un pieejamākajiem produktiem, kas reāli uzlabo veselību. Sīpoli satur milzīgu daudzumu antioksidantu, pretiekaisuma vielu un ci",
+"pub": "2026-12-30",
+"source": "la.lv",
+"score": 2
 }
 ],
 "portal_errors": {
@@ -8582,31 +8582,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://pmo.ee/8594366",
-"https://pmo.ee/8594947",
-"https://pmo.ee/8590025",
-"https://www.delfi.lv/193/politics/120145072/danute-tomsone-stepanovs-kalve-un-van-gogs-10-raksti-ko-novembri-izlasiju-lidz-galam",
-"https://bb.lv/statja/nasha-latvija/2026/12/04/prokopiev-den-cto-mozno-i-cto-nelzia-delat-pravoslavnym-latvii-5-dekabria-2026-goda?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://bb.lv/statja/lifenews/2026/12/04/vrac-rasskazal-mozno-li-prinimat-vmeste-vitaminy-i-alkogol?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.lsm.lv/raksts/kultura/literatura/05.12.2026-latgales-prozas-lasijumu-2026-konkursa-uzvar-silvestrs-solovjevs-ar-stastu-jei.a674825/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://bb.lv/statja/kultura/2026/12/05/magiia-predprazdnicnyx-melodii-dzintari-priglasaet-na-rozdestvenskii-festival?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.la.lv/krasai-ir-nozime-luk-kados-tonos-jarota-ziemassvetku-eglite-lai-piesaistitu-veiksmi-2027-gada",
-"https://www.la.lv/no-masinas-biju-prom-45-sekundes-sieviete-pie-tirdzniecibas-centra-piedzivo-nepatikamu-parsteigumu-un-bridina-citus",
-"https://www.lsm.lv/raksts/zinas/latvija/05.12.2026-dzelzcela-tiltu-par-daugavu-neizgaismo-parak-augsto-izmaksu-del-cer-uz-pasvaldibas-atbalstu.a674865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/literatura/05.12.2026-ko-lasit-mirkli-pirms-sniega-novembri-izdotas-gramatas.a674046/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/zinas/latvija/05.12.2026-latvietibas-kalve-atzime-minsteres-latviesu-gimnazijas-80-gadu-jubileju.a674812/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/izklaide/741228-skumji-ziemassvetki-kino-cienitajiem-viena-gada-laika-zaudeti-tris-legendari-skrudza-lomas-atveidotaji",
-"https://jauns.lv/raksts/sievietem/741222-no-rita-vai-vakara-eksperti-skaidro-kad-labak-atvert-adventes-kalendaru",
-"https://jauns.lv/raksts/zinas/741216-foto-jurmala-izpelnijusies-starptautisku-atzinibu-un-iekluvusi-eiropas-ziemassvetku-galamerku-topa",
-"https://rus.jauns.lv/article/afisha/741084-daugavpils-gotovitsia-k-prazdnicnoi-iarmarke-i-otkrytiiu-elocnyx-bazarov",
-"https://rus.jauns.lv/article/afisha/740985-udivitelnyi-mir-mxov-v-latviiskom-muzee-prirody-otkroetsia-novaia-vystavka",
-"https://rus.jauns.lv/article/novosti/741196-predprinimatel-v-90-x-proekt-soglasovyvali-za-tri-nedeli-a-segodnia-29-cinovnikov-ne-mogut-priniat-resenie-celyi-god",
-"https://rus.jauns.lv/article/novosti/741207-video-v-kitae-elku-ukrasili-pocti-500-buxankami-xleba-i-ona-prevratilas-v-ogromnuiu-kormusku-dlia-ptic",
-"https://rus.jauns.lv/article/afisha/741071-liepaia-resila-otkazatsia-ot-privycnogo-rozdestvenskogo-oblika-cto-pridumali-vzamen",
-"https://rus.jauns.lv/article/lifestyle/741181-vizit-kulbergsa-i-otkroveniia-maksima-busela-cem-zapomnilas-premera-v-teatre-cexova-foto-video",
-"https://pmo.ee/8595494",
-"https://pmo.ee/8596214",
-"https://pmo.ee/8596206",
 "https://bb.lv/statja/nasha-latvija/2026/12/05/latviiskii-pavilyon-tak-i-ne-poiavilsia-a-ugolovnoe-delo-zivet?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.la.lv/pec-ziemassvetku-pasakas-nav-jabrauc-talu-latvijas-pilseta-iekluvusi-eiropas-labako-svetku-galamerku-topa",
 "https://www.la.lv/foto-ko-sogad-likt-zem-eglites-ielukojies-kadi-dargumi-sodien-un-rit-atrodami-rigas-dizaina-tirgu",
@@ -9381,7 +9356,32 @@
 "https://www.la.lv/riga-sagaidis-2027-gadu-ar-verienigam-jaungada-svinibam-vecriga",
 "https://www.lsm.lv/raksts/kultura/kilograms-kulturas/28.12.2026-gadumijas-kulturas-ieteikumi-krasni-koncerti-un-gramata-par-milestibu.a677694/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://www.tvnet.lv/8608644/princese-anna-tiek-pie-pures-sokolades-konfektem",
-"https://www.tvnet.lv/8608722/izsledza-telefonu-un-pazuda-gimene-mekle-pirms-ziemassvetkiem-pazuduso-sandi"
+"https://www.tvnet.lv/8608722/izsledza-telefonu-un-pazuda-gimene-mekle-pirms-ziemassvetkiem-pazuduso-sandi",
+"https://rus.tvnet.lv/8608529/ot-pozhiznennogo-sroka-do-pervogo-rozhdestva-na-svobode-kak-ratnieki-spasayut-zhizni",
+"https://www.delfi.lv/tasty/43751232/jaunumi/120147674/vai-veikala-rasols-var-sacensties-ar-majas-gatavoto-delfi-teste-10-dazadus-rasolus",
+"https://rus.lsm.lv/statja/novosti/obschestvo/29.12.2026-v-priemnyx-otdeleniiax-krupnyx-bolnic-mnogo-pacientov-s-neostrymi-slucaiami.a677864/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/izklaide/744378-neveikls-mirklis-sadusmo-sabiedribu-atklats-ko-princese-ketrina-pateica-14-gadu-vecajai-dzordzinai-kuras-mamma-sogad-ieprecejas-karalnama",
+"https://jauns.lv/raksts/maja-un-darzs/744469-no-galda-pazudis-pirmas-mazas-un-gardas-uzkodas-svetkiem",
+"https://rus.jauns.lv/article/novosti/744476-i-prezident-i-premer-latvii-budut-v-otpuske-na-novyi-god-kto-vystupit-s-prazdnicnymi-obrashheniiami",
+"https://rus.jauns.lv/article/novosti/744390-saliut-koncerty-i-diskoteki-do-trex-noci-kak-daugavpils-i-rezekne-vstretiat-2027-god",
+"https://rus.jauns.lv/article/afisha/744411-v-iurmale-vpervye-vstretiat-novyi-god-v-maiori-obeshhaiut-i-saliut",
+"https://sejas.tvnet.lv/8608931/latvijas-dziesmu-topa-populara-1984-gada-radita-ziemassvetku-dziesma",
+"https://www.delfi.lv/898102/versijas/120147969/olga-dzene-kapec-esam-tik-skopi-ar-uzslavam",
+"https://bb.lv/statja/lifenews/2026/12/29/riga-vstretit-2027-god-masstabnymi-novogodnimi-prazdnovaniiami-v-staroi-rige?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/slimnicu-uznemsanas-nodalas-svetku-laika-valdijis-pamatigs-piepludums-mediki-atklaj-kas-noticis",
+"https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-par-50-eiro-kukuli-sods-7800-eiro-uz-latvijas-robezas-aiztur-vacijas-pilsoni.a677955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/muzika/29.12.2026-vai-zini-ka-padomju-laikos-vigners-teju-vienigais-atskanoja-cenzurai-paklautos-skandarbus.a677682/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/izklaide/744593-pingvini-ziemassvetku-vecisa-terpos-japanas-parka-sarikots-ipasi-miligs-svetku-gajiens",
+"https://jauns.lv/raksts/izklaide/744583-no-rigas-baleta-skolas-lidz-holivudai-cieta-rieksta-laundara-neparastais-un-tragiskais-liktenis",
+"https://jauns.lv/raksts/izklaide/744531-pat-karalim-gadas-mazberni-apcel-carlzu-par-kraksanu-baznica-dievkalpojuma-laika",
+"https://jauns.lv/raksts/par-veselibu/744541-gripas-sezona-pediatre-skaidro-kam-pieverst-uzmanibu-ja-saslimis-berns",
+"https://rus.jauns.lv/article/znamenitosti/744561-kak-vygliadit-96-letniaia-mat-maikla-dzeksona-spustia-17-let-posle-smerti-syna",
+"https://www.delfi.lv/41939684/svetku-laiks/120148019/popularie-berni-lieto-apreibinosas-vielas-ka-savai-atvasei-nelaut-klut-par-vinu-enotajiem",
+"https://www.delfi.lv/898102/versijas/120147974/andris-berzins-kad-10-realitate-ir-50-un-ta-nav-davana-ar-atlaidi-ziemassvetkos",
+"https://bb.lv/statja/kultura/2026/12/29/ubezat-ot-starogo-goda-v-ventspilse-ustroiat-tradicionnyi-novogodnii-zabeg?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/siem-edieniem-nav-vietas-uz-jauna-gada-svinibu-galda-lai-nesaniknotu-2027-gada-simbolu-kazu",
+"https://www.la.lv/jauna-gada-svinibu-delikatese-kam-pieverst-uzmanibu-perkot-sarkanos-ikrus",
+"https://www.la.lv/ne-tikai-skaistumam-bet-ari-veiksmei-kadu-terpu-izveleties-sagaidot-2027-gadu"
 ],
 "tips_debug": {
 "date": "2026-12-24",
