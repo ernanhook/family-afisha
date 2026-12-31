@@ -92,38 +92,6 @@
 },
 "portal_queue": [
 {
-"link": "https://www.tvnet.lv/8605885/svetku-brivdienas-vares-izmantot-gimenes-arstu-konsultativo-talruni",
-"title": "Svētku brīvdienās varēs izmantot Ģimenes ārstu konsultatīvo tālruni",
-"summary": "Arī Ziemassvētku un Jaungada brīvdienās iedzīvotāji veselības problēmu gadījumā varēs saņemt padomu pa Ģimenes ārstu konsultatīvo tālruni, savukārt vairākās Latvijas pilsētās klātienē pieņems dežūrārsti, informēja Nacionālais veselības dienests (NVD).",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 12
-},
-{
-"link": "https://www.tvnet.lv/8605838/vdd-silti-iesaka-gada-nogales-brivdienas-necelot-uz-krieviju-vai-baltkrieviju",
-"title": "VDD silti iesaka gada nogales brīvdienās neceļot uz Krieviju vai Baltkrieviju",
-"summary": "Valsts drošības dienests (VDD) stingri rekomendē Latvijas iedzīvotājiem gaidāmajās Ziemassvētku un Jaunā gada brīvdienās neceļot uz Krieviju vai Baltkrieviju, atgādinot par augstajiem izlūkošanas, vervēšanas un provokāciju riskiem šo valstu teritorijā.",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 4
-},
-{
-"link": "https://rus.tvnet.lv/8605924/gosudarstvo-mozhet-otkazatsya-ot-perenosa-rabochih-dney",
-"title": "Государство может отказаться от переноса рабочих дней",
-"summary": "Утро 25 июня - на крупнейших магистралях в Ригу стоят пробки, а вечером после работы вновь нужно ехать за город, ведь впереди еще два выходных дня. Такая реальность ждет многих жителей Латвии в следующем году, когда не будет перенесен ни один рабочий день, выпадающий между праздничными и выходными д",
-"pub": "2026-12-22",
-"source": "rus.tvnet.lv",
-"score": 8
-},
-{
-"link": "https://rus.tvnet.lv/8605847/princ-i-princessa-uelskie-podelilis-krasivymi-semeynymi-fotografiyami-v-preddverii-rozhdestva",
-"title": "Принц и принцесса Уэльские поделились красивыми семейными фотографиями в преддверии Рождества",
-"summary": "Принц Уэльский Уильям и принцесса Кэтрин в этом году решили сделать рождественское поздравление особенно личным. Королевская семья опубликовала шесть фотографий, и это не только традиционный праздничный портрет, но и снимки, на которых запечатлено веселое семейное приключение в лесу в поисках рождес",
-"pub": "2026-12-22",
-"source": "rus.tvnet.lv",
-"score": 8
-},
-{
 "link": "https://rus.tvnet.lv/8605845/vdd-nastoyatelno-rekomenduet-vo-vremya-prazdnikov-ne-ezdit-v-rossiyu-i-belarus",
 "title": "VDD настоятельно рекомендует во время праздников не ездить в Россию и Беларусь",
 "summary": "Служба государственной безопасности (VDD) настоятельно рекомендует жителям Латвии в предстоящие рождественские и новогодние праздники не ездить в Россию и Беларусь, напоминая о высоких рисках разведки, вербовки и провокаций на территории этих стран.",
@@ -4890,12 +4858,41 @@
 "pub": "2026-12-30",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://rus.jauns.lv/article/zdorove/744755-sobiraetes-na-novyi-god-xorosenko-vypit-vot-cto-lucse-sieest-pered-priemom-alkogolia",
+"title": "Собираетесь на Новый год хорошенько выпить? Вот что лучше съесть перед приемом алкоголя",
+"summary": "Новогодние праздники часто сопровождаются застольями, шампанским и другими алкогольными напитками. Но прежде чем поднять бокал, стоит позаботиться не только о праздничном меню, но и о том, что вы съели заранее. Пустой желудок - не лучший спутник алкогольной вечеринки: в этом случае спиртное быстрее ",
+"pub": "2026-12-30",
+"source": "rus.jauns.lv",
+"score": 4
+},
+{
+"link": "https://rus.jauns.lv/article/afisha/744753-novyi-god-v-serdce-staroi-rigi-cto-zdet-gostei-rozdestvenskoi-iarmarki",
+"title": "Новый год в сердце Старой Риги: что ждет гостей рождественской ярмарки",
+"summary": "В новогоднюю ночь на Домской площади в Старой Риге жителей и гостей столицы ждут живая музыка и танцы до двух часов ночи. Праздничная программа продолжится и в первые дни нового года, а сама рождественская ярмарка будет работать до 3 января включительно.",
+"pub": "2026-12-30",
+"source": "rus.jauns.lv",
+"score": 10
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744719-v-poslednii-den-goda-mestami-v-tom-cisle-v-rige-ozidaetsia-prodolzitelnyi-dozd",
+"title": "В последний день года местами, в том числе в Риге, ожидается продолжительный дождь",
+"summary": "Последний день 2026 года в Латвии пройдет без снега и морозов. Синоптики прогнозируют дождливую погоду, местами осадки будут продолжительными, а на морском побережье усилится ветер.",
+"pub": "2026-12-30",
+"source": "rus.jauns.lv",
+"score": 4
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744660-my-udivliaemsia-naskolko-zdes-dorogo-ceny-na-rizskoi-iarmarke-sokiruiut-daze-gostei-iz-niderlandov",
+"title": "\"Мы удивляемся, насколько здесь дорого\": цены на рижской ярмарке шокируют даже гостей из Нидерландов",
+"summary": "Рижская рождественская ярмарка настолько популярна среди туристов из Литвы, что некоторые местные торговцы уже научились общаться с ними на литовском языке. Однако гостей латвийской столицы впечатляет не только праздничная атмосфера, но и высокие цены, которые удивляют даже приехавших из Нидерландов",
+"pub": "2026-12-30",
+"source": "rus.jauns.lv",
+"score": 6
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
 [
 "2026-11-26",
