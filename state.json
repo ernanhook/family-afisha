@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2027-01",
-"cost": 0.0006337000000000001,
-"calls": 1
+"cost": 0.0012592,
+"calls": 2
 },
 "last_digest": "2026-12-31",
 "shown_ongoing": {
@@ -93,174 +93,6 @@
 "count": 30
 },
 "portal_queue": [
-{
-"link": "https://www.delfi.lv/life/56017198/darbs/120146436/ziemelblazmas-lapsas-sniegaviru-deguni-zupa-un-200-gadu-aiz-muguras-latviete-henriete-ir-elfs-lapzeme",
-"title": "Ziemeļblāzmas lapsas, sniegavīru deguni zupā un 200 gadu aiz muguras: latviete Henriete ir elfs Lapzemē",
-"summary": "Divdesmit gadus vecā, bet elfu pasaulē 200 gadus sasniegusī latviete Henriete Rautmane jau kopš 21. novembra dzīvo pašā Ziemassvētku sirdī – Lapzemē. Apvilkusi elfa tērpu un uzlikusi galvā maģisko cepuri, viņa ik dienu gādā, lai mazajiem ceļotājiem Ziemassvētku pasaka kļūtu par īstenību. Taču aiz mi",
-"pub": "2026-12-22",
-"source": "delfi.lv",
-"score": 6
-},
-{
-"link": "https://www.apollo.lv/8606378/zelenskis-jau-sazvanijies-ar-trampu-sanema-vienu-labu-zinu",
-"title": "Zelenskis jau sazvanījies ar Trampu. Saņēma vienu labu ziņu",
-"summary": "Ukrainas prezidents Volodimirs Zelenskis otrdien sazvanījies ar ASV prezidentu Donaldu Trampu un apsveicis viņu ar gaidāmajiem svētkiem, paziņojis Ukrainas prezidents.",
-"pub": "2026-12-22",
-"source": "apollo.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/tur-pa-velti-kaut-ko-dod-pirmssvetku-sastregumi-pie-akropoles-liek-autovaditajiem-zaudet-pacietibu",
-"title": "“Tur pa velti kaut ko dod?” Pirmssvētku sastrēgumi pie “Akropoles” liek autovadītājiem zaudēt pacietību",
-"summary": "Kamēr vieni Ziemassvētku dāvanas jau sarūpējuši un mierīgi bauda svētku gaidīšanas laiku, citi vēl steidz pēdējā brīža ieprikšanās gaitās. Pirmssvētku steigā neiztikt arī bez pamatīgiem sastrēgumiem, kas autovadītājiem liek bruņoties ar īpašu pacietību. Tā vien šķiet, ka otrdien visi ceļi veda uz ti",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/funtes-aiziesana-vinai-bija-smags-trieciens-rigas-zoodarzs-atvadas-ari-no-nilzirgu-matites-augustes",
-"title": "Funtes aiziešana viņai bija smags trieciens… Rīgas Zoodārzs atvadās arī no nīlzirgu mātītes Augustes",
-"summary": "Skumjas ziņas Ziemassvētku priekšvakarā pienākušas no Rīgas Zooloģiskā dārza. Pirmdien, 21. decembrī, 38 gadu vecumā mirusi tā ilggadējā iemītniece un vairāku apmeklētāju paaudžu iemīļotā nīlzirgu mātīte Auguste, informē Rīgas Zoodārzs. Auguste jeb Augustīne piedzima 1988. gada 15. februārī Rīgas Zo",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 10
-},
-{
-"link": "https://www.la.lv/karalis-carlzs-atklaj-nepieilditu-sapni",
-"title": "Arī karalim ir savi nepiepildītie sapņi! Čārlzs atklāj, ko labprāt vēlētos paspēt izdarīt",
-"summary": "Lielbritānijas karaļa Čārlza III ikdiena ir piepildīta ar karaliskiem pienākumiem, oficiālām tikšanās reizēm un dažādiem pasākumiem. Tomēr arī monarham ir kāda radoša aizraušanās, kurai viņš labprāt vēlētos pievērsties biežāk. Čārlzs atzinis, ka viņam ir ideja jaunai grāmatai, taču saspringtā darba ",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 4
-},
-{
-"link": "https://www.la.lv/tik-loti-gribas-sniegu-sinoptiki-prognoze-kad-latvija-beidzot-varetu-iestaties-ista-ziema",
-"title": "Tik ļoti gribas sniegu… Sinoptiķi prognozē, kad Latvijā beidzot varētu iestāties īsta ziema",
-"summary": "Šā gada nogalē un janvāra sākumā gaisa temperatūra Latvijā saglabāsies vairākus grādus virs normas, pēc tam pieaugs aukstāka laika varbūtība, prognozē sinoptiķi. Saskaņā ar Eiropas Vidēja termiņa laika prognožu centra datiem Ziemassvētku nedēļa Latvijā gaidāma piecus grādus siltāka par normu, nākamā",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/video-nagi-niezeja-izjokot-andris-reizenbergs-svetku-prieksvakara-sarupe-negaiditu-parsteigumu-savam-dvinubralim",
-"title": "VIDEO. “Nagi niezēja izjokot!” Andris Reizenbergs svētku priekšvakarā sarūpē negaidītu pārsteigumu savam dvīņubrālim",
-"summary": "Brāļu un māsu būšana ir viena forša lieta! Lai cik pieauguši mēs kļūtu, kopā ar saviem brāļiem un māsām reizēm atkal jūtamies kā bērnībā, kad viens otru draudzīgi izjokot sagādāja īpašu prieku. Un, šķiet, gadiem ejot, šī vēlme nekur nepazūd. Ar jautru video Ziemassvētku priekšvakarā sociālajā mediju",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/ziemassvetkos-to-dara-teju-katra-maja-tacu-zinatnieki-bridina-nevainigais-ieradums-var-kaitet-veselibai",
-"title": "Ziemassvētkos to dara teju katrā mājā, taču zinātnieki brīdina – nevainīgais ieradums var kaitēt veselībai",
-"summary": "Tumšajos ziemas vakaros un jo īpaši Ziemassvētku laikā daudzi no mums mājīgākas noskaņas radīšanai iededz sveces. To siltā gaisma palīdz atslābināties, bet patīkamais aromāts piešķir mājām īpašu svētku sajūtu. Tomēr aiz šī šķietami nevainīgā ieraduma slēpjas arī kāds mazāk patīkams aspekts, par kuru",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/ka-ziemassvetku-tirdzina-atpazit-labu-karstvinu-someljere-pievers-uzmanibu-4-butiskam-pazimem",
-"title": "Kā Ziemassvētku tirdziņā atpazīt labu karstvīnu? Someljēre pievērš uzmanību 4 būtiskām pazīmēm",
-"summary": "Ziemassvētku tirdziņos karstvīns ir viens no iecienītākajiem dzērieniem, taču ne katrs tirgotāju piedāvātais ir vienlīdz kvalitatīvs. Turklāt cenas mēdz būt visai augstas, tāpēc gribas, lai nopirktais dzēriens patiešām sagādātu baudījumu. Vācijas Someljēru savienības prezidente Ivonna Heistermane sk",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/zelenskis-tramps-telefonsaruna-svetku-pamiers",
-"title": "Zelenskis sazvanījies ar Trampu: “Ļoti svarīgi, lai viss izdotos”",
-"summary": "Ukrainas prezidents Volodimirs Zelenskis šodien, 22. decembrī, telefoniski sarunājies ar ASV prezidentu Donaldu Trampu. Abu valstu līderu sarunā uzmanība pievērsta Ukrainas pretgaisa aizsardzības stiprināšanai, iespējamajam svētku pamieram un turpmākajiem diplomātiskajiem soļiem. Ukrainas prezidents",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 6
-},
-{
-"link": "https://www.la.lv/valdiba-lemumi-parmainas-iedzivotajiem-2027",
-"title": "Pārmaiņas pārtikas veikalos, aptiekās un iedzīvotāju maciņos – svarīgākais, par ko lemts valdībā",
-"summary": "Ziemassvētku priekšvakarā valdībā aizvadītas saspringtas darba dienas, lemjot par virkni jautājumu, kas var ietekmēt Latvijas iedzīvotāju ikdienu. Pārmaiņas varētu skart gan pārtikas tirdzniecību un veselības aprūpes pakalpojumu pieejamību, gan pensiju uzkrājumus, autovadītājus un daudzdzīvokļu māju",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/lifestyle/743720-rozdestvenskoe-superpolnolunie-vozvrashhaetsia-spustia-19-let-prognoz-astrologa-ilany-banke",
-"title": "Рождественское суперполнолуние возвращается спустя 19 лет! Прогноз астролога Иланы Банькe",
-"summary": "Если бы в этот праздничный вечер под елкой лежали два конверта - один из 2007 года, другой из 2045-го, какой бы вы открыли первым? Поддались бы ностальгии и выбрали историю из прошлого или все-таки не смогли бы устоять перед искушением заглянуть в тайны собственного будущего? Как бы ни отличались эт",
-"pub": "2026-12-22",
-"source": "rus.jauns.lv",
-"score": 2
-},
-{
-"link": "https://rus.jauns.lv/article/afisha/743520-v-rige-proidet-masstabnyi-festival-unicon-winter-2027-priedet-daze-zvezda-xodiacix-mertvecov",
-"title": "В Риге пройдет масштабный фестиваль UniCon Winter 2027, приедет даже звезда \"Ходячих мертвецов\"",
-"summary": "В январе выставочный центр на Кипсале на три дня превратится в место встречи поклонников фантастики, аниме, кино, комиксов и видеоигр. Фестиваль UniCon Winter 2027 пройдет в обновленном формате, а среди его зарубежных гостей будут актеры популярных сериалов и фильмов Marvel, японские музыканты и изв",
-"pub": "2026-12-22",
-"source": "rus.jauns.lv",
-"score": 14
-},
-{
-"link": "https://www.tvnet.lv/8605592/milestiba-dot-piedzivojums-gastronomiskaja-performance-christmas-atelier",
-"title": "Mīlestībā dot! Piedzīvojums gastronomiskajā performancē \"Christmas Atelier\"",
-"summary": "Vai esi kādreiz piedzīvojis Ziemassvētkus, kuros svētku galds sāk kustēties pats no sevis, egles atdzīvojas un pat tevi apkalpo, balerīna dejo sniega bumbā, koklētājs lido debesīs, bet deserts atgādina īstu sniegota kalna virsotni? Es – jā! Tāpēc varu teikt, ka Rīgā durvis vēris \"Christmas Atelier. ",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 8
-},
-{
-"link": "https://sejas.tvnet.lv/8606292/kulturas-soks-omanas-zivju-tirgu-kapec-linda-samsonova-izpelnijas-vietejo-viriesu-skatienus",
-"title": "Kultūras šoks Omānas zivju tirgū: kāpēc Linda Samsonova izpelnījās vietējo vīriešu skatienus?",
-"summary": "Šovā \"Četri uz koferiem\" satura veidotāja Iveta Simsone ceļotājus – TV un pasākumu vadītāju Arvi Zēmani, mūziķi Chris Noah un ētera personību Lindu Samsonovu Omānā atvedusi uz populāro zvejnieku ciematu un tā vietējo zivju izsoli, kur viena no dalībniecēm negaidīti nonākusi uzmanības centrā.",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 2
-},
-{
-"link": "https://sejas.tvnet.lv/8605880/velejas-uzburt-bernibas-sajutu-pura-veidotajs-atklaj-ka-tapa-spele-kas-aizravusi-tukstosus",
-"title": "Vēlējās uzburt bērnības sajūtu: \"Pūra\" veidotājs atklāj, kā tapa spēle, kas aizrāvusi tūkstošus",
-"summary": "Tuvojoties Ziemassvētkiem, kad daudzi meklē variantus, kā pavadīt brīvdienas, arvien vairāk cilvēku dodas virtuālā ceļojumā uz 1873. gada Latviju. Videospēle \"Pūrs\" sociālajos tīklos strauji piesaistījusi spēlētāju uzmanību, lai gan tās veidotājs Dagnis sākotnēji spēles izstrādi bija iecerējis kā ai",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 5
-},
-{
-"link": "https://www.delfi.lv/kultura/32026447/culturenvironment/120147543/ka-licu-majas-kluva-par-nozimigu-karsavas-kulturas-dzives-dalu",
-"title": "Kā \"Līču mājas\" kļuva par nozīmīgu Kārsavas kultūras dzīves daļu",
-"summary": "Kārsavas kultūrvēstures centrs \"Līču mājas\" nosvinējis piecu gadu jubileju. Šajā laikā tas kļuvis par nozīmīgu pilsētas kultūras un sabiedriskās dzīves sastāvdaļu, piedāvājot daudzveidīgas izstādes, meistarklases un pasākumus, kā arī saglabājot vietējo kultūrvēsturisko mantojumu.",
-"pub": "2026-12-22",
-"source": "delfi.lv",
-"score": 6
-},
-{
-"link": "https://www.apollo.lv/8605499/zinatnes-eksperimenti-un-teatra-izrades-ventspils-piedava-neparastas-ziemassvetku-davanas",
-"title": "Zinātnes eksperimenti un teātra izrādes. Ventspils piedāvā neparastas Ziemassvētku dāvanas",
-"summary": "Tuvojoties Ziemassvētkiem, Ventspils kultūras, izklaides un atpūtas iestādes piedāvā dāvanu kartes un abonementus dažādām aktivitātēm. To vidū ir zinātnes centra \"Vizium\" apmeklējumi, koncerti, teātra izrādes un muzeju piedāvājumi, informē Ventspils pašvaldība.",
-"pub": "2026-12-22",
-"source": "apollo.lv",
-"score": 18
-},
-{
-"link": "https://www.lsm.lv/raksts/vecaki-un-berni/bernu-audzinasana/23.12.2026-no-gazmaskas-lidz-masinai-un-majai-ko-ziemassvetkos-velas-sanemt-berni-ko-vinu-vecaki.a677388/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "No gāzmaskas līdz mašīnai un mājai. Ko Ziemassvētkos vēlas saņemt bērni, ko viņu vecāki",
-"summary": "Ziemassvētku gaidīšanas laiks ir arī brīdis, kad top garāki vai īsāki dāvanu saraksti un galvā tiek izsapņoti visdažādākie sapņi. Vienam vajag jaunu datoru, citam milzīgu rotaļu lāci, bet vēl kādam vislielākais prieks ir būt kopā ar ģimeni.Ko bērni vēlētos šogad saņemt Ziemassvētkos un kādas dāvanas",
-"pub": "2026-12-23",
-"source": "lsm.lv",
-"score": 16
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/izklaide/23.12.2026-piesaistit-skatitaju-uzmanibu-ar-patiesumu-un-sirsnibu-saruna-ar-sova-sirdslietas-idejas-autoru.a674776/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Piesaistīt skatītāju uzmanību ar patiesumu un sirsnību. Saruna ar šova «Sirdslietas» idejas autoru",
-"summary": "Latvijas Sabiedriskā medija šovs \"Sirdslietas\" saviļņojis daudzus skatītājus un guvis arī starptautiskas žūrijas atzinību – oktobra beigās tā radošā komanda saņēma starptautiskā televīzijas festivāla un foruma \"Heart of Europe\" balvu kategorijā \"Digitālais un izklaides saturs\".",
-"pub": "2026-12-23",
-"source": "lsm.lv",
-"score": 2
-},
-{
-"link": "https://www.lsm.lv/raksts/dzive-stils/cilvekstasti/23.12.2026-ka-garso-majas-latviesi-arvalstis-ziemassvetkos-galda-cel-bernibas-garsas.a677303/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Kā garšo mājas? Latvieši ārvalstīs Ziemassvētkos galdā ceļ bērnības garšas",
-"summary": "Rasols, speķa pīrādziņi, piparkūkas un citi gardumi, kuri grezno Ziemassvētku galdu visur, kur ap galdu pulcējas latvieši, un tas arī atgādina par mājām ārvalstīs dzīvojošajiem. Kas no latviešu identitātes saglabājas, kad pazūd valoda, un kuras garšas ar mājām saistās dažādu paaudžu latviešiem ārpus",
-"pub": "2026-12-23",
-"source": "lsm.lv",
-"score": 6
-},
 {
 "link": "https://www.lsm.lv/raksts/kultura/muzika/23.12.2026-prieks-lielam-un-mazam-austinam-klausamies-15-jaunas-pasmaju-ziemas-un-ziemassvetku-dziesmas.a677297/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "title": "Prieks lielām un mazām austiņām! Klausāmies 15 jaunas pašmāju ziemas un Ziemassvētku dziesmas",
@@ -4892,12 +4724,177 @@
 "pub": "2027-01-01",
 "source": "rus.delfi.lv",
 "score": 6
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/muzika/01.01.2027-vines-filharmoniku-jaungada-koncertu-2028-gada-diriges-latviesu-maestro-andris-nelsons.a678240/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Vīnes filharmoniķu Jaungada koncertu 2028. gadā diriģēs latviešu maestro Andris Nelsons",
+"summary": "Tradicionālo Vīnes filharmoniķu Jaungada koncertu 2028. gada 1. janvārī diriģēs latviešu maestro Andris Nelsons, liecina filharmonijas ieraksts sociālajā medijā \"Facebook\".",
+"pub": "2027-01-01",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/01.01.2027-foto-jestras-svinibas-vecriga-jauno-gadu-sagaidijusi-vairaki-tukstosi-cilveku.a678237/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "FOTO: Jestrās svinībās Vecrīgā Jauno gadu sagaidījuši vairāki tūkstoši cilvēku",
+"summary": "Galvaspilsētas iedzīvotāji un viesi sagaidījuši 2027. gadu līksmās svinībās Vecrīgā, kur svētku atmosfēru radīja Latvijas, Igaunijas un Lietuvas dīdžeji, deju ritmi, gaismas un audiovizuālās performances. Šogad jaunā gada sagaidītāji apmeklēja pasākumu ļoti kuplā skaitā un, salīdzinot ar iepriekšēji",
+"pub": "2027-01-01",
+"source": "lsm.lv",
+"score": 8
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/01.01.2027-sapnis-murgs-vai-isteniba-pardomas-par-diviem-sapniem-vasaras-nakti-lietuva-un-latvija.a678159/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Sapnis, murgs vai īstenība? Pārdomas par diviem «Sapņiem vasaras naktī» Lietuvā un Latvijā",
+"summary": "Vai Šekspīrs joprojām ir mūsu laikabiedrs? Šāds jautājums šī gada maijā izskanēja Starptautiskās teātra kritiķu asociācijas AITC/IATC pasaules kongresā Rumānijas pilsētā Krajovā. Šī tikšanās norisinājās līdztekus starptautiskajam Šekspīra festivālam ar metaforisku un daudznozīmīgu nosaukumu \"Will Ma",
+"pub": "2027-01-01",
+"source": "lsm.lv",
+"score": 4
+},
+{
+"link": "https://jauns.lv/raksts/zinas/744958-andris-nelsons-diriges-prestizo-vines-filharmoniku-jaungada-koncertu-2028-gada",
+"title": "Andris Nelsons diriģēs prestižo Vīnes filharmoniķu Jaungada koncertu 2028. gadā",
+"summary": "Latviešu maestro Andris Nelsons izraudzīts par diriģentu vienam no pasaulē slavenākajiem klasiskās mūzikas notikumiem – Vīnes filharmoniķu tradicionālajam Jaungada koncertam, kas notiks 2028. gada 1. janvārī. Par gaidāmo notikumu filharmoniķi paziņojuši sociālajā tīklā \"Facebook\".",
+"pub": "2027-01-01",
+"source": "jauns.lv",
+"score": 6
+},
+{
+"link": "https://jauns.lv/raksts/zinas/744944-foto-ar-krasnu-ugunosanu-jurmala-jaunais-gads-sagaidits-pie-eiropas-skaistakas-ziemassvetku-egles",
+"title": "FOTO: ar krāšņu uguņošanu Jūrmalā Jaunais gads sagaidīts pie Eiropas skaistākās Ziemassvētku egles",
+"summary": "Šogad Jūrmalā Jaunais gads kopīgi sagaidīts ne tikai tradicionāli Kauguros pie Kauguru Kultūras nama, bet pirmo reizi arī Majoros – pie Ziemassvētku egles, kas atzīta par skaistāko Eiropā.",
+"pub": "2027-01-01",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://jauns.lv/raksts/zinas/744938-foto-atrodi-sevi-svinetaju-pulka-vecriga-jauno-gadu-jestri-sagaidijusi-vairaki-tukstosi-cilveku",
+"title": "FOTO: atrodi sevi svinētāju pulkā – Vecrīgā Jauno gadu jes­tri sagaidījuši vairāki tūkstoši cilvēku",
+"summary": "Galvaspilsētas iedzīvotāji un viesi sagaidījuši 2027. gadu līksmās svinībās Vecrīgā, kur svētku atmosfēru radīja Latvijas, Igaunijas un Lietuvas dīdžeji, deju ritmi, gaismas un audiovizuālās performances.",
+"pub": "2027-01-01",
+"source": "jauns.lv",
+"score": 4
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744651-mozno-nacat-v-liuboi-den-v-latvii-zapuskaiut-iniciativu-trezvyi-ianvar",
+"title": "Можно начать в любой день: в Латвии запускают инициативу \"Трезвый январь\"",
+"summary": "После новогодних праздников жителей Латвии приглашают попробовать прожить без алкоголя. Для участия в инициативе не обязательно отказываться от спиртного на весь месяц: можно самостоятельно выбрать продолжительность эксперимента и понаблюдать, как изменятся самочувствие и повседневная жизнь.",
+"pub": "2027-01-01",
+"source": "rus.jauns.lv",
+"score": 3
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744951-foto-saliut-nad-maiori-i-tancy-do-dvux-noci-kak-iurmala-vstretila-2027-god",
+"title": "ФОТО: салют над Майори и танцы до двух ночи - как Юрмала встретила 2027 год",
+"summary": "В полночь небо над Майори озарил праздничный салют. Впервые в Юрмале жители и гости города собрались вместе встречать Новый год у елки, которую в декабре признали самой красивой в Европе.",
+"pub": "2027-01-01",
+"source": "rus.jauns.lv",
+"score": 2
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744945-pervye-malysi-2027-goda-kto-poiavilsia-na-svet-v-latvii-v-novogodniuiu-noc",
+"title": "Первые малыши 2027 года: кто появился на свет в Латвии в новогоднюю ночь",
+"summary": "Пока жители Латвии праздновали наступление 2027 года, в родильных отделениях страны происходили свои маленькие чудеса. Уже в первые часы нового года на свет появились малыши, а некоторые родители успели поделиться именами новорожденных.",
+"pub": "2027-01-01",
+"source": "rus.jauns.lv",
+"score": 8
+},
+{
+"link": "https://rus.jauns.lv/article/afisha/744926-kak-provesti-pervye-tri-dnia-2027-goda-v-latvii-i-ne-potratit-mnogo-deneg",
+"title": "Как провести первые три дня 2027 года в Латвии и не потратить много денег",
+"summary": "В этом году 1 января выпало на пятницу, поэтому сразу после новогодней ночи жителей Латвии ждут три выходных дня подряд. Если сидеть дома уже надоело, а семейный бюджет после праздников заметно опустел, есть немало способов интересно провести время без больших расходов.",
+"pub": "2027-01-01",
+"source": "rus.jauns.lv",
+"score": 7
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/744920-dvoe-vzroslyx-lisilis-kistei-ruk-iz-za-petard-v-novogodniuiu-noc-v-latvii",
+"title": "Двое взрослых лишились кистей рук из-за петард в новогоднюю ночь в Латвии",
+"summary": "Новогодние празднования в Латвии обернулись тяжелыми травмами для двух взрослых: у обоих в руках взорвались петарды, в результате чего потребовалась ампутация кистей или их частей. Об этом сообщили в Службе неотложной медицинской помощи (NMPD).",
+"pub": "2027-01-01",
+"source": "rus.jauns.lv",
+"score": 2
+},
+{
+"link": "https://www.tvnet.lv/8610740/video-eksperti-verte-kulberga-un-rinkevica-uzrunas",
+"title": "VIDEO ⟩ Eksperti vērtē Kulberga un Rinkēviča uzrunas",
+"summary": "Latvijas Universitātes asociētā profesore Aivita Putniņa un sociālantropologs, Stradiņa universitātes asociētais profesors Klāvs Sedlenieks, intervijā Latvijas sabiedriskajam medijam komentējuši premjera Andra Kulberga un prezidenta Edgara Rinkēviča svētku uzrunas.",
+"pub": "2027-01-01",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://rus.tvnet.lv/8610745/video-eksperty-ocenivayut-novogodnie-obrashcheniya-kulbergsa-i-rinkevicha",
+"title": "ВИДЕО ⟩ Эксперты оценивают новогодние обращения Кулбергса и Ринкевича",
+"summary": "Доцент Латвийского университета Айвита Путниня и социальный антрополог, доцент Рижского университета имени Страдыня Клавс Седлениекс в интервью Латвийскому общественному СМИ прокомментировали праздничные обращения премьер-министра Андриса Кулбергса и президента Эдгара Ринкевича.",
+"pub": "2027-01-01",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://rus.tvnet.lv/8610616/foto-v-staroy-rige-s-razmahom-vstretili-2027-god",
+"title": "ФОТО ⟩ В Старой Риге с размахом встретили 2027 год",
+"summary": "В новогодний вечер, 31 декабря, с 21:00 до 2:00 Старый город превратился в большую площадку для празднования Нового года, где местных жителей и гостей города пригласили вместе встретить 2027 год.",
+"pub": "2027-01-01",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.apollo.lv/8610768/andris-nelsons-diriges-vines-filharmoniku-jaungada-koncertu-2028-gada",
+"title": "Andris Nelsons diriģēs Vīnes filharmoniķu Jaungada koncertu 2028. gadā",
+"summary": "Tradicionālo Vīnes filharmoniķu Jaungada koncertu 2028. gada 1. janvārī diriģēs latviešu maestro Andris Nelsons, liecina orķestra paziņojums sociālajā tīklā \"Facebook\".",
+"pub": "2027-01-01",
+"source": "apollo.lv",
+"score": 4
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2027/01/01/novyi-god-s-tragiceskimi-posledstviiami-dvoe-zitelei-latvii-lisilis-kistei-ruk-iz-za-petard?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Новый год с трагическими последствиями: двое жителей Латвии лишились кистей рук из-за петард",
+"summary": "Для двух взрослых жителей Латвии празднование Нового года обернулось тяжелыми травмами. В результате взрыва петард в руках пострадавшим потребовалась полная или частичная ампутация кистей, сообщили в Службе неотложной медицинской помощи (СНМП).",
+"pub": "2027-01-01",
+"source": "bb.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/foto-jestras-svinibas-vecriga-jauno-gadu-sagaidijusi-vairaki-tukstosi-cilveku",
+"title": "FOTO. Jestrās svinībās Vecrīgā Jauno gadu sagaidījuši vairāki tūkstoši cilvēku",
+"summary": "Galvaspilsētas iedzīvotāji un viesi sagaidījuši 2027. gadu līksmās svinībās Vecrīgā, kur svētku atmosfēru radīja Latvijas, Igaunijas un Lietuvas dīdžeji, deju ritmi, gaismas un audiovizuālās performances. Šogad jaunā gada sagaidītāji apmeklēja pasākumu ļoti kuplā skaitā un, salīdzinot ar iepriekšēji",
+"pub": "2027-01-01",
+"source": "la.lv",
+"score": 8
+},
+{
+"link": "https://www.la.lv/vai-no-1-janvara-televizori-daudzas-majas-peksni-apklusis-padomes-parstave-mierina-skatitajus",
+"title": "Vai no 1. janvāra televizori daudzās mājās pēkšņi apklusīs? Padomes pārstāve mierina skatītājus",
+"summary": "No 1. janvāra gaidāmas izmaiņas virszemes televīzijas pakalpojuma nodrošināšanā, un tas radījis satraukumu daļai skatītāju. Vai cilvēkiem būs jāmaina televizora uztvērēji un vai svētku laikā pēkšņi varētu pazust ierastie kanāli? TV24 raidījumā “Uz līnijas” Nacionālās elektronisko plašsaziņas līdzekļ",
+"pub": "2027-01-01",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/valsts-taupa-uz-amatpersonu-algam-planotais-bazes-menesalgu-kapums-sogad-nenotiks",
+"title": "Valsts taupa uz amatpersonu algām – plānotais bāzes mēnešalgu kāpums šogad nenotiks",
+"summary": "Šodien stājas spēkā grozījumi Valsts un pašvaldību institūciju amatpersonu un darbinieku atlīdzības likumā, kas paredz 2027. gadā saglabāt valsts un pašvaldību amatpersonu bāzes mēnešalgas 2026. gada līmenī. Grozījumi paredz, ka 2027. gadā bāzes mēnešalga būs 1237,06 eiro, finanšu un apdrošināšanas ",
+"pub": "2027-01-01",
+"source": "la.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/rajecka-gandriz-katra-kanala-bet-skatities-nav-ko-latviesi-skarbi-izsakas-par-vecgada-vakara-tv-parraidem",
+"title": "Rajecka gandrīz katrā kanālā, bet skatīties nav ko! Latvieši skarbi izsakās par Vecgada vakara TV pārraidēm",
+"summary": "Atkārtoti koncerti, neveiksmīgi joki, slikta skaņas kvalitāte un pat kādas ilggadējas svētku tradīcijas pārtraukšana – šādi iespaidi daļai Latvijas televīzijas skatītāju palikuši pēc gadumijas. Sociālajos tīklos cilvēki neslēpj vilšanos par televīzijas kanālu sarūpēto svētku programmu, bet citi ar h",
+"pub": "2027-01-01",
+"source": "la.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/saluta-del-norautas-plaukstas-ventspils-puse-no-dika-izcelts-miris-cilveks",
+"title": "Salūta dēļ norautas plaukstas, Ventspils pusē no dīķa izcelts miris cilvēks",
+"summary": "Aizvadītajā diennaktī divi pieaugušie, rokās sprāgstot petardēm, guvuši smagas traumas, kuru dēļ nācies pilnībā vai daļēji amputēt plaukstas, aģentūru LETA informēja Neatliekamās medicīniskās palīdzības dienestā (NMPD). Lai gan reģistrēti divi smagi ar Jaungada svinībām saistīti traumu gadījumi, kop",
+"pub": "2027-01-01",
+"source": "la.lv",
+"score": 4
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
 [
 "2026-12-03",
@@ -8464,31 +8461,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://jauns.lv/raksts/sievietem/741347-pirts-alkohols-un-naksnosana-bet-sieva-nav-gaidita-darba-ziemassvetku-ballites-rada-spriedzi-gimenes",
-"https://pmo.ee/8596702",
-"https://pmo.ee/8596715",
-"https://pmo.ee/8595466",
-"https://www.lsm.lv/raksts/kultura/kilograms-kulturas/07.12.2026-gaisma-tumsakaja-nakti-izstades-rotko-muzeja-un-baha-muzika-kulturas-izlase-sai-nedelai.a674948/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kultura/07.12.2026-svet-v-samoi-temnoi-noci-vystavki-v-muzee-rotko-i-muzyka-baxa-kulturnaia-afisa-nedeli.a675038/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kultura/07.12.2026-pradeduska-zazigalki-i-liustra-xv-veka-v-rige-otkroetsia-vystavka-ob-istorii-iskusstvennogo-osveshheniia.a674993/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/zinas/741470-jurmalas-ziemassvetku-eglite-atzita-par-skaistako-eiropa",
-"https://rus.jauns.lv/article/lifestyle/741471-kosmos-na-pauze-cto-nas-zdet-s-10-po-16-dekabria-prognoz-astrologa-ilany-banke",
-"https://rus.jauns.lv/article/lifestyle/741423-foto-xudozestvennyi-muzei-prevratilsia-v-podium-zurnal-pastaiga-otmetil-okoncanie-goda",
-"https://www.delfi.lv/life/56017216/majas/120144873/izlaiz-plava-iesedina-kede-vai-atstaj-pie-miskastem-kas-notiek-ar-dzivniekiem-kas-bija-ka-ziemassvetku-davanas",
-"https://www.delfi.lv/life/56010800/notikumi/120145518/vairak-neka-100-tukstosu-balsotaju-izvele-jurmalas-ziemassvetku-egle-atzita-par-skaistako-eiropa",
-"https://rus.delfi.lv/57860/latvia/120145491/v-ldz-obyasnili-pochemu-ne-vklyuchayut-podsvetku-zheleznodorozhnogo-mosta-cherez-daugavu",
-"https://pmo.ee/8597205",
-"https://pmo.ee/8597086",
-"https://bb.lv/statja/nasha-latvija/2026/12/07/rozdestvo-na-relsax-posmotrite-kak-ukrasili-prazdnicnyi-poezd-v-latvii-foto?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.la.lv/gribi-lai-kaktuss-zied-nelaisti-to-parak-biezi",
-"https://www.la.lv/jelgavniece-pati-savakusi-pieradijumus-pat-nokerusi-noziedzniekus-bet-policija-vinai-uzbrauc-auguma",
-"https://www.la.lv/ziema-latvija-jau-driz-meginas-atgriezties-ar-otro-piegajienu-toms-bricis-atklaj-vai-ziemassvetkos-tiek-prognozets-sniegs",
-"https://www.la.lv/foto-pasaka-tepat-riga-gaismas-festivals-magija-botaniskaja-darza-vakaros-ar-200-skulpturam-priece-gan-lielus-gan-mazus",
-"https://pmo.ee/8597391",
-"https://pmo.ee/8339415",
-"https://pmo.ee/8597388",
-"https://pmo.ee/8160874",
-"https://bb.lv/statja/nasha-latvija/2026/12/08/naguliat-appetit-na-iarmarke-v-staroi-rige-magnitik-tut-za-evro-a-sosiska-za-10?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.lsm.lv/raksts/kultura/teatris-un-deja/10.12.2026-ziemassvetki-ienak-teatri-teatra-jaunumu-apskats.a675511/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://www.lsm.lv/raksts/dzive-stils/vesture/10.12.2026-slepenas-kazas-rupnicu-slava-un-kolhoza-ikdiena-izstade-apkopotas-padomju-laiku-atminas-latgale-un-selija.a675470/?utm_source=rss&utm_campaign=rss&utm_medium=links",
 "https://rus.lsm.lv/statja/kultura/teatr/10.12.2026-rozdestvo-prixodit-v-teatr-obzor-teatralnyx-novostei.a675528/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -9263,7 +9235,32 @@
 "https://rus.jauns.lv/article/novosti/744678-pocemu-vladelcy-sobak-v-novogodniuiu-noc-vmesto-vecerinok-sobiraiutsia-v-aeroportax",
 "https://rus.jauns.lv/article/novosti/744859-avstraliia-vstretila-2027-god-nebo-nad-sidneem-ozaril-grandioznyi-feierverk",
 "https://rus.jauns.lv/article/zdorove/744787-peteris-apinis-poka-odni-piut-sampanskoe-drugie-prisivaiut-palcy",
-"https://sejas.tvnet.lv/8610438/foto-operetes-un-muzikalais-teatris-skatitajiem-davajis-krasnu-gada-izskanu-gaismas-pili"
+"https://sejas.tvnet.lv/8610438/foto-operetes-un-muzikalais-teatris-skatitajiem-davajis-krasnu-gada-izskanu-gaismas-pili",
+"https://www.delfi.lv/193/politics/120148128/visbiezak-aizdegas-balkoni-112-dispeceri-par-ierastakajiem-izsaukumiem-svetkos",
+"https://bb.lv/statja/nasha-latvija/2026/12/31/v-vecrige-prazdnovanie-novogo-goda-proidet-na-sesti-ploshhadkax?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/pie-kases-iestajas-apokalipse-vecgada-vakara-rimi-veikalu-piemekle-vienas-nedienas",
+"https://www.la.lv/dejojusi-lekajusi-kritusi-un-kavusies-traumatologs-atklaj-kads-bardaks-redzams-slimnicas-vecgada-vakara",
+"https://www.la.lv/krievi-jaungada-pamiera-laika-harkiva-noslepkavo-bernu",
+"https://www.la.lv/kam-sis-garadarbs-riga-pamanits-neparasts-svetku-plakats-ar-politisku-zemtekstu",
+"https://www.apollo.lv/8606631/daudziem-cilvekiem-bazas-ir-krietni-parspiletas-cik-liels-svara-pieaugums-iespejams-svetku-laika",
+"https://www.tvnet.lv/8609000/kadel-janvari-jutamies-labak-neka-svetku-laika-zinatnieki-atradusi-butisku-iemeslu",
+"https://bb.lv/statja/nasha-latvija/2026/12/31/pust-neudaci-ostanutsia-v-starom-godu-novogodnee-obrashhenie-prezidenta-latvii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://bb.lv/statja/lifenews/2026/12/31/osobniak-masina-i-iuvelirnyi-garnitur-kakie-podarki-prepodnes-suprug-alle-pugacevoi?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.delfi.lv/life/56017218/atputa/120148009/10-izcilas-ziemassvetku-filmas-ko-noskatities-kopa-ar-visu-gimeni-no-smiekliem-lidz-aizkustinajuma-asaram",
+"https://www.delfi.lv/193/politics/120148361/riga-ar-muziku-un-dejam-sagaida-jauno-gadu",
+"https://rus.delfi.lv/57860/latvia/120148379/foto-v-rige-muzykoy-i-tancami-vstretili-novyy-god",
+"https://www.lsm.lv/raksts/zinas/latvija/01.01.2027-foto-jestras-svinibas-vecriga-jauno-gadu-sagaidijusi-vairaki-tukstosi-cilveku.a678237/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/teatris-un-deja/01.01.2027-sapnis-murgs-vai-isteniba-pardomas-par-diviem-sapniem-vasaras-nakti-lietuva-un-latvija.a678159/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/744944-foto-ar-krasnu-ugunosanu-jurmala-jaunais-gads-sagaidits-pie-eiropas-skaistakas-ziemassvetku-egles",
+"https://jauns.lv/raksts/zinas/744938-foto-atrodi-sevi-svinetaju-pulka-vecriga-jauno-gadu-jestri-sagaidijusi-vairaki-tukstosi-cilveku",
+"https://rus.jauns.lv/article/novosti/744651-mozno-nacat-v-liuboi-den-v-latvii-zapuskaiut-iniciativu-trezvyi-ianvar",
+"https://rus.jauns.lv/article/novosti/744951-foto-saliut-nad-maiori-i-tancy-do-dvux-noci-kak-iurmala-vstretila-2027-god",
+"https://rus.jauns.lv/article/novosti/744945-pervye-malysi-2027-goda-kto-poiavilsia-na-svet-v-latvii-v-novogodniuiu-noc",
+"https://rus.jauns.lv/article/afisha/744926-kak-provesti-pervye-tri-dnia-2027-goda-v-latvii-i-ne-potratit-mnogo-deneg",
+"https://rus.jauns.lv/article/novosti/744920-dvoe-vzroslyx-lisilis-kistei-ruk-iz-za-petard-v-novogodniuiu-noc-v-latvii",
+"https://www.tvnet.lv/8610740/video-eksperti-verte-kulberga-un-rinkevica-uzrunas",
+"https://rus.tvnet.lv/8610745/video-eksperty-ocenivayut-novogodnie-obrashcheniya-kulbergsa-i-rinkevicha",
+"https://rus.tvnet.lv/8610616/foto-v-staroy-rige-s-razmahom-vstretili-2027-god"
 ],
 "tips_debug": {
 "date": "2026-12-31",
@@ -9663,5 +9660,5 @@
 }
 ],
 "watch_errors": {},
-"last_reminder": "2026-12-25"
+"last_reminder": "2027-01-01"
 }
