@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2027-01",
-"cost": 0.0,
-"calls": 0
+"cost": 0.0006337000000000001,
+"calls": 1
 },
 "last_digest": "2026-12-31",
 "shown_ongoing": {
@@ -93,30 +93,6 @@
 "count": 30
 },
 "portal_queue": [
-{
-"link": "https://www.tvnet.lv/8606373/zelenskis-sazvanijies-ar-trampu-un-apsveicis-vinu-gaidamajos-svetkos",
-"title": "Zelenskis sazvanījies ar Trampu un apsveicis viņu gaidāmajos svētkos",
-"summary": "Ukrainas prezidents Volodimirs Zelenskis otrdien sazvanījies ar ASV prezidentu Donaldu Trampu un apsveicis viņu ar gaidāmajiem svētkiem, paziņojis Ukrainas prezidents.",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 4
-},
-{
-"link": "https://www.delfi.lv/kultura/8529646/art/120147525/noslepumaina-rigas-pazeme-ielukojies-izstade-radosas-rupnicas-veldze-pagrabos",
-"title": "Noslēpumainā Rīgas pazeme – ielūkojies izstādē radošās rūpnīcas \"Veldze\" pagrabos!",
-"summary": "Līdz šim viens no Rīgas labāk glabātajiem noslēpumiem bija kādreizējās dzērienu rūpnīcas \"Veldze\" pagrabos. Iespaidīgas pazemes telpas pašā galvaspilsētas centrā, par kuru eksistenci zināja vien retais. Tiesa, līdz ar paša \"Veldzes\" kvartāla attīstību, aizvien biežāk tiek piedāvāta iespēja nokāpt pa",
-"pub": "2026-12-22",
-"source": "delfi.lv",
-"score": 8
-},
-{
-"link": "https://www.delfi.lv/193/politics/120147368/cilveki-grib-un-dara-pasvaldibas-policiste-anna-marija-par-iedzivotaju-uzvedibu-svetkos-kas-nemainas-gadiem",
-"title": "\"Cilvēki grib un dara.\" Pašvaldības policiste Anna Marija par iedzīvotāju gadiem nemainīgo uzvedību svētkos",
-"summary": "\"Saucu: \"Nomet nazi!\" Mēs viņam uzlikām roku dzelžus. Nazim uzkāpu, lai viņš nevarētu to paņemt. Pagriežos, un jau četras ekipāžas ir piebraukušas palīgā. Mēs viņu uzlikām pret transportlīdzekļa priekšējo pārsegu, lai pārmeklētu,\" par kādu izsaukumu pie rātsnama, kas izvērtās visai neparasti, stāsta",
-"pub": "2026-12-22",
-"source": "delfi.lv",
-"score": 6
-},
 {
 "link": "https://www.delfi.lv/life/56017198/darbs/120146436/ziemelblazmas-lapsas-sniegaviru-deguni-zupa-un-200-gadu-aiz-muguras-latviete-henriete-ir-elfs-lapzeme",
 "title": "Ziemeļblāzmas lapsas, sniegavīru deguni zupā un 200 gadu aiz muguras: latviete Henriete ir elfs Lapzemē",
@@ -4892,9 +4868,36 @@
 "pub": "2026-12-31",
 "source": "bb.lv",
 "score": 4
+},
+{
+"link": "https://www.delfi.lv/life/56017218/atputa/120148009/10-izcilas-ziemassvetku-filmas-ko-noskatities-kopa-ar-visu-gimeni-no-smiekliem-lidz-aizkustinajuma-asaram",
+"title": "10 izcilas svētku filmas, ko noskatīties kopā ar visu ģimeni: no smiekliem līdz aizkustinājuma asarām",
+"summary": "Svētku laikā dažkārt visvērtīgākais, ko varam darīt – ir pavadīt laiku kopā ar ģimeni. Nesteidzīgā rītā vai pēcpusdienā dažreiz vislabākais plāns ir ieritināties siltā pledā, malkot karstu kakao un ļauties kādai aizkustinošai Ziemassvētku filmai. Bet, ja tādas filmas kā \"Viens pats mājās\" jau ir apn",
+"pub": "2027-01-01",
+"source": "delfi.lv",
+"score": 12
+},
+{
+"link": "https://www.delfi.lv/193/politics/120148361/riga-ar-muziku-un-dejam-sagaida-jauno-gadu",
+"title": "Foto: Rīgā ar mūziku un dejām sagaidīts Jaunais gads",
+"summary": "Vecgada vakarā Rīgas centrā norisinājās plašas Jaungada svinības, kurās rīdzinieki un pilsētas viesi pulcējas, lai kopīgi sagaidītu 2027. gadu. Svētku atmosfēru Vecrīgā devās iemūžināt arī \"Delfi\" fotogrāfs Kārlis Dambrāns.",
+"pub": "2026-12-31",
+"source": "delfi.lv",
+"score": 4
+},
+{
+"link": "https://rus.delfi.lv/57860/latvia/120148379/foto-v-rige-muzykoy-i-tancami-vstretili-novyy-god",
+"title": "ФОТО: В Риге музыкой и танцами встретили Новый год",
+"summary": "В канун Нового года в центре Риги прошли масштабные праздничные мероприятия, на которых рижане и гости города собрались, чтобы вместе встретить 2027 год. Запечатлеть праздничную атмосферу в Старой Риге отправился и фотограф Delfi Карлис Дамбранс.",
+"pub": "2027-01-01",
+"source": "rus.delfi.lv",
+"score": 6
 }
 ],
-"portal_errors": {},
+"portal_errors": {
+"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
+"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
+},
 "places_history": [
 [
 "2026-12-03",
@@ -8461,31 +8464,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://rus.jauns.lv/article/afisha/741285-v-elgave-ustroiat-mirovoi-karnaval-izo-lda-na-ego-sozdanie-uidet-bolee-80-tonn-lda",
-"https://rus.jauns.lv/article/novosti/741277-za-elku-ne-obiazatelno-platit-kazdaia-semia-po-preznemu-imeet-pravo-srubit-ee-v-lesu",
-"https://pmo.ee/8593400",
-"https://pmo.ee/8596461",
-"https://pmo.ee/8596400",
-"https://pmo.ee/8596325",
-"https://www.delfi.lv/life/56017216/majas/120145235/no-disko-bumbam-lidz-izgaismotam-zosim-si-gada-ziemassvetku-apgaismojuma-tendences",
-"https://rus.delfi.lv/57860/latvia/120145343/semyam-razresheno-srubit-odnu-rozhdestvenskuyu-elochku-v-lesah-pod-upravleniem-lvm",
-"https://pmo.ee/8596508",
-"https://bb.lv/statja/nasha-latvija/2026/12/06/v-iurmale-poselilsia-ded-moroz-gde-i-kogda-ego-mozno-vstretit-foto?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://bb.lv/statja/nasha-latvija/2026/12/06/legendarnyi-rozdestvenskii-gruzovik-coca-cola-vozvrashhaetsia-v-rigu-kogda-i-gde-ego-uvidet?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://bb.lv/statja/nasha-latvija/2026/12/06/za-elkoi-v-les-gde-v-latvii-mozno-besplatno-srubit-novogodnee-derevo?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"https://www.la.lv/1000-eiro-vai-20-vai-vispar-neka-tu-esi-bagatais-latvietis-ziemassvetkos-vai-skopulis-grincs",
-"https://www.la.lv/video-cilveki-fotografejas-pie-ziemassvetku-eglites-un-nakamaja-bridi-viniem-uzkrit-drons",
-"https://www.la.lv/kremet-vai-apglabat-kurs-rupesies-par-kaki-latvija-radits-neparasts-riks-maara-kas-palidz-sagatavoties-aiziesanai",
-"https://www.la.lv/gribu-nocirst-meza-egliti-bet-prieksa-lvm-zime-vai-drikstu-cirst",
-"https://www.la.lv/kada-zina-kur-decembri-var-pardot-nieri-mammas-stasts-par-ziemassvetku-trakumu-sasmidina-tukstosus",
-"https://www.la.lv/video-skat-ka-briti-sagaida-ziemassvetku-laiku-ar-fejam-un-lampinam-rotatiem-traktoriem",
-"https://www.la.lv/klementjevs-par-budzeta-pienemsanu-marta-man-tas-skiet-loti-aizdomigs-pasakums",
-"https://www.la.lv/veikala-kludas-del-sieviete-izmeta-loterijas-bileti-kura-bija-laimejusi-138-miljonus-eiro",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/07.12.2026-sonedel-kino-pasaka-pieaugusajiem-klugu-virs-un-etiska-dilemma-filma-rugtie-svetki.a674990/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/kulturtelpa/07.12.2026-skiltavu-vectetins-un-15-gadsimta-kronlukturis-atklas-izstadi-par-maksliga-apgaismojuma-vesturi-riga.a674974/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/zinas/741359-ziemassvetkos-virs-latvijas-bus-verojams-neparasts-meness-sada-sakritiba-gadas-loti-reti",
-"https://jauns.lv/raksts/zinas/740783-indras-vilipsones-kulturpieturas-pilseta-ar-ziemassvetku-smarzu-ko-ieplanot-no-7-decembra-lidz-13-decembrim",
-"https://jauns.lv/raksts/sievietem/741079-ko-uzdavinat-mammai-kurai-viss-ir-dzinas-briskas-top-3-davanu-idejas-kas-sniedz-jaunas-emocijas-un-laiku-sev",
 "https://jauns.lv/raksts/sievietem/741347-pirts-alkohols-un-naksnosana-bet-sieva-nav-gaidita-darba-ziemassvetku-ballites-rada-spriedzi-gimenes",
 "https://pmo.ee/8596702",
 "https://pmo.ee/8596715",
@@ -9260,7 +9238,32 @@
 "https://www.la.lv/efektivs-veids-ka-paildzinat-sveces-degsanas-laiku-ar-so-sals-triku-katra-svece-deg-ilgak",
 "https://www.la.lv/mandarini-gan-gardi-gan-veselibai-vertigi",
 "https://www.la.lv/nenem-veca-gada-smagumu-lidzi-2027-gada-septini-panemieni-ka-atbrivoties-no-uzkratas-negativas-energijas",
-"https://www.la.lv/5-zivs-edieni-vecgada-vakaram-sens-ticejums-vesti-zivtina-galda-naudina-macina"
+"https://www.la.lv/5-zivs-edieni-vecgada-vakaram-sens-ticejums-vesti-zivtina-galda-naudina-macina",
+"https://rus.jauns.lv/article/zdorove/744755-sobiraetes-na-novyi-god-xorosenko-vypit-vot-cto-lucse-sieest-pered-priemom-alkogolia",
+"https://rus.jauns.lv/article/afisha/744753-novyi-god-v-serdce-staroi-rigi-cto-zdet-gostei-rozdestvenskoi-iarmarki",
+"https://rus.jauns.lv/article/novosti/744660-my-udivliaemsia-naskolko-zdes-dorogo-ceny-na-rizskoi-iarmarke-sokiruiut-daze-gostei-iz-niderlandov",
+"https://www.lsm.lv/raksts/zinas/latvija/31.12.2026-talsu-tirgu-rokdarbniecem-liedz-adit-so-lemumu-sola-atcelt.a678194/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/kultura/muzika/31.12.2026-gads-skana-atskats-uz-2026-gada-elektronisko-un-eksperimentalo-muziku-latvija.a676280/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/samoupravlenija/31.12.2026-dom-kotoryi-ne-ukrasit-k-prazdniku-bauskas-15-god-posle-vzryva.a678173/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/mir/31.12.2026-napadenie-rf-na-ukrainu-nacalos-novogodnee-peremirie-pered-nim-rossiia-nanesla-massirovannyi-udar.a678192/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/muzika/31.12.2026-god-v-zvuke-itogi-2026-go-v-latviiskoi-elektronnoi-i-eksperimentalnoi-muzyke.a676237/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/kultura/teatr/31.12.2026-cto-proisxodit-s-opernymi-i-baletnymi-kostiumami-kogda-ix-bolse-ne-ispolzuiut.a678172/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.tvnet.lv/8610232/zemgale-jauno-gadu-sagaidis-ar-koncertiem-ugunosanu-un-gaismas-soviem",
+"https://www.tvnet.lv/8610113/svetku-brivdienas-slimnicas-nodrosinas-neatliekamo-palidzibu-bet-planveida-pakalpojumi-bus-ierobezoti",
+"https://rus.tvnet.lv/8610162/lazernoe-shou-feyerverk-i-koncerty-gde-vstretit-novyy-god-za-predelami-rigi",
+"https://rus.tvnet.lv/8602715/31-dekabrya-staraya-riga-prevratitsya-v-mesto-dlya-prazdnovaniya-novogo-goda",
+"https://rus.tvnet.lv/8610140/policiya-v-novogodnie-prazdniki-budet-rabotat-v-usilennom-rezhime",
+"https://rus.tvnet.lv/8610125/v-novogodnie-prazdniki-poezda-budut-kursirovat-po-raspisaniyu-vyhodnogo-dnya",
+"https://www.delfi.lv/193/politics/120148207/svetku-starplaika-tuksi-biroji-vai-latvija-mainas-atvalinajumu-kultura",
+"https://www.apollo.lv/8610141/mums-ir-rekords-argentina-ziemassvetku-laika-karstums-prasijis-desmitiem-dzivibu",
+"https://rus.lsm.lv/statja/novosti/samoupravlenija/31.12.2026-zimoi-toze-k-moriu-kak-svetitsia-zimniaia-iurmala.a678178/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://rus.lsm.lv/statja/novosti/samoupravlenija/31.12.2026-ot-koncertov-do-feierverkov-kak-latviia-vstretit-2027-god.a678176/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/744882-foto-ovaciju-pavadita-operetes-un-muzikala-teatra-krasna-gada-izskana-gaismas-pili",
+"https://rus.jauns.lv/article/zdorove/744674-cto-proisxodit-s-organizmom-kogda-my-pereedaem-za-prazdnicnym-stolom-i-kak-sebe-pomoc",
+"https://rus.jauns.lv/article/novosti/744678-pocemu-vladelcy-sobak-v-novogodniuiu-noc-vmesto-vecerinok-sobiraiutsia-v-aeroportax",
+"https://rus.jauns.lv/article/novosti/744859-avstraliia-vstretila-2027-god-nebo-nad-sidneem-ozaril-grandioznyi-feierverk",
+"https://rus.jauns.lv/article/zdorove/744787-peteris-apinis-poka-odni-piut-sampanskoe-drugie-prisivaiut-palcy",
+"https://sejas.tvnet.lv/8610438/foto-operetes-un-muzikalais-teatris-skatitajiem-davajis-krasnu-gada-izskanu-gaismas-pili"
 ],
 "tips_debug": {
 "date": "2026-12-31",
