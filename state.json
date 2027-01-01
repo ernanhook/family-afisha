@@ -1,8 +1,8 @@
 {
 "usage": {
-"month": "2026-12",
-"cost": 0.8118599999999994,
-"calls": 168
+"month": "2027-01",
+"cost": 0.0,
+"calls": 0
 },
 "last_digest": "2026-12-31",
 "shown_ongoing": {
@@ -93,62 +93,6 @@
 "count": 30
 },
 "portal_queue": [
-{
-"link": "https://www.la.lv/introvertu-murgs-ir-sacies-7-padomi-ka-parciest-svetku-sezonu",
-"title": "Introvertu murgs ir sācies: 7 padomi, kā pārciest svētku sezonu",
-"summary": "Jūs pārņem bailes vai priecīgs satraukums, kad dzirdat vārdus “ballīšu sezona”? Ja tas ir pirmais variants, tad, visticamāk, esat introverts, kuru nogurdina pat doma vien par socializēšanos. “Introverti izbauda sociālās aktivitātes, taču tās viņiem ir nogurdinošākas nekā ekstravertiem,” skaidro sert",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/video-andris-kivics-un-grupa-z-scars-sarupejusi-ipasu-ziemassvetku-davanu-saviem-klausitajiem",
-"title": "VIDEO. Andris Kivičs un grupa “Z-Scars” sarūpējuši īpašu Ziemassvētku dāvanu saviem klausītājiem",
-"summary": "Z-Scars saviem klausītājiem Ziemassvētkos dāvina savas 25.gadu jubilejas tūres koncertierakstu audio, un arī koncertieraksta video HD kvalitātē. Noslēdzot savu 25 jubilejas gadu, grupa Z-Scars piedāvā dzīvo koncertieraksta albumu no koncerta VEF kultūras pilī, ko var noklausīties Z-Scars profilā int",
-"pub": "2026-12-22",
-"source": "la.lv",
-"score": 18
-},
-{
-"link": "https://www.lsm.lv/raksts/kultura/teatris-un-deja/22.12.2026-gada-nogale-latvijas-teatros-koncertuzvedumu-zvaigznu-stunda.a677323/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Gada nogale Latvijas teātros: koncertuzvedumu zvaigžņu stunda",
-"summary": "Vai Latvijas teātros pastāv tāds žanrs kā \"svētku koncerts\"? Un, ja tā – kāda ir šo iestudējumu veiksmes formula? Tuvojoties gada nogalei, teju ikvienā Latvijas teātrī tiek iestudētas īpašas svētku programmas, pārsvarā – koncertu formā. Tās vienmēr ir kupli apmeklētas un vienmēr – izpārdotas.",
-"pub": "2026-12-22",
-"source": "lsm.lv",
-"score": 10
-},
-{
-"link": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-puskilometru-gars-adventes-vainags-latvija-tapusi-pasaules-meroga-ziemassvetku-rotajumi.a677286/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Puskilometru garš Adventes vainags – Latvijā tapuši pasaules mēroga Ziemassvētku rotājumi",
-"summary": "Šogad Latvijā tapuši vismaz divi vērienīgi Ziemassvētku rotājumi, kas izpelnījušies arī starptautisku uzmanību. Jūrmalas galvenā svētku egle starptautiskā balsojumā atzīta par skaistāko Eiropā, savukārt Tukuma novadā \"Latvijas Valsts mežu\" Jaunmoku pilī tapis vairāk nekā puskilometru garš Adventes v",
-"pub": "2026-12-22",
-"source": "lsm.lv",
-"score": 8
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/teatr/22.12.2026-konec-goda-v-teatrax-latvii-zvezdnyi-cas-koncertnyx-postanovok.a677335/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Конец года в театрах Латвии: звездный час концертных постановок",
-"summary": "Существует ли в театрах Латвии такой жанр, как «праздничный концерт»? И если да, то в чем формула успеха этих постановок? С приближением конца года почти в каждом латвийском театре ставят особые праздничные программы, чаще всего в форме концерта. На них всегда многолюдно, и билеты всегда распроданы.",
-"pub": "2026-12-22",
-"source": "rus.lsm.lv",
-"score": 4
-},
-{
-"link": "https://rus.lsm.lv/statja/kultura/kultura/22.12.2026-cerez-mesiac-liepaia-stanet-kulturnoi-stolicei-evropy-u-casti-meropriiatii-eshhe-net-polnogo-finansirovaniia.a677331/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"title": "Через месяц Лиепая станет культурной столицей Европы; у части мероприятий еще нет полного финансирования",
-"summary": "Уже через месяц откроется год Лиепаи — культурной столицы Европы: к открытию приурочено более 30 событий. Билеты на несколько центральных мероприятий раскуплены, большинство мест в гостиницах забронировано. Недавно эксперты по культурным столицам Европы оценили финансовые потоки мероприятий и пришли",
-"pub": "2026-12-22",
-"source": "rus.lsm.lv",
-"score": 8
-},
-{
-"link": "https://www.tvnet.lv/8606430/video-visas-dzives-sapnis-vienkarsi-sadega-gimene-barkava-isi-pirms-svetkiem-palikusi-bez-majam",
-"title": "VIDEO ⟩ \"Visas dzīves sapnis vienkārši sadega.\" Ģimene Barkavā īsi pirms svētkiem palikusi bez mājām",
-"summary": "Vien pirms dažiem mēnešiem ģimene no Rīgas pārcēlās uz Barkavu, lai īstenotu ilgi loloto sapni par savu māju. Taču īsi pirms Ziemassvētkiem ugunsgrēks izpostījis nesen iegādāto īpašumu, un ģimenei dzīve atkal jāsāk no jauna, vēsta televīzijas kanāla TV3 raidījums \"Degpunktā\".",
-"pub": "2026-12-22",
-"source": "tvnet.lv",
-"score": 10
-},
 {
 "link": "https://www.tvnet.lv/8606373/zelenskis-sazvanijies-ar-trampu-un-apsveicis-vinu-gaidamajos-svetkos",
 "title": "Zelenskis sazvanījies ar Trampu un apsveicis viņu gaidāmajos svētkos",
@@ -4892,6 +4836,62 @@
 "pub": "2026-12-31",
 "source": "la.lv",
 "score": 4
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/31.12.2026-vesu-pratu-optimismu-un-lai-valsti-labaka-dzive-maestro-paula-keisa-un-citu-viriesu-labakos-gados-velejumi.a678217/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Vēsu prātu, optimismu un lai valstī labāka dzīve – Maestro Paula, Keiša un citu vīriešu labākos gados vēlējumi",
+"summary": "Vecgada izskaņā šogad pēdējo koncertu aizvada Maestro Raimonds Pauls un aktieris Andris Keišs. Abi jau vairāk nekā trīs gadus Mūzikas namā \"Daile\" priecē skatītājus gan ar komponista skaņdarbiem, gan aktiera spēju iejusties dažādu sabiedrībā zināmu vīriešu lomās. Priekšnesumā mainās gan skaņdarbi, g",
+"pub": "2026-12-31",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://www.apollo.lv/8606631/daudziem-cilvekiem-bazas-ir-krietni-parspiletas-cik-liels-svara-pieaugums-iespejams-svetku-laika",
+"title": "\"Daudziem cilvēkiem bažas ir krietni pārspīlētas.\" Cik liels svara pieaugums iespējams svētku laikā?",
+"summary": "Daudziem svētku galds nav iedomājams bez rasola, speķa pīrādziņiem un kūkām. Taču līdz ar svētku mielastiem nereti parādās arī bažas par liekajiem kilogramiem. Vai dažas dienas, kurās apēdam vairāk nekā ierasts, patiešām var būtiski ietekmēt ķermeņa svaru?",
+"pub": "2026-12-31",
+"source": "tvnet.lv",
+"score": 6
+},
+{
+"link": "https://www.tvnet.lv/8609000/kadel-janvari-jutamies-labak-neka-svetku-laika-zinatnieki-atradusi-butisku-iemeslu",
+"title": "Kādēļ janvārī jūtamies labāk nekā svētku laikā? Zinātnieki atraduši būtisku iemeslu",
+"summary": "Gada nogalei vajadzētu nest mieru, atpūtu un priecīgas tikšanās ar tuviniekiem, taču miljoniem cilvēku svētku maratons beidzas ar izsīkumu un sliktu garastāvokli. Jauns zinātnisks pētījums atklāj, kas patiesībā sabojā šo gada visvairāk gaidīto periodu.",
+"pub": "2026-12-31",
+"source": "tvnet.lv",
+"score": 4
+},
+{
+"link": "https://www.delfi.lv/campus/56036780/zinatne/120148140/jo-vecaki-klustam-jo-atrak-skrien-laiks-zinatnieki-skaidro-kapec-ta-notiek",
+"title": "Jo vecāki kļūstam, jo ātrāk \"skrien\" laiks. Zinātnieki skaidro, kāpēc tā notiek",
+"summary": "Atkal viens gads apritējis, tāpēc laiks parunāt par laiku. Daudziem šī sajūta būs pazīstama. Bērnībā trīs mēnešu vasaras brīvlaiks šķita ļoti ilgs laiks, bet prosms starp vasaras brīvlaikiem – kā mūžība. Katrs gads bija nozīmīga un arī ļoti gara nodaļa tavā dzīvē. Bet tagad, dzīvojot pieauguša cilvē",
+"pub": "2026-12-31",
+"source": "delfi.lv",
+"score": 8
+},
+{
+"link": "https://www.apollo.lv/8610457/spkc-aicina-celotajus-sargaties-no-odu-kodumiem-zikas-virusa-skartajas-teritorijas",
+"title": "SPKC aicina ceļotājus sargāties no odu kodumiem Zikas vīrusa skartajās teritorijās",
+"summary": "Ceļotājiem, kuri dodas uz Zikas vīrusa skartajām teritorijām, jāievēro piesardzības pasākumi un īpaši jāsargājas no odu kodumiem, norāda Slimību profilakses un kontroles centrs (SPKC).",
+"pub": "2026-12-31",
+"source": "apollo.lv",
+"score": 3
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2026/12/31/pust-neudaci-ostanutsia-v-starom-godu-novogodnee-obrashhenie-prezidenta-latvii?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "«Пусть неудачи останутся в старом году!» – новогоднее обращение президента Латвии",
+"summary": "Глава Латвийской Республики Эдгара Ринкевича за несколько минут до наступления нового 2027 года обратился к соотечественникам с праздничной речью. Приводим ее полностью.",
+"pub": "2026-12-31",
+"source": "bb.lv",
+"score": 2
+},
+{
+"link": "https://bb.lv/statja/lifenews/2026/12/31/osobniak-masina-i-iuvelirnyi-garnitur-kakie-podarki-prepodnes-suprug-alle-pugacevoi?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Особняк, машина и ювелирный гарнитур: какие подарки преподнёс супруг Алле Пугачёвой",
+"summary": "Накануне Нового года мы задумываемся, что подарить коллегам, друзьям и членам семьи, а заодно интересуемся, что получают на праздники звёзды. Светские хроникеры изучили список презентов, которыми пятый муж Максим Галкин баловал Аллу Пугачёву.",
+"pub": "2026-12-31",
+"source": "bb.lv",
+"score": 4
 }
 ],
 "portal_errors": {},
@@ -9275,12 +9275,6 @@
 },
 "watch_queue": [
 {
-"link": "https://ticketshop.lv/lv/events/108071",
-"text": "no 35,00 EUR 13.12.26 20:00 ROTTING CHRIST (Gr) + support Melnā Piektdiena",
-"src": "https://ticketshop.lv/lv/categories/1",
-"seen": "2026-12-10"
-},
-{
 "link": "https://ticketshop.lv/lv/events/108468",
 "text": "no 5,00 EUR 21.11.26 13:00 BRICK UNIVERSE Brīvības iela 90",
 "src": "https://ticketshop.lv/lv",
@@ -9657,6 +9651,12 @@
 "text": "no 5,00 EUR 29.01.27 22:00 Čipsis un Dullais Fontaine Palace",
 "src": "https://ticketshop.lv/lv/categories/1",
 "seen": "2026-12-31"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108546",
+"text": "no 25,00 EUR 05.02.27 20:00 JIMI TENOR and BAND Klubs \"Depo\"",
+"src": "https://ticketshop.lv/lv/categories/1",
+"seen": "2027-01-01"
 }
 ],
 "watch_errors": {},
