@@ -4894,7 +4894,10 @@
 "score": 14
 }
 ],
-"portal_errors": {},
+"portal_errors": {
+"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
+"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
+},
 "places_history": [
 [
 "2026-12-03",
@@ -9639,6 +9642,12 @@
 "text": "no 25,00 EUR 05.02.27 20:00 JIMI TENOR and BAND Klubs \"Depo\"",
 "src": "https://ticketshop.lv/lv/categories/1",
 "seen": "2027-01-01"
+},
+{
+"link": "https://ticketshop.lv/lv/events/108468",
+"text": "no 5,00 EUR 21.11.26 13:00 BRICK UNIVERSE Brīvības iela 90",
+"src": "https://ticketshop.lv/lv",
+"seen": "2027-01-02"
 }
 ],
 "watch_errors": {},
