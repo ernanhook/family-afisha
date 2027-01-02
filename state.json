@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2027-01",
-"cost": 0.0012592,
-"calls": 2
+"cost": 0.0018736,
+"calls": 3
 },
 "last_digest": "2026-12-31",
 "shown_ongoing": {
@@ -93,94 +93,6 @@
 "count": 30
 },
 "portal_queue": [
-{
-"link": "https://www.tvnet.lv/8606510/polija-gatavojas-iespejamiem-kiberuzbrukumiem-iedzivotajus-aicina-nodrosinaties-ar-skaidru-naudu",
-"title": "Polija gatavojas iespējamiem kiberuzbrukumiem: iedzīvotājus aicina nodrošināties ar skaidru naudu",
-"summary": "Polijas valdība aicinājusi cilvēkus svētku laikā nodrošināties ar skaidru naudu un uzpildīt automašīnu degvielas tvertnes, lai sagatavotos iespējamiem kiberuzbrukumiem, vēsta aģentūra \"Bloomberg\".",
-"pub": "2026-12-23",
-"source": "tvnet.lv",
-"score": 3
-},
-{
-"link": "https://www.tvnet.lv/8606475/vai-ziemassvetki-bus-balti-sinoptiki-sagatavojusi-prognozi-svetku-brivdienam",
-"title": "Vai Ziemassvētki būs balti? Sinoptiķi sagatavojuši prognozi svētku brīvdienām",
-"summary": "Svētku brīvdienas Latvijā nenesīs būtiskas izmaiņas laikapstākļos, kļūs par kādu grādu vēsāks un līs mazāk nekā periodā pirms Ziemassvētkiem, prognozē sinoptiķi.",
-"pub": "2026-12-23",
-"source": "tvnet.lv",
-"score": 10
-},
-{
-"link": "https://rus.tvnet.lv/8606474/zelenskiy-sozvonilsya-s-trampom-i-soobshchil-o-podgotovke-k-peremiriyu",
-"title": "Зеленский созвонился с Трампом и сообщил о подготовке к перемирию",
-"summary": "Президент Украины Владимир Зеленский во вторник, 22 декабря, провел телефонный разговор с президентом США Дональдом Трампом и поздравил его с наступающими праздниками, сообщил сам украинский лидер.",
-"pub": "2026-12-23",
-"source": "rus.tvnet.lv",
-"score": 2
-},
-{
-"link": "https://ciklon.rus.tvnet.lv/8606477/rozhdestvo-bez-snega-kakoy-budet-pogoda-v-latvii-na-prazdniki",
-"title": "Рождество без снега? Какой будет погода в Латвии на праздники",
-"summary": "Праздничные выходные в Латвии не принесут существенных изменений погоды: станет на градус-другой прохладнее, а дождей будет меньше, чем в предрождественские дни, прогнозируют синоптики.",
-"pub": "2026-12-23",
-"source": "rus.tvnet.lv",
-"score": 9
-},
-{
-"link": "https://rus.tvnet.lv/8606471/video-mechta-vsey-zhizni-prosto-sgorela-semya-ostalas-bez-doma-pered-prazdnikami",
-"title": "ВИДЕО ⟩ \"Мечта всей жизни просто сгорела\". Семья осталась без дома перед праздниками",
-"summary": "Всего несколько месяцев назад семья из Риги переехала в Баркаву, чтобы осуществить давнюю мечту о собственном доме. Однако незадолго до Рождества пожар уничтожил недавно приобретенное жилье, и теперь семье вновь приходится начинать жизнь с нуля, сообщает программа Degpunktā телеканала TV3.",
-"pub": "2026-12-23",
-"source": "rus.tvnet.lv",
-"score": 8
-},
-{
-"link": "https://www.delfi.lv/life/56010800/notikumi/120147452/tests-ziemassvetki-bez-sniedzina-vai-parzini-latviesu-tautas-ticejumus",
-"title": "Tests: Ziemassvētki bez sniedziņa? Vai pārzini latviešu tautas ticējumus?",
-"summary": "Ziemassvētku tradīcijas katrā ģimenē var nedaudz atšķirties, taču mums visiem kopā ir viens kopīgs senču mantojums – ticējumi. Tos apgūstam no vecvecākiem, bērnudārzā, skolā, kādā kolektīvā ar vienojošām interesēm. Ticēt tiem vai nē, tas katra paša ziņā, tikai jāatceras, ka neba jau ticējumi radušie",
-"pub": "2026-12-23",
-"source": "delfi.lv",
-"score": 10
-},
-{
-"link": "https://www.delfi.lv/898102/versijas/120147305/inese-vaidere-vai-eiropas-savienibas-sankcijas-pret-krieviju-strada",
-"title": "Inese Vaidere: Vai Eiropas Savienības sankcijas pret Krieviju strādā?",
-"summary": "Kopš Krievija 2022. gadā uzsākusi pilna mēroga karu Ukrainā, Eiropas Savienība pieņēmusi 21 ierobežojošo pasākumu jeb sankciju pakotni. Nupat ES Ārlietu ministri Briselē apstiprināja 22. pakotni. Uzskatu, ka tajā ietvertie pasākumi varēja būt krietni stingrāki, it sevišķi attiecībā uz vīzu izsniegša",
-"pub": "2026-12-23",
-"source": "delfi.lv",
-"score": 4
-},
-{
-"link": "https://www.delfi.lv/898102/versijas/120147550/andris-kuznieks-kas-kopigs-rotallietam-mandariniem-un-pelekajiem-zirniem",
-"title": "Andris Kužnieks: Kas kopīgs rotaļlietām, mandarīniem un pelēkajiem zirņiem?",
-"summary": "Kad mājās ienāk piparkūku smarža, uz galda tiek likti mandarīni un zem eglītes jau krājas dāvanas, svētki ir pavisam tuvu. Ziemas saulgriežu laikā gribas vairāk laika pavadīt kopā ar savējiem un iepriecināt citam citu. Un ir labi zināt, ka svētku cienasts ir drošs, bērnu rotaļlietas nekaitē veselība",
-"pub": "2026-12-23",
-"source": "delfi.lv",
-"score": 6
-},
-{
-"link": "https://www.apollo.lv/8606552/video-liepaja-muzikas-ritma-kustoties-adamadatam-aizvadits-adisanas-reivs",
-"title": "VIDEO ⟩ Liepājā, mūzikas ritmā kustoties adāmadatām, aizvadīts adīšanas reivs",
-"summary": "Pirmdienas vakarā Liepājā mūzikas ritmā šoreiz kustējās adāmadatas, jo ap piecdesmit rokdarbu cienītāju pulcējās neparastā pasākumā – adīšanas reivā, vēsta TV3 ziņu raidījums \"900 sekundes\".",
-"pub": "2026-12-23",
-"source": "apollo.lv",
-"score": 2
-},
-{
-"link": "https://www.apollo.lv/8606453/tresdien-lielakaja-dala-turpinasies-neliels-lietus-svetkos-nebus-lielas-izmainas-laikapstaklos",
-"title": "Trešdien lielākajā daļā turpināsies neliels lietus. Svētkos nebūs lielas izmaiņas laikapstākļos",
-"summary": "Trešdien Latvijas lielākajā daļā turpināsies neliels lietus, stiprāk līs valsts austrumu daļā, prognozē sinoptiķi. Svētku brīvdienas Latvijā nenesīs būtiskas izmaiņas laikapstākļos.",
-"pub": "2026-12-23",
-"source": "apollo.lv",
-"score": 5
-},
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/23/dorogi-prevrashhaiutsia-v-griaz-v-latvii-uze-255-problemnyx-ucastkov-vozmozny-podtopleniia?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Дороги превращаются в грязь: в Латвии уже 255 проблемных участков, возможны подтопления",
-"summary": "Оттепель и продолжительные дожди ухудшают состояние гравийных дорог в Латвии. Покрытие переувлажняется, появляются труднопроходимые участки, а в ближайшие дни некоторые дороги могут оказаться подтопленными. Предприятие Latvijas valsts ceļi (LVC) призывает водителей учитывать это при планировании пое",
-"pub": "2026-12-23",
-"source": "bb.lv",
-"score": 2
-},
 {
 "link": "https://bb.lv/statja/nasha-latvija/2026/12/23/snega-na-rozdestvo-ne-budet-sinoptiki-rasskazali-kogda-v-latviiu-mogut-priiti-morozy?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "title": "Снега на Рождество не будет? Синоптики рассказали, когда в Латвию могут прийти морозы",
@@ -4892,12 +4804,97 @@
 "pub": "2027-01-01",
 "source": "la.lv",
 "score": 14
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-vugd-jo-garaki-svetki-jo-cilveki-klust-pielaidigaki-pret-drosibas-noteikumiem.a678268/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "VUGD: Jo garāki svētki, jo cilvēki kļūst pielaidīgāki pret drošības noteikumiem",
+"summary": "Jo garāki svētki, jo pielaidīgāki kļūstam pret drošības noteikumiem, domājot, ka nekas slikts nenotiks – tā, vērtējot aizvadītās Ziemassvētku un Jaungada brīvdienas, atzīst Valsts ugunsdzēsības un glābšanas dienestā. Šajā gadumijā ugunsdzēsējiem krietni biežāk nekā pirms gada nācies dzēst degošas pi",
+"pub": "2027-01-02",
+"source": "lsm.lv",
+"score": 13
+},
+{
+"link": "https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/02.01.2027-ukrainas-kinematografistu-savienibas-vaditajs-bordenuks-agresors-megina-iznicinat-musu-gariguma-pirmsakumus.a676028/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Ukrainas kinematogrāfistu savienības vadītājs Bordeņuks: Agresors mēģina iznīcināt mūsu garīguma pirmsākumus",
+"summary": "Pazīstamais kinooperators Serhijs Bordeņuks piedalījās \"Ukrainas kino dienu\" pasākumos Rīgā. Viņam, lielākās Ukrainas kinematogrāfistu kopienas vadītājam, šeit bija ļoti piesātināta programma. Tāpēc vienojāmies turpināt sarunu pēc viņa atgriešanās Kijivā.",
+"pub": "2027-01-02",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-mala-valdzinajums-pavilostniece-anete-tutane-pec-40-gadu-vecuma-atrod-savu-isto-aizrausanos.a677925/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Māla valdzinājums. Pāvilostniece Anete Tūtāne pēc 40 gadu vecuma atrod savu īsto aizraušanos",
+"summary": "Daudzi no mums Jauno gadu sāk ar apņemšanos atrast kādu jaunu aizraušanos vai apgūt vēl nezināmu amata prasmi. Ļoti populāras ir kļuvušas keramikas darbnīcas, kur, mīcot mālu, ikviens var pamēģināt uztaisīt savu kafijas krūzi, bet, ja izdodas atrast jaunu aizraušanos, – hobiju vai pat algotu nodarbo",
+"pub": "2027-01-02",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/zinas/744521-atklaj-jurmalu-ziema-idejas-brivdienam-pie-juras",
+"title": "Atklāj Jūrmalu ziemā – idejas brīvdienām pie jūras",
+"summary": "Ziema Jūrmalā ir piemērots laiks, lai iepazītu pilsētu citā noskaņā – apmeklētu muzejus un mākslas izstādes, baudītu SPA procedūras, dotos pastaigās pa priežu mežiem un ziemīgo pludmali vai vienkārši ieplānotu nesteidzīgu maltīti kādā no pilsētas restorāniem.",
+"pub": "2027-01-02",
+"source": "jauns.lv",
+"score": 9
+},
+{
+"link": "https://jauns.lv/raksts/izklaide/744721-kevins-un-vina-kino-mamma-makolijs-kalkins-pastasta-kada-bija-vina-pedeja-tiksanas-ar-ketrinu-oharu",
+"title": "Kevins un viņa kino mamma. Makolijs Kalkins pastāsta, kāda bija viņa pēdējā tikšanās ar Ketrīnu O'Hāru",
+"summary": "Ziemassvētku komēdijas “Viens pats mājās” zvaigzne Makolijs Kalkins ir gandarīts, ka bija paguvis atjaunot attiecības ar savu kino mammu Ketrīnu O'Hāru, pirms viņa 2026. gada janvārī devās mūžībā.",
+"pub": "2027-01-02",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://jauns.lv/raksts/zinas/744662-davanu-kartei-beidzies-termins-luk-kados-gadijumos-vari-pieprasit-naudas-atmaksu",
+"title": "Dāvanu kartei beidzies termiņš? Lūk, kādos gadījumos vari pieprasīt naudas atmaksu",
+"summary": "Dāvanu kartes ir iecienīta izvēle svētkos – tās tiek dāvinātas gan restorānu apmeklējumiem un SPA procedūrām, gan viesnīcu atpūtai, skaistumkopšanas pakalpojumiem un pirkumiem veikalos. Taču ko darīt, ja dāvanu karte palikusi neizmantota un tai beidzies derīguma termiņš? Vai tirgotājs drīkst vienkār",
+"pub": "2027-01-02",
+"source": "jauns.lv",
+"score": 2
+},
+{
+"link": "https://rus.jauns.lv/article/novosti/745006-nu-i-nacalo-goda-cto-rasskazyvaiut-liudi-kotoryx-sredi-noci-razbudili-vzryvy-i-sireny-na-bliznem-vostoke",
+"title": "\"Ну и начало года\". Что рассказывают люди, которых среди ночи разбудили взрывы и сирены на Ближнем Востоке",
+"summary": "В Дубае одни спросонья приняли взрывы за праздничный салют, другие - за раскаты грома. В Тель-Авиве сирены застали молодежь по дороге на вечеринку, а в израильской Нетании путешественница за ночь пять раз спускалась в укрытие. Что происходит на Ближнем Востоке?",
+"pub": "2027-01-02",
+"source": "rus.jauns.lv",
+"score": 2
+},
+{
+"link": "https://rus.jauns.lv/article/afisha/744956-posle-novogodnego-saliuta-iurmala-gotovit-eshhe-odno-zrelishhe-v-nebo-podnimutsia-100-dronov",
+"title": "После новогоднего салюта Юрмала готовит еще одно зрелище - в небо поднимутся 100 дронов",
+"summary": "В новогоднюю ночь у главной елки Юрмалы запускали салют, а 10 января на той же площадке устроят 15-минутное шоу с участием 100 дронов. Так в Майори завершится Юрмальский фестиваль света, который проходит в городе с конца ноября.",
+"pub": "2027-01-02",
+"source": "rus.jauns.lv",
+"score": 2
+},
+{
+"link": "https://sejas.tvnet.lv/8610965/teatra-nama-juras-varti-atklas-makslinieces-aijas-zarinas-pieminai-veltitu-izstadi",
+"title": "Teātra namā \"Jūras vārti\" atklās mākslinieces Aijas Zariņas piemiņai veltītu izstādi",
+"summary": "Ceturtdien, 7. janvārī plkst. 17.00 teātra nama \"Jūras vārti\" izstāžu zālēs tiks atklāta latviešu mākslas avangardistes Aijas Zariņas (1954–2025) piemiņai veltīta ekspozīcija. Tā būs izstāžu cikla \"Maigās svārstības\" ceturtā un noslēdzošā daļa.",
+"pub": "2027-01-02",
+"source": "tvnet.lv",
+"score": 2
+},
+{
+"link": "https://rus.tvnet.lv/8610876/video-v-novogodnyuyu-noch-u-dvuh-chelovek-v-rukah-vzorvalis-petardy-neskolko-podrostkov-silno-napilis",
+"title": "ВИДЕО ⟩ В новогоднюю ночь у двух человек в руках взорвались петарды, несколько подростков сильно напились",
+"summary": "В Латвии ярко встретили Новый год, однако, к сожалению, праздники не обошлись без происшествий. В результате взрывов петард два человека лишились кисти руки или ее части. TV3 Ziņas выяснили, как прошла новогодняя ночь для оперативных служб.",
+"pub": "2027-01-02",
+"source": "rus.tvnet.lv",
+"score": 2
+},
+{
+"link": "https://www.la.lv/putins-krievija-jaunais-gads-sacies-ar-skietami-nelagu-zimi-tiek-vilktas-paraleles-ar-1918-gadu",
+"title": "Putins? Krievijā jaunais gads sācies ar šķietami nelāgu zīmi – tiek vilktas paralēles ar 1918. gadu",
+"summary": "2027. gada sagaidīšana Krievijā nav noritējusi gluži pēc plāna. Brīdī, kad iedzīvotāji gatavojās sagaidīt Jauno gadu, tūkstošiem skatītāju pēkšņi pārtrūka Krievijas prezidenta Vladimira Putina tradicionālās svētku uzrunas tiešraide. Tikmēr vairāki cilvēki Maskavas centrā apgalvo, ka gadumijā nav dzi",
+"pub": "2027-01-02",
+"source": "la.lv",
+"score": 2
 }
 ],
-"portal_errors": {
-"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
-"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
-},
+"portal_errors": {},
 "places_history": [
 [
 "2026-12-03",
@@ -8464,25 +8461,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://www.lsm.lv/raksts/kultura/teatris-un-deja/10.12.2026-ziemassvetki-ienak-teatri-teatra-jaunumu-apskats.a675511/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/dzive-stils/vesture/10.12.2026-slepenas-kazas-rupnicu-slava-un-kolhoza-ikdiena-izstade-apkopotas-padomju-laiku-atminas-latgale-un-selija.a675470/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/teatr/10.12.2026-rozdestvo-prixodit-v-teatr-obzor-teatralnyx-novostei.a675528/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/izklaide/741883-latviesu-kino-noverte-ari-pasaule-rezisore-laila-pakalnina-spanija-sanem-prestizo-apbalvojumu-zelta-erglis",
-"https://rus.jauns.lv/article/novosti/741853-iz-kitaia-za-sest-dnei-iz-latvii-za-tri-nedeli-pokupateli-vozmushheny-dostavkoi-mestnyx-magazinov",
-"https://rus.jauns.lv/article/novosti/741855-rizskii-grinc-vysel-na-oxotu-muzcina-s-noznicami-ukral-elku-priamo-u-vxoda-v-burgernuiu",
-"https://www.la.lv/foto-uz-vilnu-pec-svetku-sajutas-majup-ar-brinumiem-kabatas",
-"https://www.lsm.lv/raksts/zinas/latvija/10.12.2026-liepajnieces-darina-mikstas-mantinas-slimnicas-mazajiem-pacientiem.a675610/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/10.12.2026-laila-pakalnina-spanija-sanemusi-agilaras-isfilmu-festivala-starptautisko-goda-balvu.a675633/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/kultura/muzika/10.12.2026-grupa-juuly-kraj-nevis-davanas-bet-kopa-pavadito-laiku.a675564/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://www.lsm.lv/raksts/dzive-stils/cilvekstasti/10.12.2026-kaut-mizot-kartupelus-bet-divata-interesantak-sirdslietu-arijs-ilgojas-pec-kopigas-ikdienas.a675097/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kino/10.12.2026-laila-pakalninia-polucila-pocetnuiu-nagradu-ispanskogo-festivalia-korotkometraznogo-kino-aguilar-film-festival.a675634/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/muzika/10.12.2026-gruppa-juuly-kopit-ne-podarki-a-vremia-provedennoe-vmeste.a675603/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kultura/10.12.2026-vmesto-rozdestvenskoi-iarmarki-zimniaia-ostanovka-viskali-priglasaet-v-masterskie-xudoznikov.a675427/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://rus.lsm.lv/statja/kultura/kultura/10.12.2026-skolnaia-sumka-latvii-predlagaet-podborku-kulturnyx-meropriiatii-dlia-sodeistviia-grazdanskomu-ucastiiu.a675559/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-"https://jauns.lv/raksts/izklaide/742027-kamer-mes-skatamies-viens-pats-majas-zviedri-ziemassvetkus-nevar-iedomaties-bez-donalda-daka",
-"https://jauns.lv/raksts/zinas/742023-foto-makslas-cienitaji-pulcejas-eglisu-dzimtas-stastam-veltitas-izstades-atklasana",
-"https://rus.jauns.lv/article/novosti/742001-video-18-mln-detalei-lego-v-rige-otkrylas-vystavka-kotoraia-udivit-daze-vzroslyx",
-"https://rus.jauns.lv/article/novosti/741986-foto-v-parke-uzvaras-zazglas-ogromnaia-luna-a-riadom-vyrosli-neobycnye-rozdestvenskie-elki",
 "https://rus.jauns.lv/article/polezno/741937-ptac-obieiasnil-ziteliam-kak-ne-poteriat-dengi-pri-pokupke-biletov-na-koncerty-i-drugie-meropriiatiia",
 "https://pmo.ee/8597910",
 "https://pmo.ee/8599183",
@@ -9263,7 +9241,26 @@
 "https://rus.jauns.lv/article/novosti/744920-dvoe-vzroslyx-lisilis-kistei-ruk-iz-za-petard-v-novogodniuiu-noc-v-latvii",
 "https://www.tvnet.lv/8610740/video-eksperti-verte-kulberga-un-rinkevica-uzrunas",
 "https://rus.tvnet.lv/8610745/video-eksperty-ocenivayut-novogodnie-obrashcheniya-kulbergsa-i-rinkevicha",
-"https://rus.tvnet.lv/8610616/foto-v-staroy-rige-s-razmahom-vstretili-2027-god"
+"https://rus.tvnet.lv/8610616/foto-v-staroy-rige-s-razmahom-vstretili-2027-god",
+"https://bb.lv/statja/nasha-latvija/2027/01/01/novyi-god-s-tragiceskimi-posledstviiami-dvoe-zitelei-latvii-lisilis-kistei-ruk-iz-za-petard?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"https://www.la.lv/foto-jestras-svinibas-vecriga-jauno-gadu-sagaidijusi-vairaki-tukstosi-cilveku",
+"https://www.la.lv/vai-no-1-janvara-televizori-daudzas-majas-peksni-apklusis-padomes-parstave-mierina-skatitajus",
+"https://www.la.lv/rajecka-gandriz-katra-kanala-bet-skatities-nav-ko-latviesi-skarbi-izsakas-par-vecgada-vakara-tv-parraidem",
+"https://www.lsm.lv/raksts/kultura/izklaide/01.01.2027-straumenos-jauno-gadu-sagaida-risinot-muizas-misteriju.a678246/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.lsm.lv/raksts/zinas/latvija/01.01.2027-foto-video-jestras-svinibas-vecriga-jauno-gadu-sagaidijusi-vairaki-tukstosi-cilveku.a678237/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/par-veselibu/744711-vairak-neka-divas-tresdalas-latvijas-iedzivotaju-svetkos-paredas-specialiste-skaidro-ka-no-ta-izvairities",
+"https://www.tvnet.lv/8609657/vai-svetki-kluva-par-parbaudijumu-organismam-farmaceits-sniedz-padomus-ka-atgut-formu",
+"https://www.tvnet.lv/8610848/video-diviem-cilvekiem-jaungada-nakti-rokas-spragusas-petardes-vairaki-pusaudzi-pamatigi-piedzerusies",
+"https://www.la.lv/jums-te-ir-pareiza-pieeja-svinibam-britu-cirka-rezisors-dzeisons-dupri-par-dzivi-latvija-un-svetku-magiju",
+"https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-vugd-jo-garaki-svetki-jo-cilveki-klust-pielaidigaki-pret-drosibas-noteikumiem.a678268/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://jauns.lv/raksts/zinas/744521-atklaj-jurmalu-ziema-idejas-brivdienam-pie-juras",
+"https://jauns.lv/raksts/izklaide/744721-kevins-un-vina-kino-mamma-makolijs-kalkins-pastasta-kada-bija-vina-pedeja-tiksanas-ar-ketrinu-oharu",
+"https://jauns.lv/raksts/zinas/744662-davanu-kartei-beidzies-termins-luk-kados-gadijumos-vari-pieprasit-naudas-atmaksu",
+"https://rus.jauns.lv/article/novosti/745006-nu-i-nacalo-goda-cto-rasskazyvaiut-liudi-kotoryx-sredi-noci-razbudili-vzryvy-i-sireny-na-bliznem-vostoke",
+"https://rus.jauns.lv/article/afisha/744956-posle-novogodnego-saliuta-iurmala-gotovit-eshhe-odno-zrelishhe-v-nebo-podnimutsia-100-dronov",
+"https://sejas.tvnet.lv/8610965/teatra-nama-juras-varti-atklas-makslinieces-aijas-zarinas-pieminai-veltitu-izstadi",
+"https://rus.tvnet.lv/8610876/video-v-novogodnyuyu-noch-u-dvuh-chelovek-v-rukah-vzorvalis-petardy-neskolko-podrostkov-silno-napilis",
+"https://www.la.lv/putins-krievija-jaunais-gads-sacies-ar-skietami-nelagu-zimi-tiek-vilktas-paraleles-ar-1918-gadu"
 ],
 "tips_debug": {
 "date": "2026-12-31",
