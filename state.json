@@ -1,8 +1,8 @@
 {
 "usage": {
 "month": "2027-01",
-"cost": 0.0018736,
-"calls": 3
+"cost": 0.0020244,
+"calls": 4
 },
 "last_digest": "2026-12-31",
 "shown_ongoing": {
@@ -93,54 +93,6 @@
 "count": 30
 },
 "portal_queue": [
-{
-"link": "https://bb.lv/statja/nasha-latvija/2026/12/23/snega-na-rozdestvo-ne-budet-sinoptiki-rasskazali-kogda-v-latviiu-mogut-priiti-morozy?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
-"title": "Снега на Рождество не будет? Синоптики рассказали, когда в Латвию могут прийти морозы",
-"summary": "Рождественские праздники в Латвии пройдут без серьезных перемен погоды: станет немного прохладнее, дожди ослабнут, но устойчивых морозов пока не ожидается. Температура воздуха будет держаться преимущественно выше нуля, а на отдельных дорогах возможна гололедица. По прогнозам синоптиков, вероятность ",
-"pub": "2026-12-23",
-"source": "bb.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/gaidamie-svetki-rada-bazas-polija-izskanejis-neierasts-aicinajums-iedzivotajiem-vai-tas-janem-vera-ari-latvija",
-"title": "Gaidāmie svētki rada bažas… Polijā izskanējis neierasts aicinājums iedzīvotājiem – vai tas jāņem vērā arī Latvijā?",
-"summary": "Polija savus iedzīvotājus pirms svētku brīvdienām brīdinājusi par kiberuzbrukumu draudiem, tādējādi aicinot cilvēkus parūpēties par skaidras naudas rezervi. Pieaugošais kiberuzbrukumu skaits Eiropā rada bažas par iespējamiem elektronisko maksājumu un citu ikdienā būtisku pakalpojumu traucējumiem. Kā",
-"pub": "2026-12-23",
-"source": "la.lv",
-"score": 7
-},
-{
-"link": "https://www.la.lv/video-kijiva-ziemassvetku-prieksvakara-piedzivojusi-smagu-nakti-budanovs-krievijas-uzbrukumu-nodevejis-par-retu-perversiju",
-"title": "VIDEO. Kijiva Ziemassvētku priekšvakarā piedzīvojusi smagu nakti – Budanovs Krievijas uzbrukumu nodēvējis par “retu perversiju”",
-"summary": "Ziemassvētku pamiera priekšvakarā Krievija naktī uz trešdienu veikusi plašu uzbrukumu Ukrainai, tostarp tās galvaspilsētai Kijivai. Uzbrukumos bojātas dzīvojamās ēkas un civilās infrastruktūras objekti, vairākos galvaspilsētas rajonos iedzīvotāji palikuši bez elektrības, apkures un ūdens. Ir bojāgāj",
-"pub": "2026-12-23",
-"source": "la.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/laikapstakli-latvija-ziemassvetku-prieksvakara",
-"title": "“Uzsniga lietutiņš balts…” Kādi laikapstākļi Latvijā gaidāmi Ziemassvētku priekšvakarā?",
-"summary": "Trešdien Latvijas lielākajā daļā turpināsies neliels lietus, stiprāk līs valsts austrumu daļā, prognozē sinoptiķi. Laikapstākļus noteiks ciklona centrs, tādēļ galvenokārt gaidāms lēns vējš un bezvējš, Kurzemē saglabāsies neliels ziemeļu, ziemeļrietumu vējš, Latgalē pūtīs mērens dienvidu, dienvidaust",
-"pub": "2026-12-23",
-"source": "la.lv",
-"score": 2
-},
-{
-"link": "https://www.la.lv/vairak-neka-svetku-prieks-5-idejas-davanam-kas-mudinas-rupeties-par-veselibu",
-"title": "Vairāk nekā svētku prieks – 5 idejas dāvanām, kas mudinās rūpēties par veselību",
-"summary": "Pirmssvētku laikā pienākumu, pasākumu un darbu plānošanas virpulī nereti dāvanu sarūpēšana tuvajiem tiek atlikta uz pēdējo brīdi. Taču izvēlēties individuāli piemērotas dāvanas ar ilgtermiņa vērtību nemaz nav tik vienkārši, un, to darot dažas dienas pirms svētkiem, var iedzīvoties papildu stresā. Ne",
-"pub": "2026-12-23",
-"source": "la.lv",
-"score": 8
-},
-{
-"link": "https://www.la.lv/kfc-vista-un-zirga-galvaskauss-10-ziemassvetku-tradicijas-citviet-pasaule-kas-latvietim-var-skist-pavisam-divainas",
-"title": "KFC vista un zirga galvaskauss! 10 Ziemassvētku tradīcijas citviet pasaulē, kas latvietim var šķist pavisam dīvainas",
-"summary": "Ziemassvētki daudzviet pasaulē ir vieni no gaidītākajiem gada svētkiem, taču ne visur tos svin ar piparkūkām, eglīti, pantiņu skaitīšanu un dāvanu meklēšanu zem svētku egles vai Vecīša gaidīšanu ar dāvanu maisu. Dažās valstīs cilvēki Ziemassvētku vakarā, piemēram, dodas uz kapsētu, citviet svētku ga",
-"pub": "2026-12-23",
-"source": "la.lv",
-"score": 14
-},
 {
 "link": "https://www.la.lv/ziemassvetku-vakara-debesis-bus-noverojams-rets-supermeness-nakamreiz-tads-skats-gaidams-tikai-2045-gada",
 "title": "Ziemassvētku vakarā debesīs būs novērojams rets “supermēness” – nākamreiz tāds skats gaidāms tikai 2045. gadā",
@@ -4892,9 +4844,60 @@
 "pub": "2027-01-02",
 "source": "la.lv",
 "score": 2
+},
+{
+"link": "https://www.lsm.lv/raksts/skatpunkts/02.01.2027-klut-par-dalu-no-latvijas-sabiedribas-dabiski-un-bez-formalitatem.a678020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"title": "Kļūt par daļu no Latvijas sabiedrības – dabiski un bez formalitātēm",
+"summary": "Atgriešanās ikdienā pēc svētkiem ukraiņiem Latvijā atkal atgādina par jaunās dzīves izaicinājumiem, un galvenais no tiem ir integrācija. Tomēr eksperti ir pārliecināti: par \"savējiem\" mēs vislabāk kļūstam tad, kad vispār pārstājam par to domāt.",
+"pub": "2027-01-02",
+"source": "lsm.lv",
+"score": 2
+},
+{
+"link": "https://www.tvnet.lv/8611068/video-tautas-frontes-muzejs-atzimes-grupas-helsinki-86-dibinasanas-40-gadskartu",
+"title": "VIDEO ⟩ Tautas frontes muzejs atzīmēs grupas \"Helsinki-86\" dibināšanas 40 gadskārtu",
+"summary": "Latvijas Tautas frontes muzejs šogad rīkos deviņu diskusiju ciklu \"Latvijas atgriešanās\" un fotogrāfiju izstādi ārtelpā, pievēršoties 1987. gada sabiedriski politiskajiem notikumiem, aģentūru LETA informēja Latvijas Nacionālā vēstures muzeja (LNVM) Komunikācijas un mārketinga nodaļas vadītāja Rita P",
+"pub": "2027-01-02",
+"source": "tvnet.lv",
+"score": 8
+},
+{
+"link": "https://bb.lv/statja/nasha-latvija/2027/01/02/zima-opiat-napominaet-osen-v-voskresene-latviiu-zdut-dozdi-i-mokryi-sneg?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
+"title": "Зима опять напоминает осень: в воскресенье Латвию ждут дожди и мокрый снег",
+"summary": "В воскресенье, 3 января, в Латвии сохранится теплая для начала января погода. Небо будет преимущественно облачным, лишь местами ожидаются кратковременные прояснения. Во многих районах страны пройдут дожди и мокрый снег, прогнозируют синоптики.",
+"pub": "2027-01-02",
+"source": "bb.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/ta-ir-tikai-redzama-dala-lielveikali-joprojam-ir-parpilditi-lai-gan-svetki-jau-beigusies",
+"title": "“Tā ir tikai redzamā daļa!” Lielveikali joprojām ir pārpildīti, lai gan svētki jau beigušies",
+"summary": "Varētu šķist, ka pēc Ziemassvētkiem un Jaungada svinībām cilvēki būs gana daudz iepirkušies un iztērējuši naudu, tomēr jau gada otrajā dienā vairāki Latvijas lielākie tirdzniecības centri, pēc aculiecinieku teiktā, ir ļaužu pārpildīti. Autostāvvietās grūti atrast brīvu vietu, kafejnīcās veidojas rin",
+"pub": "2027-01-02",
+"source": "la.lv",
+"score": 4
+},
+{
+"link": "https://www.la.lv/ko-darit-ar-ediena-parpalikumiem-pec-svetkiem-10-gardas-idejas-lai-nekas-nebutu-jaizmet",
+"title": "Ko darīt ar ēdiena pārpalikumiem pēc svētkiem? 10 gardas idejas, lai nekas nebūtu jāizmet",
+"summary": "Pēc Ziemassvētku un Jaungada, bet principā – pēc jebkurām svinībām ledusskapis nereti ir pilns ar dažādiem ēdienu pārpalikumiem – rasolu, cepeša šķēlēm, vārītiem kartupeļiem, jau sagrieztu sieru, dārzeņu šķēlītēm un piparkūkām, un daud zko citu. Izmest vēl labu ēdienu ir žēl, taču vairākas dienas pē",
+"pub": "2027-01-02",
+"source": "la.lv",
+"score": 6
+},
+{
+"link": "https://www.la.lv/neredzamais-aizsargvairogs-ka-pasargat-sevi-situacijas-kad-nejuties-drosiba",
+"title": "Neredzamais aizsargvairogs: kā pasargāt sevi situācijās, kad nejūties drošībā?",
+"summary": "Droši vien ikviens dzīvē ir piedzīvojis situāciju, kad vēl pirms kāda notikuma pārņem neizskaidrojams nemiers. Jādodas uz tikšanos ar cilvēku, kura klātbūtnē nejūtamies labi, jāapmeklē kāds emocionāli smags pasākums vai vienkārši jāpavada laiks sabiedrībā, kurā valda saspringta atmosfēra. Arī pēc at",
+"pub": "2027-01-02",
+"source": "la.lv",
+"score": 2
 }
 ],
-"portal_errors": {},
+"portal_errors": {
+"https://jauns.lv/rss": "HTTPSConnectionPool(host='jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by Conne",
+"https://rus.jauns.lv/rss": "HTTPSConnectionPool(host='rus.jauns.lv', port=443): Max retries exceeded with url: /rss (Caused by C"
+},
 "places_history": [
 [
 "2026-12-03",
@@ -8461,10 +8464,6 @@
 "n": 0
 },
 "urgent_checked": [
-"https://rus.jauns.lv/article/polezno/741937-ptac-obieiasnil-ziteliam-kak-ne-poteriat-dengi-pri-pokupke-biletov-na-koncerty-i-drugie-meropriiatiia",
-"https://pmo.ee/8597910",
-"https://pmo.ee/8599183",
-"https://pmo.ee/8164822",
 "https://www.delfi.lv/life/56017194/attiecibas/120145973/brivlaika-berns-nav-jaizklaide-no-rita-lidz-vakaram-ka-veidot-ikdienu-spraigaja-svetku-laika",
 "https://bb.lv/statja/nasha-latvija/2026/12/10/pokupki-iz-kitaia-prixodiat-za-sest-dnei-a-iz-latvii-prixoditsia-zdat-nedeliami?utm_source=rss&utm_medium=feed&utm_campaign=bb_lv",
 "https://www.lsm.lv/raksts/zinas/latvija/11.12.2026-viesites-iedzivotaji-kopigi-rada-teju-30-izrotatu-eglisu-promenadi.a675796/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -9260,7 +9259,11 @@
 "https://rus.jauns.lv/article/afisha/744956-posle-novogodnego-saliuta-iurmala-gotovit-eshhe-odno-zrelishhe-v-nebo-podnimutsia-100-dronov",
 "https://sejas.tvnet.lv/8610965/teatra-nama-juras-varti-atklas-makslinieces-aijas-zarinas-pieminai-veltitu-izstadi",
 "https://rus.tvnet.lv/8610876/video-v-novogodnyuyu-noch-u-dvuh-chelovek-v-rukah-vzorvalis-petardy-neskolko-podrostkov-silno-napilis",
-"https://www.la.lv/putins-krievija-jaunais-gads-sacies-ar-skietami-nelagu-zimi-tiek-vilktas-paraleles-ar-1918-gadu"
+"https://www.la.lv/putins-krievija-jaunais-gads-sacies-ar-skietami-nelagu-zimi-tiek-vilktas-paraleles-ar-1918-gadu",
+"https://www.lsm.lv/raksts/skatpunkts/02.01.2027-klut-par-dalu-no-latvijas-sabiedribas-dabiski-un-bez-formalitatem.a678020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"https://www.tvnet.lv/8611068/video-tautas-frontes-muzejs-atzimes-grupas-helsinki-86-dibinasanas-40-gadskartu",
+"https://www.la.lv/ta-ir-tikai-redzama-dala-lielveikali-joprojam-ir-parpilditi-lai-gan-svetki-jau-beigusies",
+"https://www.la.lv/ko-darit-ar-ediena-parpalikumiem-pec-svetkiem-10-gardas-idejas-lai-nekas-nebutu-jaizmet"
 ],
 "tips_debug": {
 "date": "2026-12-31",
